@@ -1,8 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T09:36:31+00:00",
+  "updated_at": "2026-11-28T19:37:19+00:00",
   "publication_mode": "link_esterni_per_categoria",
   "items": [
+    {
+      "id": "2dafd057f5359d651d",
+      "title": "Pensione più alta a dicembre 2026: nel cedolino tutte le somme in pagamento",
+      "url": "https://www.informazionefiscale.it/cedolino-pensione-inps-dicembre-2026-pagamento",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-11-28T10:17:25+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato"
+    },
     {
       "id": "bb57c9300aa4fecac6",
       "title": "Ricongiunzione contributi tra Casse e gestione separata: le istruzioni INPS",
@@ -85,12 +94,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "9920bfbe9119c0305d",
-      "title": "Ore 15.52 – Dogane, dal dicembre 2027 informazioni vincolanti anche sul valore delle merci: maggiore certezza per le imprese",
-      "url": "https://www.fiscal-focus.it/news,190726",
+      "id": "abbd74a5c696bd8145",
+      "title": "Ore 17.25 – Rottamazione-quinquies degli enti locali, la decadenza dai benefici non riapre le controversie tributarie",
+      "url": "https://www.fiscal-focus.it/news,190727",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -103,21 +112,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "9920bfbe9119c0305d",
+      "title": "Ore 15.52 – Dogane, dal dicembre 2027 informazioni vincolanti anche sul valore delle merci: maggiore certezza per le imprese",
+      "url": "https://www.fiscal-focus.it/news,190726",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-26T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "e926851536995faed7",
       "title": "Ore 12.46 – Saldo IMU 2026, pagamento entro il 16 dicembre: decisive le aliquote pubblicate dai Comuni",
       "url": "https://www.fiscal-focus.it/news,190724",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
       "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "abbd74a5c696bd8145",
-      "title": "Ore 17.25 – Rottamazione-quinquies degli enti locali, la decadenza dai benefici non riapre le controversie tributarie",
-      "url": "https://www.fiscal-focus.it/news,190727",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-26T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -220,6 +229,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "4568dd8694cb816aec",
+      "title": "Ore 11.08 – Cooperanti all'estero con contratto di collaborazione, le regole su compensi, contributi e assicurazione",
+      "url": "https://www.fiscal-focus.it/news,190537",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-25T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "015374674ddc547e3a",
       "title": "Ore 12.47 – Radiazioni ionizzanti, nuovo Archivio nazionale per monitorare l'esposizione dei lavoratori",
       "url": "https://www.fiscal-focus.it/news,190539",
@@ -238,15 +256,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "1aa28e082e7e8a40d9",
-      "title": "Ore 14:22 - Saldo IMU 2026: conguaglio entro il 16 dicembre con le aliquote comunali aggiornate",
-      "url": "https://www.fiscal-focus.it/news,190622",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-25T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "de0684beb666931323",
       "title": "Ore 18:00 - Conferimento dello studio professionale in STP: neutralità fiscale subordinata al requisito organizzativo",
       "url": "https://www.fiscal-focus.it/news,190628",
@@ -256,12 +265,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "4568dd8694cb816aec",
-      "title": "Ore 11.08 – Cooperanti all'estero con contratto di collaborazione, le regole su compensi, contributi e assicurazione",
-      "url": "https://www.fiscal-focus.it/news,190537",
+      "id": "1aa28e082e7e8a40d9",
+      "title": "Ore 14:22 - Saldo IMU 2026: conguaglio entro il 16 dicembre con le aliquote comunali aggiornate",
+      "url": "https://www.fiscal-focus.it/news,190622",
       "source": "Fiscal Focus",
       "published_at": "2026-11-25T23:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -481,12 +490,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "46687cb2f1f28b3bbc",
-      "title": "Cooperanti con cococo allestero non si utilizzano le retribuzioni convenzionali",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4851-cooperanti-con-cococo-non-si-utilizzano-le-retribuzioni-convenzionali.html",
+      "id": "70cb710028ea171808",
+      "title": "Antiriciclaggio titolare effettivo da comunicare anche per le societ di persone",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4835-antiriciclaggio-titolare-effettivo-da-comunicare-anche-per-le-societa-di-persone.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-24T00:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -499,12 +508,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "70cb710028ea171808",
-      "title": "Antiriciclaggio titolare effettivo da comunicare anche per le societ di persone",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4835-antiriciclaggio-titolare-effettivo-da-comunicare-anche-per-le-societa-di-persone.html",
+      "id": "46687cb2f1f28b3bbc",
+      "title": "Cooperanti con cococo allestero non si utilizzano le retribuzioni convenzionali",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4851-cooperanti-con-cococo-non-si-utilizzano-le-retribuzioni-convenzionali.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-24T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -535,6 +544,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "ee6a4a9532cbc122b4",
+      "title": "Ore 18:30 - TARI: il mancato invio dell’avviso di pagamento non esclude le sanzioni",
+      "url": "https://www.fiscal-focus.it/news,190410",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-23T23:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "d235134c0083f98e28",
       "title": "Ore 11.24 - SIISL e incentivi, anche l'UNILAV inviato dal portale regionale va collegato alla vacancy",
       "url": "https://www.fiscal-focus.it/news,190379",
@@ -550,15 +568,6 @@
       "source": "Fiscal Focus",
       "published_at": "2026-11-23T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "ee6a4a9532cbc122b4",
-      "title": "Ore 18:30 - TARI: il mancato invio dell’avviso di pagamento non esclude le sanzioni",
-      "url": "https://www.fiscal-focus.it/news,190410",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-23T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -631,15 +640,6 @@
       "source": "Informazione Fiscale",
       "published_at": "2026-11-23T10:34:52+00:00",
       "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "6f397c4fd5d94a85d3",
-      "title": "GreenItaly 2026, gli eco-investimenti premiano le imprese: più export, ricavi e lavoro",
-      "url": "https://www.informazionefiscale.it/investimenti-imprese-green-italy-2026-export-ricavi-lavoro",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-11-23T07:30:00+00:00",
-      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -787,21 +787,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "207b78d6769951cfe8",
-      "title": "Ore 10:26 - Testi Unici tributari, dal 2027 cambia la numerazione ma non le regole",
-      "url": "https://www.fiscal-focus.it/news,190282",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-19T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "6c0209ef716c34c9cb",
       "title": "Ore 12:34 - IPT, per le società di noleggio conta la sede di gestione ordinaria e non quella legale",
       "url": "https://www.fiscal-focus.it/news,190286",
       "source": "Fiscal Focus",
       "published_at": "2026-11-19T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "207b78d6769951cfe8",
+      "title": "Ore 10:26 - Testi Unici tributari, dal 2027 cambia la numerazione ma non le regole",
+      "url": "https://www.fiscal-focus.it/news,190282",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-19T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
