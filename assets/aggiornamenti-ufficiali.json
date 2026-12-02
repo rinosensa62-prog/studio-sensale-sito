@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T14:41:04+00:00",
+  "updated_at": "2026-12-02T19:17:18+00:00",
   "items": [
+    {
+      "id": "4120daba8b448ba68c",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06225/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-02T17:58:10+00:00"
+    },
+    {
+      "id": "33c3e81ab90eafe787",
+      "title": "Agevolazioni start up innovative, nuovi chiarimenti dell’Agenzia",
+      "url": "https://www.fiscooggi.it/portale/-/agevolazioni-start-up-innovative-nuovi-chiarimenti-dell-agenzia",
+      "source": "FiscoOggi Normativa",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-02T16:59:00+00:00"
+    },
+    {
+      "id": "a1027bcc7148e654ea",
+      "title": "Docfa e Pregeo web: il Catasto verso una nuova stagione digitale",
+      "url": "https://www.fiscooggi.it/portale/-/docfa-e-pregeo-web-il-catasto-verso-una-nuova-stagione-digitale",
+      "source": "FiscoOggi Attualità",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-02T14:53:00+00:00"
+    },
     {
       "id": "6a2f4a58c68774c2dc",
       "title": "Società sportive dilettantistiche, senza lo status scatta la devoluzione",
@@ -17,14 +41,6 @@
       "source": "FiscoOggi Attualità",
       "category": "Dichiarazioni e Fisco",
       "published_at": "2026-12-02T09:30:00+00:00"
-    },
-    {
-      "id": "1ab48b90b7cd3c0763",
-      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06217/SG",
-      "source": "Gazzetta Ufficiale - Serie Generale",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-12-01T19:38:33+00:00"
     },
     {
       "id": "5d452904f69f1a9220",
