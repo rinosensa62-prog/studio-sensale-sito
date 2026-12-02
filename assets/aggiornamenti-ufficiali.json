@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:09:51+00:00",
+  "updated_at": "2026-12-02T09:53:35+00:00",
   "items": [
     {
-      "id": "eb00fdb88596941167",
-      "title": "Calendario della solidarietà 2026, l’Agenzia in campo per il sociale",
-      "url": "https://www.fiscooggi.it/portale/-/calendario-della-solidariet%C3%A0-2026-l-agenzia-in-campo-per-il-sociale",
-      "source": "FiscoOggi Attualità",
-      "category": "Lavoro e paghe",
-      "published_at": "2026-12-01T14:33:00+00:00"
+      "id": "1ab48b90b7cd3c0763",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06217/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-01T19:38:33+00:00"
     },
     {
       "id": "5d452904f69f1a9220",
@@ -16,7 +16,15 @@
       "url": "https://www.fiscooggi.it/portale/-/entrate-e-dipartimento-per-il-sud-accordo-triennale-sulla-zes-unica",
       "source": "FiscoOggi Attualità",
       "category": "Bandi e finanziamenti",
-      "published_at": "2026-12-01T11:36:00+00:00"
+      "published_at": "2026-12-01T18:55:00+00:00"
+    },
+    {
+      "id": "eb00fdb88596941167",
+      "title": "Calendario della solidarietà 2026, l’Agenzia in campo per il sociale",
+      "url": "https://www.fiscooggi.it/portale/-/calendario-della-solidariet%C3%A0-2026-l-agenzia-in-campo-per-il-sociale",
+      "source": "FiscoOggi Attualità",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-01T14:33:00+00:00"
     },
     {
       "id": "76d35f23a08577e1bc",
@@ -27,12 +35,20 @@
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
-      "id": "f7d98f735e4a481aed",
-      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06203/SG",
-      "source": "Gazzetta Ufficiale - Serie Generale",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-11-30T19:34:37+00:00"
+      "id": "37b00bcac56dc74b02",
+      "title": "Un nuovo Punto di assistenza del Centro protesi Inail ad Ancona per essere più vicini agli assistiti",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.un-nuovo-punto-di-assistenza-del-centro-protesi-inail-ad-ancona-per-essere-pi--vicini-agli-assistiti.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "d816e6c2fc0a95574b",
+      "title": "Pompei senza barriere, iniziativa inclusiva negli scavi con la Direzione territoriale Inail di Napoli e Anmil Campania",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.pompei-senza-barriere--iniziativa-inclusiva-negli-scavi-con-la-direzione-territoriale-inail-di-napoli-e-anmil-campania.html",
+      "source": "INAIL Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
       "id": "575132a12a22b292f8",
@@ -145,14 +161,6 @@
       "source": "Gazzetta Ufficiale - Serie Generale",
       "category": "Aprire e gestire un’attività",
       "published_at": "2026-11-25T18:34:24+00:00"
-    },
-    {
-      "id": "f115e9d4027c15863a",
-      "title": "Dividendi da partecipazioni donate, per gli Ets sono imponibili Ires",
-      "url": "https://www.fiscooggi.it/portale/-/dividendi-da-partecipazioni-donate-per-gli-ets-sono-imponibili-ires",
-      "source": "FiscoOggi Normativa",
-      "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-11-25T13:30:00+00:00"
     },
     {
       "id": "e661bff17b52fb5a0a",
