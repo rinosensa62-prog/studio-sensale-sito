@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T09:53:35+00:00",
+  "updated_at": "2026-12-02T14:41:04+00:00",
   "items": [
+    {
+      "id": "6a2f4a58c68774c2dc",
+      "title": "Società sportive dilettantistiche, senza lo status scatta la devoluzione",
+      "url": "https://www.fiscooggi.it/portale/-/societ%C3%A0-sportive-dilettantistiche-senza-lo-status-scatta-la-devoluzione",
+      "source": "FiscoOggi Normativa",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-02T11:55:00+00:00"
+    },
+    {
+      "id": "93af60019846c30398",
+      "title": "Dal Mese Edufin ai banchi di scuola: il dialogo con i giovani continua",
+      "url": "https://www.fiscooggi.it/portale/-/dal-mese-edufin-ai-banchi-di-scuola-il-dialogo-con-i-giovani-continua",
+      "source": "FiscoOggi Attualità",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-02T09:30:00+00:00"
+    },
     {
       "id": "1ab48b90b7cd3c0763",
       "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
@@ -107,6 +123,14 @@
       "published_at": "2026-11-27T16:51:00+00:00"
     },
     {
+      "id": "8ec76959ce5b0c5b69",
+      "title": "Transizione 5.0: pubblicato il decreto per gli esodati, 197,7 mln alle imprese",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/transizione-5-0-pubblicato-il-decreto-per-gli-esodati-197-7-mln-alle-imprese",
+      "source": "MIMIT Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-11-27T07:26:47+00:00"
+    },
+    {
       "id": "1aa74445fd268e6932",
       "title": "Gestione Separata: ricongiunzione con enti di previdenza obbligatoria",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.gestione-separata-ricongiunzione-con-enti-di-previdenza-obbligatoria.html",
@@ -129,14 +153,6 @@
       "source": "INPS Notizie",
       "category": "Lavoro e paghe",
       "published_at": "2026-11-27T00:00:00+00:00"
-    },
-    {
-      "id": "213aa5beb84c3ead98",
-      "title": "Precompilata: dagli enti locali nuovi dati su mensa e scuolabus",
-      "url": "https://www.fiscooggi.it/portale/-/precompilata-dagli-enti-locali-nuovi-dati-su-mensa-e-scuolabus",
-      "source": "FiscoOggi Normativa",
-      "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-11-26T18:57:00+00:00"
     },
     {
       "id": "39b1e0916a9044fa9d",
@@ -469,11 +485,10 @@
     "INAIL Notizie",
     "INAIL Avvisi",
     "Ministero del Lavoro",
+    "MIMIT Notizie",
     "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [
-    "MIMIT Notizie"
-  ],
+  "feeds_failed": [],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
