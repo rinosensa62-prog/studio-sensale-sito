@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T10:02:53+00:00",
+  "updated_at": "2026-12-03T14:44:37+00:00",
   "items": [
+    {
+      "id": "b1ed8b0ff3a44e15b1",
+      "title": "Apertura online della partita Iva attiva per artisti e professionisti",
+      "url": "https://www.fiscooggi.it/portale/-/apertura-online-della-partita-iva-attiva-per-artisti-e-professionisti",
+      "source": "FiscoOggi Attualità",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-03T09:58:00+00:00"
+    },
+    {
+      "id": "42e73a50a7297b0ff5",
+      "title": "Libretto famiglia e prestazioni occasionali: indicazioni operative",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "50ea3aa1da7945ae11",
+      "title": "Lavoratori agricoli: rilevazione retribuzioni medie 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.lavoratori-agricoli-rilevazione-retribuzioni-medie-2026.html",
+      "source": "INPS Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
     {
       "id": "4120daba8b448ba68c",
       "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
