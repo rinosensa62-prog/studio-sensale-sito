@@ -1,8 +1,35 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T20:48:44+00:00",
+  "updated_at": "2026-12-03T11:11:06+00:00",
   "publication_mode": "link_esterni_per_categoria",
   "items": [
+    {
+      "id": "8c3c4b4053b3d0e6ca",
+      "title": "Rottamazione tasse locali: domanda verso la scadenza, sfuma la proroga in Manovra 2027",
+      "url": "https://www.informazionefiscale.it/rottamazione-tasse-locali-scadenza-domanda-proroga-manovra-2027",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-03T10:38:06+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "da4b982da9e2354501",
+      "title": "SIISL, Vacancy e Unilav: cosa fare in pratica dal 1° dicembre",
+      "url": "https://www.informazionefiscale.it/SIISL-vacancy-unilav-come-registrare-caricare-procedura",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-03T08:03:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "1ad2962c67cc3ae9fc",
+      "title": "Testo unico IVA 2027 niente sanzioni per i vecchi riferimenti normativi in fattura",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4895-testo-unico-iva-2027-niente-sanzioni-per-i-vecchi-riferimenti-normativi-in-fattura.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
     {
       "id": "36cfcd64cbf9a5c181",
       "title": "Manovra a metà: ISEE, bonus libri e carta giovani in stallo da quasi un anno",
@@ -40,15 +67,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "eb7d93c0a6158c0202",
-      "title": "Reverse charge IVA fino al 2030 via libera alla proroga UE",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4877-reverse-charge-iva-fino-al-2023-via-libera-alla-proroga-uehtml",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "3d8f8dfa8eff2589a4",
       "title": "Avvisi bonari e alle lettere di compliance stop per il mese di dicembre",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4891-avvisi-bonari-e-alle-lettere-di-compliance-stop-per-il-mese-di-dicembre.html",
@@ -58,12 +76,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "2d90de20d72bd3645e",
-      "title": "Ore 15.09 – Pensioni di dicembre, quattordicesima e importo aggiuntivo: beneficiari, limiti reddituali e modalità di pagamento",
-      "url": "https://www.fiscal-focus.it/news,190864",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Famiglie e CAF",
+      "id": "eb7d93c0a6158c0202",
+      "title": "Reverse charge IVA fino al 2030 via libera alla proroga UE",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4877-reverse-charge-iva-fino-al-2023-via-libera-alla-proroga-uehtml",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -76,6 +94,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "73feb3425e319c1de5",
+      "title": "Ore 13:00 - Saldo IMU 2026, per le aree fabbricabili rileva il valore venale in comune commercio",
+      "url": "https://www.fiscal-focus.it/news,190859",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "1c047328e124df5448",
       "title": "Ore 11:34 - Auto aziendali, maggiorazione del fringe benefit nel conguaglio 2026",
       "url": "https://www.fiscal-focus.it/news,190858",
@@ -85,21 +112,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "2d90de20d72bd3645e",
+      "title": "Ore 15.09 – Pensioni di dicembre, quattordicesima e importo aggiuntivo: beneficiari, limiti reddituali e modalità di pagamento",
+      "url": "https://www.fiscal-focus.it/news,190864",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "331acdb93bb9893e17",
       "title": "Ore 10:22 - Prima casa, la dichiarazione mendace comporta la decadenza dall’agevolazione",
       "url": "https://www.fiscal-focus.it/news,190856",
       "source": "Fiscal Focus",
       "published_at": "2026-12-01T23:00:00+00:00",
       "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "73feb3425e319c1de5",
-      "title": "Ore 13:00 - Saldo IMU 2026, per le aree fabbricabili rileva il valore venale in comune commercio",
-      "url": "https://www.fiscal-focus.it/news,190859",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -229,21 +256,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "8e94b8dc69b7b06417",
-      "title": "Ore 09:06 - IMU immobili merce, dichiarazione annuale tra obbligo e rischio di decadenza dall’esenzione",
-      "url": "https://www.fiscal-focus.it/news,190834",
+      "id": "972822f92fb3f16b1d",
+      "title": "Ore 11:36 - Locazioni turistiche, l’organizzazione dell’attività determina la natura imprenditoriale",
+      "url": "https://www.fiscal-focus.it/news,190836",
       "source": "Fiscal Focus",
       "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "f1aeb76e59aae7f0b6",
-      "title": "Ore 18:04 - Fusioni societarie, riporto delle eccedenze fiscali nei limiti del patrimonio netto contabile",
-      "url": "https://www.fiscal-focus.it/news,190841",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -256,15 +274,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "972822f92fb3f16b1d",
-      "title": "Ore 11:36 - Locazioni turistiche, l’organizzazione dell’attività determina la natura imprenditoriale",
-      "url": "https://www.fiscal-focus.it/news,190836",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "2613cde553697f80cb",
       "title": "Ore 14:20 - Cooperative agricole alluvionate, esonero contributivo con domanda entro il 21 dicembre 2026",
       "url": "https://www.fiscal-focus.it/news,190838",
@@ -274,12 +283,39 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "f1aeb76e59aae7f0b6",
+      "title": "Ore 18:04 - Fusioni societarie, riporto delle eccedenze fiscali nei limiti del patrimonio netto contabile",
+      "url": "https://www.fiscal-focus.it/news,190841",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "8e94b8dc69b7b06417",
+      "title": "Ore 09:06 - IMU immobili merce, dichiarazione annuale tra obbligo e rischio di decadenza dall’esenzione",
+      "url": "https://www.fiscal-focus.it/news,190834",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "1eb323038d25f8b482",
       "title": "Bonus mamme 2026: ultimi giorni per la domanda",
       "url": "https://www.informazionefiscale.it/bonus-mamme-2026-scadenza-domanda-inps",
       "source": "Informazione Fiscale",
       "published_at": "2026-11-30T14:16:59+00:00",
       "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "0a6bc026d3fe5bbea8",
+      "title": "Rottamazione delle cartelle in scadenza: mini proroga selettiva fino al 7 dicembre",
+      "url": "https://www.informazionefiscale.it/rottamazione-quinquies-cartelle-scadenza-proroga-chi-puo-pagare-7-dicembre",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-11-30T14:16:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -346,15 +382,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "aa8263f57e6994f738",
-      "title": "Pensioni dicembre 2026 quattordicesima e 15494 euro in pi",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4870-pensioni-dicembre-2026-quattordicesima-e-15494-euro-in-piu.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "95353a499fd9bf7fec",
       "title": "Obbligo SIISL per ex ILVA e indotto istruzioni INPS",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4873-obbligo-siisl-ex-ilva-e-indotto-istruzioni-inps.html",
@@ -364,11 +391,11 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "84beac8ff4a62777ac",
-      "title": "Ore 17.21 - Pensioni di dicembre più ricche, in arrivo quattordicesima e bonus fino a 154,94 euro",
-      "url": "https://www.fiscal-focus.it/news,190765",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-29T23:00:00+00:00",
+      "id": "aa8263f57e6994f738",
+      "title": "Pensioni dicembre 2026 quattordicesima e 15494 euro in pi",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4870-pensioni-dicembre-2026-quattordicesima-e-15494-euro-in-piu.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-30T00:00:00+00:00",
       "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato"
     },
@@ -379,6 +406,15 @@
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "84beac8ff4a62777ac",
+      "title": "Ore 17.21 - Pensioni di dicembre più ricche, in arrivo quattordicesima e bonus fino a 154,94 euro",
+      "url": "https://www.fiscal-focus.it/news,190765",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -400,21 +436,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "6ee0048e4e05e58e92",
-      "title": "Ore 09:12 - Bonus ristrutturazioni al 50% anche per il condòmino che sostiene integralmente le spes",
-      "url": "https://www.fiscal-focus.it/news,190745",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "f23384cf526c3b9db3",
       "title": "Ore 10:35 - Transizione 5.0, contributo diretto per le imprese escluse dal credito d’imposta",
       "url": "https://www.fiscal-focus.it/news,190746",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "6ee0048e4e05e58e92",
+      "title": "Ore 09:12 - Bonus ristrutturazioni al 50% anche per il condòmino che sostiene integralmente le spes",
+      "url": "https://www.fiscal-focus.it/news,190745",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -427,21 +463,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "429bd67d54b422a45c",
-      "title": "Le nuove specifiche tecniche per la fatturazione elettronica",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17551-le-nuove-specifiche-tecniche-per-la-fatturazione-elettronica.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "1fbf8e0c42740c4b73",
       "title": "Ristrutturazioni in condominio detrazione maggiorata sullintera spesa quando spetta",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4869-ristrutturazioni-in-condominio-detrazione-maggiorata-intera-spesa-quando-spetta.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-29T00:00:00+00:00",
       "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "429bd67d54b422a45c",
+      "title": "Le nuove specifiche tecniche per la fatturazione elettronica",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17551-le-nuove-specifiche-tecniche-per-la-fatturazione-elettronica.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -643,24 +679,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "79df9bda3d116aa34a",
-      "title": "ISEE verso la scadenza, rinnovo obbligatorio per i bonus nel 2027",
-      "url": "https://www.informazionefiscale.it/isee-2027-rinnovo-bonus-scadenza",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-11-26T10:36:54+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "884325a7edca335c46",
-      "title": "Parola d'Ordine: gestione dell'impresa e continuità aziendale, il focus con R. Lombardi, ODCEC Roma",
-      "url": "https://www.informazionefiscale.it/gestione-d-impresa-adeguati-assetti-oac-lombardi-ordine-roma",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-11-26T09:45:03+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "5c26d1d07395c813d6",
       "title": "Diritti dautore a non residenti quando non si applica la ritenuta del 30",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4846-diritti-dautore-a-non-residenti-quando-non-si-applica-la-ritenuta-del-30.html",
@@ -688,24 +706,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "418b20f872a56f073a",
-      "title": "Ore 15:55 - Rottamazione-quinquies degli enti locali: la decadenza non fa rivivere il giudizio estinto",
-      "url": "https://www.fiscal-focus.it/news,190626",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-25T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "4568dd8694cb816aec",
-      "title": "Ore 11.08 – Cooperanti all'estero con contratto di collaborazione, le regole su compensi, contributi e assicurazione",
-      "url": "https://www.fiscal-focus.it/news,190537",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-25T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "de0684beb666931323",
       "title": "Ore 18:00 - Conferimento dello studio professionale in STP: neutralità fiscale subordinata al requisito organizzativo",
       "url": "https://www.fiscal-focus.it/news,190628",
@@ -724,11 +724,20 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "af607af3e399a92678",
-      "title": "Bonus cuneo fiscale in pagamento da dicembre, quando conviene rinunciare",
-      "url": "https://www.informazionefiscale.it/bonus-cuneo-fiscale-naspi-pagamento-dicembre-quando-conviene-rinunciare",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-11-25T16:14:57+00:00",
+      "id": "4568dd8694cb816aec",
+      "title": "Ore 11.08 – Cooperanti all'estero con contratto di collaborazione, le regole su compensi, contributi e assicurazione",
+      "url": "https://www.fiscal-focus.it/news,190537",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-25T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "418b20f872a56f073a",
+      "title": "Ore 15:55 - Rottamazione-quinquies degli enti locali: la decadenza non fa rivivere il giudizio estinto",
+      "url": "https://www.fiscal-focus.it/news,190626",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-25T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
@@ -760,21 +769,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "c3919a48a4fd5ff8f3",
-      "title": "Detrazione IVA ristrutturazione immobili passaggio da strumentale ad abitazione",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4857-detrazione-iva-ristrutturazione-immobile-passaggio-da-strumentale-ad-abitatazione.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "373f6d30e831af8253",
       "title": "Legge 2142026 sul cinema cosa cambia per imprese e lavoratori",
       "url": "https://www.fiscoetasse.com/normativa-prassi/13621-legge-2142026-sul-cinema-cosa-cambia-per-imprese-e-lavoratori.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-25T00:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "c3919a48a4fd5ff8f3",
+      "title": "Detrazione IVA ristrutturazione immobili passaggio da strumentale ad abitazione",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4857-detrazione-iva-ristrutturazione-immobile-passaggio-da-strumentale-ad-abitatazione.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -787,21 +796,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "eb953510aa6964909b",
-      "title": "Ore 12:55 - Pensione in cumulo per i lavoratori delle organizzazioni internazionali: domanda online",
-      "url": "https://www.fiscal-focus.it/news,190427",
+      "id": "88a22479d597dce207",
+      "title": "Ore 16.24 – Contributi previdenziali non versati, la Cassazione esclude l'obbligo di chiamare in causa l'INPS",
+      "url": "https://www.fiscal-focus.it/news,190442",
       "source": "Fiscal Focus",
       "published_at": "2026-11-24T23:00:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "089f18ff20fa2e81d2",
-      "title": "Ore 11:02 - Cambio di destinazione d’uso: IVA detraibile sui lavori di ristrutturazione, limiti per le spese successive",
-      "url": "https://www.fiscal-focus.it/news,190425",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-24T23:00:00+00:00",
-      "category": "Locazioni e immobili",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -814,12 +814,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "88a22479d597dce207",
-      "title": "Ore 16.24 – Contributi previdenziali non versati, la Cassazione esclude l'obbligo di chiamare in causa l'INPS",
-      "url": "https://www.fiscal-focus.it/news,190442",
+      "id": "eb953510aa6964909b",
+      "title": "Ore 12:55 - Pensione in cumulo per i lavoratori delle organizzazioni internazionali: domanda online",
+      "url": "https://www.fiscal-focus.it/news,190427",
       "source": "Fiscal Focus",
       "published_at": "2026-11-24T23:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -829,6 +829,15 @@
       "source": "Fiscal Focus",
       "published_at": "2026-11-24T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "089f18ff20fa2e81d2",
+      "title": "Ore 11:02 - Cambio di destinazione d’uso: IVA detraibile sui lavori di ristrutturazione, limiti per le spese successive",
+      "url": "https://www.fiscal-focus.it/news,190425",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-24T23:00:00+00:00",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -895,24 +904,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "5f259f22e2e3c41d9c",
-      "title": "Ore 15:38 - Regime impatriati: agevolazione anche per chi lavora in smart working per un datore estero",
-      "url": "https://www.fiscal-focus.it/news,190408",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-23T23:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "96a77d9f4ef566f514",
-      "title": "Ore 14:25 - IMU precompilata: debutto previsto con il saldo 2027",
-      "url": "https://www.fiscal-focus.it/news,190407",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-23T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "d235134c0083f98e28",
       "title": "Ore 11.24 - SIISL e incentivi, anche l'UNILAV inviato dal portale regionale va collegato alla vacancy",
       "url": "https://www.fiscal-focus.it/news,190379",
@@ -931,11 +922,20 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "270d0a568d5018f7fa",
-      "title": "Esenzione IMU prima casa residenza e dimora necessarie anche durante i lavori",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4833-esenzione-imu-prima-casa-residenza-e-dimora-necessarie-anche-durante-i-lavori.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-23T00:00:00+00:00",
+      "id": "5f259f22e2e3c41d9c",
+      "title": "Ore 15:38 - Regime impatriati: agevolazione anche per chi lavora in smart working per un datore estero",
+      "url": "https://www.fiscal-focus.it/news,190408",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-23T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "96a77d9f4ef566f514",
+      "title": "Ore 14:25 - IMU precompilata: debutto previsto con il saldo 2027",
+      "url": "https://www.fiscal-focus.it/news,190407",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-23T23:00:00+00:00",
       "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato"
     },
@@ -953,13 +953,13 @@
     "Fiscal Focus",
     "Fisco e Tasse",
     "Informazione Fiscale",
+    "IPSOA Fisco",
     "LavoroSì",
     "Eutekne",
     "Euroconference News",
     "Redazione Fiscale"
   ],
   "feeds_failed": [
-    "IPSOA Fisco",
     "IPSOA Impresa"
   ],
   "other_sources": [
