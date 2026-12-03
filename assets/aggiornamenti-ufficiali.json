@@ -1,7 +1,31 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:44:37+00:00",
+  "updated_at": "2026-12-03T19:15:49+00:00",
   "items": [
+    {
+      "id": "6313f9392c9f87f5f2",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 24 novembre 2026",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06293/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-03T17:47:56+00:00"
+    },
+    {
+      "id": "65b06ebebbdd2c9846",
+      "title": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI ALESSANDRIA-ASTI - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06239/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-03T17:47:52+00:00"
+    },
+    {
+      "id": "46c840eeeb4dcaa521",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/03/26A06237/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-03T17:47:51+00:00"
+    },
     {
       "id": "b1ed8b0ff3a44e15b1",
       "title": "Apertura online della partita Iva attiva per artisti e professionisti",
@@ -25,14 +49,6 @@
       "source": "INPS Notizie",
       "category": "Lavoro e paghe",
       "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "id": "4120daba8b448ba68c",
-      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06225/SG",
-      "source": "Gazzetta Ufficiale - Serie Generale",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-12-02T17:58:10+00:00"
     },
     {
       "id": "33c3e81ab90eafe787",
