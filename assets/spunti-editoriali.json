@@ -1,8 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T20:49:22+00:00",
+  "updated_at": "2026-12-04T09:52:35+00:00",
   "publication_mode": "link_esterni_per_categoria",
   "items": [
+    {
+      "id": "f01703910b97b66eec",
+      "title": "Divisioni immobiliari e stime OMI: stop alle tasse sui conguagli fantasma",
+      "url": "https://www.informazionefiscale.it/divisioni-immobiliari-stime-OMI-conguagli-fantasma-divieto-abuso-statuto",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
     {
       "id": "64212f174a8d9a2510",
       "title": "Arriva il codice tributario, ma il cantiere della riforma è ancora aperto",
@@ -85,21 +94,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "aa0f802c054ec6b7db",
-      "title": "Ore 10:38 - Omaggi natalizi 2026: deducibilità, trattamento IVA e tracciabilità delle spese",
-      "url": "https://www.fiscal-focus.it/news,190938",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-02T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "92ae78cd781f82bc7b",
       "title": "Ore 12:25 - Locazioni brevi e turistiche: nuovo modello per la comunicazione di inizio attività",
       "url": "https://www.fiscal-focus.it/news,190940",
       "source": "Fiscal Focus",
       "published_at": "2026-12-02T23:00:00+00:00",
       "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "aa0f802c054ec6b7db",
+      "title": "Ore 10:38 - Omaggi natalizi 2026: deducibilità, trattamento IVA e tracciabilità delle spese",
+      "url": "https://www.fiscal-focus.it/news,190938",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-02T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -166,24 +175,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "331acdb93bb9893e17",
-      "title": "Ore 10:22 - Prima casa, la dichiarazione mendace comporta la decadenza dall’agevolazione",
-      "url": "https://www.fiscal-focus.it/news,190856",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "73feb3425e319c1de5",
-      "title": "Ore 13:00 - Saldo IMU 2026, per le aree fabbricabili rileva il valore venale in comune commercio",
-      "url": "https://www.fiscal-focus.it/news,190859",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "1c047328e124df5448",
       "title": "Ore 11:34 - Auto aziendali, maggiorazione del fringe benefit nel conguaglio 2026",
       "url": "https://www.fiscal-focus.it/news,190858",
@@ -193,12 +184,30 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "331acdb93bb9893e17",
+      "title": "Ore 10:22 - Prima casa, la dichiarazione mendace comporta la decadenza dall’agevolazione",
+      "url": "https://www.fiscal-focus.it/news,190856",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "7068f51cc0178efaa2",
       "title": "Ore 13.06 – Cooperative agricole colpite dalle alluvioni, domande di esonero contributivo entro il 21 dicembre",
       "url": "https://www.fiscal-focus.it/news,190863",
       "source": "Fiscal Focus",
       "published_at": "2026-12-01T23:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "73feb3425e319c1de5",
+      "title": "Ore 13:00 - Saldo IMU 2026, per le aree fabbricabili rileva il valore venale in comune commercio",
+      "url": "https://www.fiscal-focus.it/news,190859",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -265,21 +274,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "8b7e897303248de352",
-      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "d22a4a83e59fc6ad99",
       "title": "Enpaf 2027 contributi ridotti per specializzandi e pensionati",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4886-enpaf-2027-contributi-ridotti-per-specializzandi-e-pensionati.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "8b7e897303248de352",
+      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -310,6 +319,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "9f6ecca96b98e6db40",
+      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "f563ccb54dcd95319b",
       "title": "Soci lavoratori di SRL contributi INPS esclusi sugli utili non distribuiti",
       "url": "https://www.fiscoetasse.com/approfondimenti/17554-soci-lavoratori-di-srl-contribut-inps-esclusi-sugli-utili-non-distribuiti.html",
@@ -319,12 +337,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "9f6ecca96b98e6db40",
-      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
+      "id": "a8a06f82fe74552987",
+      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
+      "url": "https://www.fiscal-focus.it/news,190839",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -337,15 +355,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "972822f92fb3f16b1d",
-      "title": "Ore 11:36 - Locazioni turistiche, l’organizzazione dell’attività determina la natura imprenditoriale",
-      "url": "https://www.fiscal-focus.it/news,190836",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "2613cde553697f80cb",
       "title": "Ore 14:20 - Cooperative agricole alluvionate, esonero contributivo con domanda entro il 21 dicembre 2026",
       "url": "https://www.fiscal-focus.it/news,190838",
@@ -355,12 +364,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "a8a06f82fe74552987",
-      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
-      "url": "https://www.fiscal-focus.it/news,190839",
+      "id": "972822f92fb3f16b1d",
+      "title": "Ore 11:36 - Locazioni turistiche, l’organizzazione dell’attività determina la natura imprenditoriale",
+      "url": "https://www.fiscal-focus.it/news,190836",
       "source": "Fiscal Focus",
       "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -661,18 +670,18 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "00af7543a060a82798",
-      "title": "Ore 14.09 – Conferimento dello studio professionale in STP, neutralità fiscale garantita solo per il complesso organizzato",
-      "url": "https://www.fiscal-focus.it/news,190725",
+      "id": "abbd74a5c696bd8145",
+      "title": "Ore 17.25 – Rottamazione-quinquies degli enti locali, la decadenza dai benefici non riapre le controversie tributarie",
+      "url": "https://www.fiscal-focus.it/news,190727",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "abbd74a5c696bd8145",
-      "title": "Ore 17.25 – Rottamazione-quinquies degli enti locali, la decadenza dai benefici non riapre le controversie tributarie",
-      "url": "https://www.fiscal-focus.it/news,190727",
+      "id": "00af7543a060a82798",
+      "title": "Ore 14.09 – Conferimento dello studio professionale in STP, neutralità fiscale garantita solo per il complesso organizzato",
+      "url": "https://www.fiscal-focus.it/news,190725",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
@@ -715,12 +724,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "0637f564a31cc5a41f",
-      "title": "B&B e affittacamere nel mirino del Fisco: come sanare le omissioni sulle commissioni estere",
-      "url": "https://www.informazionefiscale.it/b-and-b-affittacamere-controlli-fisco-commissioni-estere-forfettari",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-11-26T12:32:18+00:00",
-      "category": "Locazioni e immobili",
+      "id": "17d9579e5df9487f07",
+      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -730,15 +739,6 @@
       "source": "Fisco e Tasse",
       "published_at": "2026-11-26T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "17d9579e5df9487f07",
-      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -868,6 +868,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "b758b604c27a9ce7ee",
+      "title": "Ore 09:12 - Cedolare secca per le locazioni alle imprese: le Sezioni Unite superano i limiti del Fisco",
+      "url": "https://www.fiscal-focus.it/news,190423",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-24T23:00:00+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "5240982e71553b970c",
       "title": "Ore 10:26 - Impatriati, il comportamento concludente supera l’errata scelta del forfettario",
       "url": "https://www.fiscal-focus.it/news,190424",
@@ -880,15 +889,6 @@
       "id": "089f18ff20fa2e81d2",
       "title": "Ore 11:02 - Cambio di destinazione d’uso: IVA detraibile sui lavori di ristrutturazione, limiti per le spese successive",
       "url": "https://www.fiscal-focus.it/news,190425",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-24T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "b758b604c27a9ce7ee",
-      "title": "Ore 09:12 - Cedolare secca per le locazioni alle imprese: le Sezioni Unite superano i limiti del Fisco",
-      "url": "https://www.fiscal-focus.it/news,190423",
       "source": "Fiscal Focus",
       "published_at": "2026-11-24T23:00:00+00:00",
       "category": "Locazioni e immobili",
