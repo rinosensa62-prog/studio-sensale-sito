@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T19:15:49+00:00",
+  "updated_at": "2026-12-04T08:43:12+00:00",
   "items": [
+    {
+      "id": "b1ed8b0ff3a44e15b1",
+      "title": "Apertura online della partita Iva attiva per artisti e professionisti",
+      "url": "https://www.fiscooggi.it/portale/-/apertura-online-della-partita-iva-attiva-per-artisti-e-professionisti",
+      "source": "FiscoOggi Attualità",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-03T18:54:00+00:00"
+    },
     {
       "id": "6313f9392c9f87f5f2",
       "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 24 novembre 2026",
@@ -27,14 +35,6 @@
       "published_at": "2026-12-03T17:47:51+00:00"
     },
     {
-      "id": "b1ed8b0ff3a44e15b1",
-      "title": "Apertura online della partita Iva attiva per artisti e professionisti",
-      "url": "https://www.fiscooggi.it/portale/-/apertura-online-della-partita-iva-attiva-per-artisti-e-professionisti",
-      "source": "FiscoOggi Attualità",
-      "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-12-03T09:58:00+00:00"
-    },
-    {
       "id": "42e73a50a7297b0ff5",
       "title": "Libretto famiglia e prestazioni occasionali: indicazioni operative",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
@@ -48,6 +48,22 @@
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.lavoratori-agricoli-rilevazione-retribuzioni-medie-2026.html",
       "source": "INPS Notizie",
       "category": "Lavoro e paghe",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "9243fa8318cb188833",
+      "title": "Presentato a Bari il cortometraggio “Tarzan”",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.presentato-a-bari-il-cortometraggio--tarzan-.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "8feda88d4f2cb99ec3",
+      "title": "Giornata delle persone con disabilità, Fiori: “Dobbiamo cambiare prospettiva, come ci ha insegnato Zanardi”",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.giornata-delle-persone-con-disabilita-fiori-dobbiamo-cambiare-prospettiva-come-ci-ha-insegnato-zanardi.html",
+      "source": "INAIL Notizie",
+      "category": "Famiglie e CAF",
       "published_at": "2026-12-03T00:00:00+00:00"
     },
     {
@@ -113,22 +129,6 @@
       "source": "INAIL Notizie",
       "category": "Lavoro e paghe",
       "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "d816e6c2fc0a95574b",
-      "title": "Pompei senza barriere, iniziativa inclusiva negli scavi con la Direzione territoriale Inail di Napoli e Anmil Campania",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.pompei-senza-barriere--iniziativa-inclusiva-negli-scavi-con-la-direzione-territoriale-inail-di-napoli-e-anmil-campania.html",
-      "source": "INAIL Notizie",
-      "category": "Famiglie e CAF",
-      "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "575132a12a22b292f8",
-      "title": "Tax credit cinema e videogiochi, online nuovi decreti sulle istruttorie",
-      "url": "https://www.fiscooggi.it/portale/-/tax-credit-cinema-e-videogiochi-online-nuovi-decreti-sulle-istruttorie",
-      "source": "FiscoOggi Attualità",
-      "category": "Bandi e finanziamenti",
-      "published_at": "2026-11-30T16:32:00+00:00"
     },
     {
       "id": "11fe67ccc834ebc70c",
