@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:43:12+00:00",
+  "updated_at": "2026-12-04T13:43:24+00:00",
   "items": [
+    {
+      "id": "3ed26563406fca9ab5",
+      "title": "Prima casa, sì al credito d’imposta per il riacquisto di una nuda proprietà",
+      "url": "https://www.fiscooggi.it/portale/-/prima-casa-s%C3%AC-al-credito-d-imposta-per-il-riacquisto-di-una-nuda-propriet%C3%A0",
+      "source": "FiscoOggi Normativa",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-04T12:23:00+00:00"
+    },
     {
       "id": "b1ed8b0ff3a44e15b1",
       "title": "Apertura online della partita Iva attiva per artisti e professionisti",
@@ -51,19 +59,19 @@
       "published_at": "2026-12-03T00:00:00+00:00"
     },
     {
-      "id": "9243fa8318cb188833",
-      "title": "Presentato a Bari il cortometraggio “Tarzan”",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.presentato-a-bari-il-cortometraggio--tarzan-.html",
-      "source": "INAIL Notizie",
-      "category": "Lavoro e paghe",
-      "published_at": "2026-12-03T00:00:00+00:00"
-    },
-    {
       "id": "8feda88d4f2cb99ec3",
       "title": "Giornata delle persone con disabilità, Fiori: “Dobbiamo cambiare prospettiva, come ci ha insegnato Zanardi”",
       "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.giornata-delle-persone-con-disabilita-fiori-dobbiamo-cambiare-prospettiva-come-ci-ha-insegnato-zanardi.html",
       "source": "INAIL Notizie",
       "category": "Famiglie e CAF",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "9243fa8318cb188833",
+      "title": "Presentato a Bari il cortometraggio “Tarzan”",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.presentato-a-bari-il-cortometraggio--tarzan-.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
       "published_at": "2026-12-03T00:00:00+00:00"
     },
     {
@@ -120,14 +128,6 @@
       "url": "https://www.agenziaentrate.gov.it/portale/-/zes-unica-intesa-tra-dipartimento-per-il-sud-e-agenzia-delle-entrate.-scambio-di-informazioni-e-monitoraggio-per-rafforzare-l-assistenza-alle-imprese",
       "source": "Agenzia delle Entrate",
       "category": "Aprire e gestire un’attività",
-      "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "37b00bcac56dc74b02",
-      "title": "Un nuovo Punto di assistenza del Centro protesi Inail ad Ancona per essere più vicini agli assistiti",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.un-nuovo-punto-di-assistenza-del-centro-protesi-inail-ad-ancona-per-essere-pi--vicini-agli-assistiti.html",
-      "source": "INAIL Notizie",
-      "category": "Lavoro e paghe",
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
