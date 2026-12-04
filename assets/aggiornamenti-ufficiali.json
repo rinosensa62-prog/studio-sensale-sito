@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T13:43:24+00:00",
+  "updated_at": "2026-12-04T18:17:52+00:00",
   "items": [
     {
       "id": "3ed26563406fca9ab5",
@@ -128,6 +128,22 @@
       "url": "https://www.agenziaentrate.gov.it/portale/-/zes-unica-intesa-tra-dipartimento-per-il-sud-e-agenzia-delle-entrate.-scambio-di-informazioni-e-monitoraggio-per-rafforzare-l-assistenza-alle-imprese",
       "source": "Agenzia delle Entrate",
       "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "37b00bcac56dc74b02",
+      "title": "Un nuovo Punto di assistenza del Centro protesi Inail ad Ancona per essere più vicini agli assistiti",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.un-nuovo-punto-di-assistenza-del-centro-protesi-inail-ad-ancona-per-essere-pi--vicini-agli-assistiti.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "id": "d816e6c2fc0a95574b",
+      "title": "Pompei senza barriere, iniziativa inclusiva negli scavi con la Direzione territoriale Inail di Napoli e Anmil Campania",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.pompei-senza-barriere--iniziativa-inclusiva-negli-scavi-con-la-direzione-territoriale-inail-di-napoli-e-anmil-campania.html",
+      "source": "INAIL Notizie",
+      "category": "Famiglie e CAF",
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
@@ -542,9 +558,10 @@
     "INAIL Avvisi",
     "Ministero del Lavoro",
     "MIMIT Notizie",
-    "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [],
+  "feeds_failed": [
+    "Gazzetta Ufficiale - Serie Generale"
+  ],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
