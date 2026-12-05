@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T18:17:52+00:00",
+  "updated_at": "2026-12-05T08:28:09+00:00",
   "items": [
     {
       "id": "3ed26563406fca9ab5",
@@ -8,7 +8,15 @@
       "url": "https://www.fiscooggi.it/portale/-/prima-casa-s%C3%AC-al-credito-d-imposta-per-il-riacquisto-di-una-nuda-propriet%C3%A0",
       "source": "FiscoOggi Normativa",
       "category": "Bandi e finanziamenti",
-      "published_at": "2026-12-04T12:23:00+00:00"
+      "published_at": "2026-12-04T18:00:00+00:00"
+    },
+    {
+      "id": "598c02d36bb81507a1",
+      "title": "Salute e sicurezza sul lavoro, l’Inail agli Stati generali della prevenzione",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.salute-e-sicurezza-sul-lavoro-l-inail-agli-stati-generali-della-prevenzione.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-04T00:00:00+00:00"
     },
     {
       "id": "b1ed8b0ff3a44e15b1",
@@ -558,10 +566,9 @@
     "INAIL Avvisi",
     "Ministero del Lavoro",
     "MIMIT Notizie",
+    "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [
-    "Gazzetta Ufficiale - Serie Generale"
-  ],
+  "feeds_failed": [],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
