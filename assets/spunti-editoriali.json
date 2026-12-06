@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-06T09:37:20+00:00",
+  "updated_at": "2026-12-06T19:38:09+00:00",
   "publication_mode": "link_esterni_per_categoria",
   "items": [
     {
@@ -85,21 +85,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "9d7d57f46ee845f178",
-      "title": "Ore 17:00 - Rottamazione: pagamenti entro il 7 dicembre, ma non per tutti",
-      "url": "https://www.fiscal-focus.it/news,191002",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "4ead0f65a6508bd0d7",
       "title": "Ore 16:10 - Partita IVA online per artisti e professionisti, operativo il nuovo servizio",
       "url": "https://www.fiscal-focus.it/news,191001",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "728e04d36287b6c36b",
+      "title": "Ore 10:23 - Testo unico IVA: non sanzionabile il richiamo alle norme previgenti in fattura",
+      "url": "https://www.fiscal-focus.it/news,190972",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-03T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -112,12 +112,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "f5864802bcd9360d04",
-      "title": "Ore 12:08 - Licenziamento via WhatsApp: valida la comunicazione scritta nella lingua madre del lavoratore",
-      "url": "https://www.fiscal-focus.it/news,190974",
+      "id": "60c162f7515d1339c2",
+      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
+      "url": "https://www.fiscal-focus.it/news,191000",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -130,21 +130,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "60c162f7515d1339c2",
-      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
-      "url": "https://www.fiscal-focus.it/news,191000",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "728e04d36287b6c36b",
-      "title": "Ore 10:23 - Testo unico IVA: non sanzionabile il richiamo alle norme previgenti in fattura",
-      "url": "https://www.fiscal-focus.it/news,190972",
+      "id": "9d7d57f46ee845f178",
+      "title": "Ore 17:00 - Rottamazione: pagamenti entro il 7 dicembre, ma non per tutti",
+      "url": "https://www.fiscal-focus.it/news,191002",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "f5864802bcd9360d04",
+      "title": "Ore 12:08 - Licenziamento via WhatsApp: valida la comunicazione scritta nella lingua madre del lavoratore",
+      "url": "https://www.fiscal-focus.it/news,190974",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-03T23:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -202,21 +202,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "585cbe721da44d4f6a",
-      "title": "Credito dimposta prima casa vale anche per la nuda propriet",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4899-credito-dimposta-prima-casa-vale-anche-per-la-nuda-proprieta.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "df1cfbff0411981263",
       "title": "Equo compenso professionisti senza albo il Consiglio di Stato frena",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4900-equo-compenso-professionisti-senza-albo-il-consiglio-di-stato-frena.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-03T00:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "585cbe721da44d4f6a",
+      "title": "Credito dimposta prima casa vale anche per la nuda propriet",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4899-credito-dimposta-prima-casa-vale-anche-per-la-nuda-proprieta.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -319,21 +319,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "7068f51cc0178efaa2",
-      "title": "Ore 13.06 – Cooperative agricole colpite dalle alluvioni, domande di esonero contributivo entro il 21 dicembre",
-      "url": "https://www.fiscal-focus.it/news,190863",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "73feb3425e319c1de5",
       "title": "Ore 13:00 - Saldo IMU 2026, per le aree fabbricabili rileva il valore venale in comune commercio",
       "url": "https://www.fiscal-focus.it/news,190859",
       "source": "Fiscal Focus",
       "published_at": "2026-12-01T23:00:00+00:00",
       "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "7068f51cc0178efaa2",
+      "title": "Ore 13.06 – Cooperative agricole colpite dalle alluvioni, domande di esonero contributivo entro il 21 dicembre",
+      "url": "https://www.fiscal-focus.it/news,190863",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-01T23:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -427,9 +427,9 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "f563ccb54dcd95319b",
-      "title": "Soci lavoratori di SRL contributi INPS esclusi sugli utili non distribuiti",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17554-soci-lavoratori-di-srl-contribut-inps-esclusi-sugli-utili-non-distribuiti.html",
+      "id": "748cbf003b4d9e4274",
+      "title": "Agricoltura esonero contributivo alluvioni domande entro il 2112",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4876-agricoltura-esonero-contributivo-alluvioni-domande-entro-il-2112.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "category": "Lavoro e paghe",
@@ -445,18 +445,9 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "748cbf003b4d9e4274",
-      "title": "Agricoltura esonero contributivo alluvioni domande entro il 2112",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4876-agricoltura-esonero-contributivo-alluvioni-domande-entro-il-2112.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "8b7e897303248de352",
-      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
+      "id": "f563ccb54dcd95319b",
+      "title": "Soci lavoratori di SRL contributi INPS esclusi sugli utili non distribuiti",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17554-soci-lavoratori-di-srl-contribut-inps-esclusi-sugli-utili-non-distribuiti.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "category": "Lavoro e paghe",
@@ -472,6 +463,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "8b7e897303248de352",
+      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "9f6ecca96b98e6db40",
       "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
       "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
@@ -481,21 +481,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "2613cde553697f80cb",
-      "title": "Ore 14:20 - Cooperative agricole alluvionate, esonero contributivo con domanda entro il 21 dicembre 2026",
-      "url": "https://www.fiscal-focus.it/news,190838",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "a8a06f82fe74552987",
       "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
       "url": "https://www.fiscal-focus.it/news,190839",
       "source": "Fiscal Focus",
       "published_at": "2026-11-30T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "2613cde553697f80cb",
+      "title": "Ore 14:20 - Cooperative agricole alluvionate, esonero contributivo con domanda entro il 21 dicembre 2026",
+      "url": "https://www.fiscal-focus.it/news,190838",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -625,12 +625,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "f23384cf526c3b9db3",
-      "title": "Ore 10:35 - Transizione 5.0, contributo diretto per le imprese escluse dal credito d’imposta",
-      "url": "https://www.fiscal-focus.it/news,190746",
+      "id": "84beac8ff4a62777ac",
+      "title": "Ore 17.21 - Pensioni di dicembre più ricche, in arrivo quattordicesima e bonus fino a 154,94 euro",
+      "url": "https://www.fiscal-focus.it/news,190765",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
-      "category": "Bandi e finanziamenti",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -643,12 +643,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "84beac8ff4a62777ac",
-      "title": "Ore 17.21 - Pensioni di dicembre più ricche, in arrivo quattordicesima e bonus fino a 154,94 euro",
-      "url": "https://www.fiscal-focus.it/news,190765",
+      "id": "f23384cf526c3b9db3",
+      "title": "Ore 10:35 - Transizione 5.0, contributo diretto per le imprese escluse dal credito d’imposta",
+      "url": "https://www.fiscal-focus.it/news,190746",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
-      "category": "Famiglie e CAF",
+      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -697,21 +697,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "499a2f25627924d767",
-      "title": "Esodati Transizione 50 contributi per autoproduzione di energia e certificazioni",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4868-esodati-transizione-50-contributi-per-autoproduzione-di-energia-e-certificazioni.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "1fbf8e0c42740c4b73",
       "title": "Ristrutturazioni in condominio detrazione maggiorata sullintera spesa quando spetta",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4869-ristrutturazioni-in-condominio-detrazione-maggiorata-intera-spesa-quando-spetta.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-29T00:00:00+00:00",
       "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "499a2f25627924d767",
+      "title": "Esodati Transizione 50 contributi per autoproduzione di energia e certificazioni",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4868-esodati-transizione-50-contributi-per-autoproduzione-di-energia-e-certificazioni.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -760,21 +760,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "00af7543a060a82798",
-      "title": "Ore 14.09 – Conferimento dello studio professionale in STP, neutralità fiscale garantita solo per il complesso organizzato",
-      "url": "https://www.fiscal-focus.it/news,190725",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-26T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "9920bfbe9119c0305d",
       "title": "Ore 15.52 – Dogane, dal dicembre 2027 informazioni vincolanti anche sul valore delle merci: maggiore certezza per le imprese",
       "url": "https://www.fiscal-focus.it/news,190726",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "00af7543a060a82798",
+      "title": "Ore 14.09 – Conferimento dello studio professionale in STP, neutralità fiscale garantita solo per il complesso organizzato",
+      "url": "https://www.fiscal-focus.it/news,190725",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-26T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -805,15 +805,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "de0684beb666931323",
-      "title": "Ore 18:00 - Conferimento dello studio professionale in STP: neutralità fiscale subordinata al requisito organizzativo",
-      "url": "https://www.fiscal-focus.it/news,190628",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-25T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "418b20f872a56f073a",
       "title": "Ore 15:55 - Rottamazione-quinquies degli enti locali: la decadenza non fa rivivere il giudizio estinto",
       "url": "https://www.fiscal-focus.it/news,190626",
@@ -832,6 +823,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "4568dd8694cb816aec",
+      "title": "Ore 11.08 – Cooperanti all'estero con contratto di collaborazione, le regole su compensi, contributi e assicurazione",
+      "url": "https://www.fiscal-focus.it/news,190537",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-25T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "015374674ddc547e3a",
       "title": "Ore 12.47 – Radiazioni ionizzanti, nuovo Archivio nazionale per monitorare l'esposizione dei lavoratori",
       "url": "https://www.fiscal-focus.it/news,190539",
@@ -841,12 +841,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "4568dd8694cb816aec",
-      "title": "Ore 11.08 – Cooperanti all'estero con contratto di collaborazione, le regole su compensi, contributi e assicurazione",
-      "url": "https://www.fiscal-focus.it/news,190537",
+      "id": "de0684beb666931323",
+      "title": "Ore 18:00 - Conferimento dello studio professionale in STP: neutralità fiscale subordinata al requisito organizzativo",
+      "url": "https://www.fiscal-focus.it/news,190628",
       "source": "Fiscal Focus",
       "published_at": "2026-11-25T23:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -868,21 +868,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "c3919a48a4fd5ff8f3",
-      "title": "Detrazione IVA ristrutturazione immobili passaggio da strumentale ad abitazione",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4857-detrazione-iva-ristrutturazione-immobile-passaggio-da-strumentale-ad-abitatazione.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "373f6d30e831af8253",
       "title": "Legge 2142026 sul cinema cosa cambia per imprese e lavoratori",
       "url": "https://www.fiscoetasse.com/normativa-prassi/13621-legge-2142026-sul-cinema-cosa-cambia-per-imprese-e-lavoratori.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-25T00:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "c3919a48a4fd5ff8f3",
+      "title": "Detrazione IVA ristrutturazione immobili passaggio da strumentale ad abitazione",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4857-detrazione-iva-ristrutturazione-immobile-passaggio-da-strumentale-ad-abitatazione.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -953,14 +953,14 @@
     "Fiscal Focus",
     "Fisco e Tasse",
     "Informazione Fiscale",
-    "IPSOA Impresa",
+    "IPSOA Fisco",
     "LavoroSì",
     "Eutekne",
     "Euroconference News",
     "Redazione Fiscale"
   ],
   "feeds_failed": [
-    "IPSOA Fisco"
+    "IPSOA Impresa"
   ],
   "other_sources": [
     {
