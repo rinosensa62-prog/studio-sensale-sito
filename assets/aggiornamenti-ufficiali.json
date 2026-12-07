@@ -1,7 +1,39 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T08:28:09+00:00",
+  "updated_at": "2026-12-07T18:19:16+00:00",
   "items": [
+    {
+      "id": "416cb2da6ad194f851",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06386/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-07T17:03:12+00:00"
+    },
+    {
+      "id": "a45a499b1aed369d09",
+      "title": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - DIPARTIMENTO PER LE POLITICHE IN FAVORE DELLE PERSONE CON DISABILITA' - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06384/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-07T17:03:11+00:00"
+    },
+    {
+      "id": "0cb616efdde8b02d85",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 20 novembre 2026",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06345/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-07T17:03:07+00:00"
+    },
+    {
+      "id": "cf95357e40750b1544",
+      "title": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO, TURISMO E AGRICOLTURA DI BOLZANO - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06347/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-07T17:03:07+00:00"
+    },
     {
       "id": "3ed26563406fca9ab5",
       "title": "Prima casa, sì al credito d’imposta per il riacquisto di una nuda proprietà",
@@ -123,35 +155,11 @@
       "published_at": "2026-12-01T18:55:00+00:00"
     },
     {
-      "id": "eb00fdb88596941167",
-      "title": "Calendario della solidarietà 2026, l’Agenzia in campo per il sociale",
-      "url": "https://www.fiscooggi.it/portale/-/calendario-della-solidariet%C3%A0-2026-l-agenzia-in-campo-per-il-sociale",
-      "source": "FiscoOggi Attualità",
-      "category": "Lavoro e paghe",
-      "published_at": "2026-12-01T14:33:00+00:00"
-    },
-    {
       "id": "76d35f23a08577e1bc",
       "title": "ZES Unica, intesa tra Dipartimento per il Sud e Agenzia delle entrate. Scambio di informazioni e monitoraggio per rafforzare l’assistenza alle imprese (comunicato stampa)",
       "url": "https://www.agenziaentrate.gov.it/portale/-/zes-unica-intesa-tra-dipartimento-per-il-sud-e-agenzia-delle-entrate.-scambio-di-informazioni-e-monitoraggio-per-rafforzare-l-assistenza-alle-imprese",
       "source": "Agenzia delle Entrate",
       "category": "Aprire e gestire un’attività",
-      "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "37b00bcac56dc74b02",
-      "title": "Un nuovo Punto di assistenza del Centro protesi Inail ad Ancona per essere più vicini agli assistiti",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.un-nuovo-punto-di-assistenza-del-centro-protesi-inail-ad-ancona-per-essere-pi--vicini-agli-assistiti.html",
-      "source": "INAIL Notizie",
-      "category": "Lavoro e paghe",
-      "published_at": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "id": "d816e6c2fc0a95574b",
-      "title": "Pompei senza barriere, iniziativa inclusiva negli scavi con la Direzione territoriale Inail di Napoli e Anmil Campania",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.pompei-senza-barriere--iniziativa-inclusiva-negli-scavi-con-la-direzione-territoriale-inail-di-napoli-e-anmil-campania.html",
-      "source": "INAIL Notizie",
-      "category": "Famiglie e CAF",
       "published_at": "2026-12-01T00:00:00+00:00"
     },
     {
@@ -177,14 +185,6 @@
       "source": "INPS Notizie",
       "category": "Aprire e gestire un’attività",
       "published_at": "2026-11-30T00:00:00+00:00"
-    },
-    {
-      "id": "0dc3af86f20f0d1fdb",
-      "title": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO, TURISMO E AGRICOLTURA DI BOLZANO - COMUNICATO",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06197/SG",
-      "source": "Gazzetta Ufficiale - Serie Generale",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-11-28T10:50:53+00:00"
     },
     {
       "id": "65babd6c1890f6263a",
@@ -249,14 +249,6 @@
       "source": "FiscoOggi Attualità",
       "category": "Dichiarazioni e Fisco",
       "published_at": "2026-11-26T14:59:00+00:00"
-    },
-    {
-      "id": "93ea9dcb09e8009d18",
-      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/25/26A06128/SG",
-      "source": "Gazzetta Ufficiale - Serie Generale",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-11-25T18:34:24+00:00"
     },
     {
       "id": "e661bff17b52fb5a0a",
