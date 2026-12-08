@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T18:19:16+00:00",
+  "updated_at": "2026-12-08T08:41:07+00:00",
   "items": [
     {
       "id": "416cb2da6ad194f851",
@@ -33,6 +33,14 @@
       "source": "Gazzetta Ufficiale - Serie Generale",
       "category": "Aprire e gestire un’attività",
       "published_at": "2026-12-07T17:03:07+00:00"
+    },
+    {
+      "id": "4882e27d502b518bda",
+      "title": "Folgaria, al via lo stage sugli sport invernali per gli assistiti del Centro protesi Inail",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.folgaria-al-via-lo-stage-sugli-sport-invernali-per-gli-assistiti-del-centro-protesi-inail.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-07T00:00:00+00:00"
     },
     {
       "id": "3ed26563406fca9ab5",
@@ -145,14 +153,6 @@
       "source": "FiscoOggi Attualità",
       "category": "Dichiarazioni e Fisco",
       "published_at": "2026-12-02T09:30:00+00:00"
-    },
-    {
-      "id": "5d452904f69f1a9220",
-      "title": "Entrate e Dipartimento per il Sud, accordo triennale sulla Zes unica",
-      "url": "https://www.fiscooggi.it/portale/-/entrate-e-dipartimento-per-il-sud-accordo-triennale-sulla-zes-unica",
-      "source": "FiscoOggi Attualità",
-      "category": "Bandi e finanziamenti",
-      "published_at": "2026-12-01T18:55:00+00:00"
     },
     {
       "id": "76d35f23a08577e1bc",
