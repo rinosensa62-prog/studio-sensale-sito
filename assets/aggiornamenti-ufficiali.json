@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T08:41:07+00:00",
+  "updated_at": "2026-12-09T14:09:17+00:00",
   "items": [
+    {
+      "id": "50813073fc5dc845b8",
+      "title": "Compensi artistici esteri: ritenuta non dovuta in Italia",
+      "url": "https://www.fiscooggi.it/portale/-/compensi-artistici-esteri-ritenuta-non-dovuta-in-italia",
+      "source": "FiscoOggi Normativa",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-09T10:46:00+00:00"
+    },
     {
       "id": "416cb2da6ad194f851",
       "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
@@ -145,14 +153,6 @@
       "source": "FiscoOggi Attualità",
       "category": "Locazioni e immobili",
       "published_at": "2026-12-02T14:53:00+00:00"
-    },
-    {
-      "id": "93af60019846c30398",
-      "title": "Dal Mese Edufin ai banchi di scuola: il dialogo con i giovani continua",
-      "url": "https://www.fiscooggi.it/portale/-/dal-mese-edufin-ai-banchi-di-scuola-il-dialogo-con-i-giovani-continua",
-      "source": "FiscoOggi Attualità",
-      "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-12-02T09:30:00+00:00"
     },
     {
       "id": "76d35f23a08577e1bc",
