@@ -1,7 +1,47 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:09:17+00:00",
+  "updated_at": "2026-12-09T18:33:31+00:00",
   "items": [
+    {
+      "id": "2077018344003f0d24",
+      "title": "Dismissione credenziali Sister, più tempo per i professionisti",
+      "url": "https://www.fiscooggi.it/portale/-/dismissione-credenziali-sister-",
+      "source": "FiscoOggi Normativa",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-09T17:47:00+00:00"
+    },
+    {
+      "id": "206c3a296c1a5a25d2",
+      "title": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI PORDENONE - UDINE - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06421/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-09T17:35:42+00:00"
+    },
+    {
+      "id": "136f160b6b50521a13",
+      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26A06407/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-09T17:35:40+00:00"
+    },
+    {
+      "id": "12c5cf4a586b5a79ec",
+      "title": "Acconti plusvalenze Ires 2026, possibile il metodo previsionale",
+      "url": "https://www.fiscooggi.it/portale/-/acconti-plusvalenze-ires-2026-possibile-il-metodo-previsionale",
+      "source": "FiscoOggi Normativa",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-09T15:20:00+00:00"
+    },
+    {
+      "id": "49f0eac4bd3c1ebc3f",
+      "title": "Spazio: Comint esprime soddisfazione per l’intesa Italia-NASA e definisce le priorità italiane per la Ministeriale ESA",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/spazio-comint-esprime-soddisfazione-per-lintesa-italia-nasa-e-definisce-le-priorita-italiane-per-la-ministeriale-esa",
+      "source": "MIMIT Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-09T14:42:33+00:00"
+    },
     {
       "id": "50813073fc5dc845b8",
       "title": "Compensi artistici esteri: ritenuta non dovuta in Italia",
@@ -11,12 +51,12 @@
       "published_at": "2026-12-09T10:46:00+00:00"
     },
     {
-      "id": "416cb2da6ad194f851",
-      "title": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06386/SG",
-      "source": "Gazzetta Ufficiale - Serie Generale",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-12-07T17:03:12+00:00"
+      "id": "25a9d138dcbe1e3fa6",
+      "title": "Modifiche al provvedimento del Direttore dell’Agenzia delle entrate del 13 ottobre 2026, n. 278149, recante la dismissione delle credenziali Sister per l’accesso ai servizi telematici di pub",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10549682/AGEDC001_417615_2026_3103.pdf+Provvedimento+credenziali+sister+del+9+dicembre+2026.pdf/40956f55-cb18-b3a5-de19-e12423efef2a",
+      "source": "Agenzia delle Entrate",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-09T00:00:00+00:00"
     },
     {
       "id": "a45a499b1aed369d09",
