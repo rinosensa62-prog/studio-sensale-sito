@@ -234,7 +234,16 @@ def build(fetcher=fetch, now=None, previous=None, verify=articolo_gratuito):
                 record["status"] = "accesso_gratuito_verificato"
                 verified.append(record)
     print(f"Verifica gratuiti: {len(verified)}/{len(unique_urls)}", file=sys.stderr)
-    entries = verified
+    # Se esiste già una fonte istituzionale sullo stesso argomento, preferiscila.
+    # Il file specialistico non deve duplicare i titoli istituzionali.
+    official_path = OUTPUT.parent / "aggiornamenti-ufficiali.json"
+    try:
+        official = json.loads(official_path.read_text(encoding="utf-8"))
+        official_topics = {editorial_topic(x.get("title", "")) for x in official.get("items", [])}
+        official_topics.discard(None)
+    except (OSError, ValueError, TypeError):
+        official_topics = set()
+    entries = [x for x in verified if editorial_topic(x["title"]) not in official_topics]
     old_urls = {x.get('url'): x for x in previous.get('items', []) if isinstance(x, dict)}
     for entry in entries:
         prior = old_urls.get(entry['url'])
