@@ -34,6 +34,10 @@ class EditorialTests(unittest.TestCase):
     def test_esclusione_send_indebiti(self):
         self.assertIsNone(m.classify('Indebiti INPS dal 2027 notifiche online con SEND cosa cambia'))
         self.assertEqual(m.parse(sample(title='Indebiti INPS dal 2027 notifiche online con SEND cosa cambia'),FEED,NOW),[])
+    def test_esclusione_notizie_solo_professionali(self):
+        self.assertIsNone(m.classify('Riforma ordinamento commercialisti'))
+        self.assertIsNone(m.classify('Dati fiscali accessibili via API cosa cambia per i professionisti dal 2027'))
+        self.assertEqual(m.classify('Prima casa: credito d’imposta per nuda proprietà'), 'Locazioni e immobili')
     def test_classificazione_tematica(self):
         self.assertEqual(m.classify('IMU 2027: pagamento PagoPA'),'Successioni e tributi locali')
         self.assertEqual(m.classify('Contratti di locazione, cedolare secca'),'Locazioni e immobili')

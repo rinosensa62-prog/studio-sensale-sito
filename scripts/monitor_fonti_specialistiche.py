@@ -22,6 +22,11 @@ except ImportError:
     from scripts.fonti_web_pubbliche import collect_public_site
     from scripts.verifica_accesso_gratuito import articolo_gratuito
 
+try:
+    from aggiorna_fonti import editorial_reject, editorial_category, editorial_topic
+except ImportError:
+    from scripts.aggiorna_fonti import editorial_reject, editorial_category, editorial_topic
+
 OUTPUT = Path(__file__).resolve().parent.parent / "assets" / "spunti-editoriali.json"
 # Feed RSS reperiti dalla pagina RSS pubblica di Fiscal Focus.
 FEEDS = (
@@ -96,8 +101,11 @@ CATEGORY_PATTERNS = (
 
 def classify(title):
     """Una sola delle sette categorie; un titolo ambiguo rimane fuori dal sito."""
-    if not isinstance(title, str) or EXCLUDED_NEWS.search(title) or EXCLUDE.search(title):
+    if not isinstance(title, str) or editorial_reject(title) or EXCLUDED_NEWS.search(title) or EXCLUDE.search(title):
         return None
+    preferred = editorial_category(title)
+    if preferred:
+        return preferred
     for category, pattern in CATEGORY_PATTERNS:
         if re.search(pattern, title, re.I):
             return category
@@ -227,11 +235,18 @@ def build(fetcher=fetch, now=None, previous=None, verify=articolo_gratuito):
                 verified.append(record)
     print(f"Verifica gratuiti: {len(verified)}/{len(unique_urls)}", file=sys.stderr)
     entries = verified
+    old_urls = {x.get('url'): x for x in previous.get('items', []) if isinstance(x, dict)}
+    for entry in entries:
+        prior = old_urls.get(entry['url'])
+        if prior and prior.get('added_at'):
+            entry['added_at'] = prior['added_at']
+        elif prior is None:
+            entry['added_at'] = now.isoformat(timespec='seconds')
     entries.sort(key=lambda x: x["published_at"], reverse=True)
     archive, seen_urls, seen_titles, counts = [], set(), set(), {}
     for item in entries:
         source = item["source"]
-        title_key = re.sub(r'\W+', ' ', item["title"].casefold()).strip()
+        title_key = editorial_topic(item['title']) or re.sub(r'\W+', ' ', item["title"].casefold()).strip()
         if (item["url"] in seen_urls or title_key in seen_titles or
             counts.get(source, 0) >= 35):
             continue

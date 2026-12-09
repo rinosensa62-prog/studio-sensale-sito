@@ -28,6 +28,12 @@ class ParserTests(unittest.TestCase):
     def test_no_fabricated_news(self):
         self.assertIsNone(m.classify('Comunicato stampa di apertura della mostra'))
         self.assertEqual(m.parse(rss(title='Concorso per nuovi dipendenti'), SOURCE, NOW), [])
+    def test_editorial_customer_filter(self):
+        for title in ('MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO', 'Riforma ordinamento commercialisti', 'Folgaria: stage sugli sport invernali per gli assistiti INAIL', 'INAIL agli Stati generali della prevenzione', 'Dismissione credenziali Sister, più tempo per i professionisti'):
+            self.assertIsNone(m.classify(title), title)
+        self.assertEqual(m.classify('Prima casa: credito d’imposta per la nuda proprietà'), 'Locazioni e immobili')
+        self.assertEqual(m.classify('Contributi per disabilità e grave malattia: pubblicato bando 2026'), 'Famiglie e CAF')
+        self.assertEqual(m.headline_key('Prima casa: credito d’imposta per la nuda proprietà'), m.headline_key('Credito d’imposta prima casa anche per nuda proprietà'))
     def test_atom_feed(self):
         doc = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Partita IVA e obblighi fiscali</title><link rel="alternate" href="https://www.inps.it/info/partita-iva"/><updated>2026-11-18T12:00:00Z</updated></entry></feed>'
         self.assertEqual(len(m.parse(doc, SOURCE, NOW)), 1)

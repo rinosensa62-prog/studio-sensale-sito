@@ -42,6 +42,49 @@ GENERIC_INPS = re.compile(r'^(?:circolare|messaggio)\s+numero\s+\d+\s+del\s+\d{2
 # Esclusione editoriale esplicita dello Studio (20/11/2026): notizia SEND/recupero indebiti INPS.
 EXCLUDED_URL_PARTS = ('piattaforma-send-notifiche-degli-indebiti', 'messaggio-numero-3801-del-19-11-2026')
 
+
+# Regole editoriali dello Studio: il lettore e' il contribuente, non l'addetto ai lavori.
+EDITORIAL_REJECT = re.compile(r'''(?:\b(?:camera di commercio|ministero delle imprese e del made in italy|presidenza del consiglio dei ministri)\b.{0,150}\s[-–]\s(?:comunicato|decreto)(?:\s+\d{1,2}\s+\w+\s+\d{4})?\s*$|\b(?:riforma|ordinamento|elezioni)\b.{0,60}\b(?:ordine|ordini|commercialisti|ordinistic\w*)\b|\b(?:equ[oà] compenso|vi[.\s]?dico[.\s]?web|credenziali sister|docfa e pregeo|pregeo e docfa|conferimento dello studio professionale|dati fiscali accessibili via api|f24 e isa direttamente nei gestionali)\b|\b(?:osservatorio|stati generali|cortometraggio|calendario della solidariet[aà]|mese edufin|stage sugli sport|giornata delle persone con disabilit[aà]|evento per avvicinare|intesa italia.nasa|spazio: comint|protocollo d.intesa|commissione sull.anagrafe tributaria|rilevazione retribuzioni medie|calcio professionistico e salute|ustioni e cicatrici|accordo triennale sulla zes|zes unica.{0,30}intesa|intesa.{0,50}zes unica|si rafforza la cooperazione)\b)''', re.I)
+EDITORIAL_OVERRIDES = (
+    ("Successioni e tributi locali", r'''\b(?:imu|tari|tasi|succession\w*|eredit\w*|imposta provinciale di trascrizione)\b'''),
+    ("Locazioni e immobili", r'''\b(?:prima casa|nuda propriet\w*|locazion\w*|affitt\w*|cedolare secca|fabbricat\w*|ristrutturazion\w*|ecobonus)\b'''),
+    ("Famiglie e CAF", r'''\b(?:libretto famiglia|disabilit\w*|grave malatti\w*|gestione separata.{0,30}ricongiunzion\w*|pension\w*|assegno unico|assegno di inclusione|bonus mamm\w*|naspi|campagna red|isee)\b'''),
+    ("Lavoro e paghe", r'''\b(?:esonero contributiv\w*|contributi lavoratori domestici|contributi dei lavoratori domestici|uniemens|siisl|rivalutazione del tfr)\b'''),
+    ("Bandi e finanziamenti", r'''\b(?:marchi\+|brevetti\+|transizione 5[.,]0|transizione 50|startup innovativ\w*|start.up innovativ\w*)'''),
+    ("Aprire e gestire un’attività", r'''\b(?:apertura.{0,25}partit[ae] iva|partit[ae] iva.{0,25}apertura|regime forfettari\w*)\b'''),
+)
+EDITORIAL_TOPICS = (
+    ("prima-casa-nuda", r'''(?:prima casa.*nuda propriet|nuda propriet.*prima casa)'''),
+    ("partita-iva-online", r'''(?:partita iva.*(?:apertura online|nuovo servizio|online per artisti)|apertura.{0,25}(?:online|digitale).{0,30}partita iva|apertura partita iva.*(?:digitale|artist))'''),
+    ("pensioni-dicembre-extra", r'''(?:pension.*dicembre.*(?:quattordicesima|154[,.]?94|importi extra)|pension.*importi extra.*dicembre)'''),
+    ("alluvioni-cooperative", r'''(?:alluvion.*(?:cooperative|esonero)|cooperative.*alluvion|agricoltura.*esonero.*alluvion)'''),
+    ("locazioni-modulo", r'''(?:locazioni brevi.*(?:modul|comunicazione di inizio)|locazioni brevi.*inizio attivit)'''),
+    ("reverse-charge-2030", r'''reverse charge.*2030'''),
+    ("testo-unico-iva-fattura", r'''testo unico iva.*(?:sanzion|riferimenti normativi)'''),
+    ("precompilata-mensa", r'''(?:precompilata.*(?:mensa|scuolabus)|mensa.*scuolabus)'''),
+    ("siisl-assunzioni", r'''(?:siisl.*(?:bonus assunzion|vacancy|assunzioni agevolate)|assunzioni agevolate.*siisl)'''),
+    ("sgravi-marittimi", r'''(?:marittim.*(?:esonero|sgrav)|gente di mare.*esonero)'''),
+    ("tregua-fiscale-dicembre", r'''(?:avvisi bonari.*(?:stop|dicembre)|tregua di natale.*(?:fisco|controlli)|fisco.*tregua di natale)'''),
+)
+
+def editorial_reject(title):
+    if not isinstance(title, str):
+        return True
+    return bool(EDITORIAL_REJECT.search(title) or (re.search(r'\b(?:manovra|legge di bilancio)\b', title, re.I) and re.search(r'\b(?:verso|in stallo|sfuma|esclus[oi]|penalizza|ipotesi)\b', title, re.I)) or re.search(r'\bregime forfettario.{0,20}ibrido\b', title, re.I))
+
+def editorial_category(title):
+    for category, pattern in EDITORIAL_OVERRIDES:
+        if re.search(pattern, title, re.I):
+            return category
+    return None
+
+def editorial_topic(title):
+    for topic, pattern in EDITORIAL_TOPICS:
+        if re.search(pattern, title, re.I):
+            return topic
+    return None
+
+
 def excluded_news(title, url=''):
     title = (title or '').lower()
     url = (url or '').lower()
@@ -52,7 +95,7 @@ def headline_key(title):
     # Normalizzazione di punteggiatura/spazi per deduplicare notizie identiche.
     import unicodedata
     folded = unicodedata.normalize('NFKD', title).encode('ascii', 'ignore').decode('ascii')
-    return re.sub(r'[^a-z0-9]+', ' ', folded.lower()).strip()
+    return editorial_topic(title) or re.sub(r'[^a-z0-9]+', ' ', folded.lower()).strip()
 
 def simple(tag):
     return tag.rsplit('}', 1)[-1].split(':')[-1].lower()
@@ -115,8 +158,11 @@ def official_url(raw, institution_host):
         return None
 
 def classify(title):
-    if excluded_news(title) or re.search(REJECT, title, re.I) or GENERIC_INPS.match(title):
+    if editorial_reject(title) or excluded_news(title) or re.search(REJECT, title, re.I) or GENERIC_INPS.match(title):
         return None
+    preferred = editorial_category(title)
+    if preferred:
+        return preferred
     # Agevolazioni per disabilita e ISEE sono temi CAF, non bandi impresa.
     if re.search(r'agevolazion\w* disabil|acquisto auto cointestat|\bisee\b|bonus mamm|assegno unico', title, re.I):
         return 'Famiglie e CAF'
@@ -157,9 +203,9 @@ def parse(xml_bytes, source, now):
             # permanente specifico all'atto (e non solo al fascicolo).
             title = description[:190]
         # Escludi selezioni di personale e titoli privi di contesto anche con sommario pertinente.
-        if re.search(REJECT, title, re.I) or GENERIC_INPS.match(title):
+        if editorial_reject(title) or re.search(REJECT, title, re.I) or GENERIC_INPS.match(title):
             continue
-        group = classify(title) or (classify(title + ' ' + description) if description else None)
+        group = classify(title)  # Il sommario non deve rendere pubblicabile un titolo irrilevante.
         if not (title and url and date and group) or excluded_news(title, url):
             continue
         if not timedelta(hours=-6) <= now - date <= timedelta(days=14):
@@ -226,6 +272,12 @@ def build(fetch=fetch_feed, now=None, previous=None):
         fixed['category'] = classify(entry['title'])
         keep[hashlib.sha256(url.encode()).hexdigest()[:18]] = fixed
     for entry in ordered:
+        prior = keep.get(entry['id'], {})
+        entry = dict(entry)
+        if prior.get('added_at'):
+            entry['added_at'] = prior['added_at']
+        elif not prior:
+            entry['added_at'] = now.isoformat(timespec='seconds')
         keep[entry['id']] = entry
     archive = []
     archived_titles = set()
