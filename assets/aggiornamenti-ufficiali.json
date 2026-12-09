@@ -1,22 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:04:00+00:00",
+  "updated_at": "2026-12-09T22:09:10+00:00",
   "items": [
     {
-      "id": "12c5cf4a586b5a79ec",
-      "title": "Acconti plusvalenze Ires 2026, possibile il metodo previsionale",
-      "url": "https://www.fiscooggi.it/portale/-/acconti-plusvalenze-ires-2026-possibile-il-metodo-previsionale",
-      "source": "FiscoOggi Normativa",
-      "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-12-09T15:20:00+00:00"
+      "id": "17e249ec0d91654266",
+      "title": "Spazio: Urso, “La prima casa degli astronauti sulla Luna sarà Made in Italy e la costruiremo a Torino”",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/spazio-urso-la-prima-casa-degli-astronauti-sulla-luna-sara-made-in-italy-e-la-costruiremo-a-torino",
+      "source": "MIMIT Notizie",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-08T17:51:43+00:00",
+      "added_at": "2026-12-09T22:09:10+00:00"
     },
     {
-      "id": "50813073fc5dc845b8",
-      "title": "Compensi artistici esteri: ritenuta non dovuta in Italia",
-      "url": "https://www.fiscooggi.it/portale/-/compensi-artistici-esteri-ritenuta-non-dovuta-in-italia",
-      "source": "FiscoOggi Normativa",
-      "category": "Aprire e gestire un’attività",
-      "published_at": "2026-12-09T10:46:00+00:00"
+      "id": "6526854f45434ba7c5",
+      "title": "Al via la distribuzione della cartolina dedicata al SIISL",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.al-via-la-distribuzione-della-cartolina-dedicata-al-siisl.html",
+      "source": "INPS Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "added_at": "2026-12-09T22:09:10+00:00"
     },
     {
       "id": "3ed26563406fca9ab5",
@@ -43,12 +45,13 @@
       "published_at": "2026-12-03T00:00:00+00:00"
     },
     {
-      "id": "8feda88d4f2cb99ec3",
-      "title": "Giornata delle persone con disabilità, Fiori: “Dobbiamo cambiare prospettiva, come ci ha insegnato Zanardi”",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.giornata-delle-persone-con-disabilita-fiori-dobbiamo-cambiare-prospettiva-come-ci-ha-insegnato-zanardi.html",
-      "source": "INAIL Notizie",
-      "category": "Famiglie e CAF",
-      "published_at": "2026-12-03T00:00:00+00:00"
+      "id": "a70aa61cd3e521a443",
+      "title": "Interpello: Spettanza del credito d'imposta per l'acquisto della ''prima casa'' in caso di alienazione temporalmente frazionata dell'immobile agevolato. Nota II–bis all'articolo 1 della tari",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+237_2026/5f4c9ea5-e0fd-7969-4ede-aa915bb21651",
+      "source": "Agenzia delle Entrate",
+      "category": "Successioni e tributi locali",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "added_at": "2026-12-09T22:09:10+00:00"
     },
     {
       "id": "33c3e81ab90eafe787",
@@ -65,6 +68,24 @@
       "source": "FiscoOggi Normativa",
       "category": "Aprire e gestire un’attività",
       "published_at": "2026-12-02T16:55:00+00:00"
+    },
+    {
+      "id": "922ef30f424d8ffcbd",
+      "title": "SIISL, piattaforma che facilita l’incontro domanda-offerta di lavoro",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.siisl-piattaforma-che-facilita-l-incontro-domanda-offerta-di-lavoro.html",
+      "source": "INPS Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "added_at": "2026-12-09T22:09:10+00:00"
+    },
+    {
+      "id": "c78815576656f97f99",
+      "title": "Interpello: Regime di esenzione delle plusvalenze derivanti dalla cessione di partecipazioni in start up innovative previsto dall'articolo 14 del d.l. n. 73 del 2021 – portata del rinvio agl",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+236_2026/279fd6d2-d92c-4cf1-1d98-34609ec0d098",
+      "source": "Agenzia delle Entrate",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "added_at": "2026-12-09T22:09:10+00:00"
     },
     {
       "id": "11fe67ccc834ebc70c",
@@ -89,6 +110,15 @@
       "source": "INPS Notizie",
       "category": "Aprire e gestire un’attività",
       "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "bb274f6337cf46302a",
+      "title": "Indotto ex ILVA: indicazioni su integrazione al reddito e SIISL",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.indotto-ex-ilva-indicazioni-su-integrazione-al-reddito-e-siisl.html",
+      "source": "INPS Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "added_at": "2026-12-09T22:09:10+00:00"
     },
     {
       "id": "39f028d409fc3d18b7",
