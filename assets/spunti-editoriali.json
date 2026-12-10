@@ -1,8 +1,28 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T22:14:14+00:00",
+  "updated_at": "2026-12-10T10:32:02+00:00",
   "publication_mode": "link_esterni_per_categoria",
   "items": [
+    {
+      "id": "3c6d347a720c313b7f",
+      "title": "Catasto, SPID può attendere: SISTER fino al 31 luglio 2027 per i professionisti",
+      "url": "https://www.informazionefiscale.it/catasto-proroga-credenziali-sister-31-luglio-2027-professionisti",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T09:39:30+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-10T10:32:02+00:00"
+    },
+    {
+      "id": "1e1fcab6206362a5f3",
+      "title": "Contributi figurativi per maternit fuori dal lavoro la domanda online passo per passo",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4916-contributi-figurativi-per-maternita-fuori-dal-lavoro-come-fare-domanda-online.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-10T10:32:02+00:00"
+    },
     {
       "id": "4de47ced76563cc870",
       "title": "Assegno di inclusione: a dicembre 2026 pagamento in anticipo",
@@ -67,15 +87,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "c8436d7095624eb5d4",
-      "title": "Eredit incassare laffitto vale come accettazione tacita",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4911-eredita-incassare-laffitto-vale-come-accettazione-tacita.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "67b2fbf93817585d85",
       "title": "Start up innovative vendita parziale di quote e esenzione della plusvalenza",
       "url": "https://www.fiscoetasse.com/approfondimenti/17564-start-up-innovative-vendita-parziale-di-quote-e-esenzione-della-plusvalenza.html",
@@ -86,12 +97,30 @@
       "added_at": "2026-12-09T22:09:11+00:00"
     },
     {
+      "id": "c8436d7095624eb5d4",
+      "title": "Eredit incassare laffitto vale come accettazione tacita",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4911-eredita-incassare-laffitto-vale-come-accettazione-tacita.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "beb56d94d2b6098bc1",
       "title": "Nuovo Codice tributario struttura contenuti e tempi di entrata in vigore",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4908-nuovo-codice-tributario-struttura-contenuti-e-tempi-di-entrata-in-vigore.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-09T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "aaa8d126f41d132352",
+      "title": "Ore 10.54 – Intelligenza artificiale nelle imprese, la Strategia 2027-2029 punta su formazione e supervisione umana",
+      "url": "https://www.fiscal-focus.it/news,191045",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-08T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -110,15 +139,6 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-08T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "aaa8d126f41d132352",
-      "title": "Ore 10.54 – Intelligenza artificiale nelle imprese, la Strategia 2027-2029 punta su formazione e supervisione umana",
-      "url": "https://www.fiscal-focus.it/news,191045",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-08T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -221,12 +241,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "9d7d57f46ee845f178",
-      "title": "Ore 17:00 - Rottamazione: pagamenti entro il 7 dicembre, ma non per tutti",
-      "url": "https://www.fiscal-focus.it/news,191002",
+      "id": "60c162f7515d1339c2",
+      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
+      "url": "https://www.fiscal-focus.it/news,191000",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
+      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -248,21 +268,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "60c162f7515d1339c2",
-      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
-      "url": "https://www.fiscal-focus.it/news,191000",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "ce813045afc5346847",
       "title": "Ore 11:00 - Credito d’imposta “prima casa”: rileva il termine annuale per ciascuna quota alienata",
       "url": "https://www.fiscal-focus.it/news,190973",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
       "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "9d7d57f46ee845f178",
+      "title": "Ore 17:00 - Rottamazione: pagamenti entro il 7 dicembre, ma non per tutti",
+      "url": "https://www.fiscal-focus.it/news,191002",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-03T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -446,6 +466,15 @@
       "status": "accesso_gratuito_verificato"
     },
     {
+      "id": "8b7e897303248de352",
+      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
       "id": "f563ccb54dcd95319b",
       "title": "Soci lavoratori di SRL contributi INPS esclusi sugli utili non distribuiti",
       "url": "https://www.fiscoetasse.com/approfondimenti/17554-soci-lavoratori-di-srl-contribut-inps-esclusi-sugli-utili-non-distribuiti.html",
@@ -464,15 +493,6 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "e30b3d88711deaad47",
-      "title": "Da SSD a SRL ordinaria quando si perdono le agevolazioni fiscali",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4875-da-ssd-a-srl-ordinaria-quando-si-perdono-le-agevolazioni-fiscali.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "d22a4a83e59fc6ad99",
       "title": "Enpaf 2027 contributi ridotti per specializzandi e pensionati",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4886-enpaf-2027-contributi-ridotti-per-specializzandi-e-pensionati.html",
@@ -482,30 +502,12 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "8b7e897303248de352",
-      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
+      "id": "e30b3d88711deaad47",
+      "title": "Da SSD a SRL ordinaria quando si perdono le agevolazioni fiscali",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4875-da-ssd-a-srl-ordinaria-quando-si-perdono-le-agevolazioni-fiscali.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "8e94b8dc69b7b06417",
-      "title": "Ore 09:06 - IMU immobili merce, dichiarazione annuale tra obbligo e rischio di decadenza dall’esenzione",
-      "url": "https://www.fiscal-focus.it/news,190834",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "a8a06f82fe74552987",
-      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
-      "url": "https://www.fiscal-focus.it/news,190839",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -521,6 +523,24 @@
       "id": "f1aeb76e59aae7f0b6",
       "title": "Ore 18:04 - Fusioni societarie, riporto delle eccedenze fiscali nei limiti del patrimonio netto contabile",
       "url": "https://www.fiscal-focus.it/news,190841",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "8e94b8dc69b7b06417",
+      "title": "Ore 09:06 - IMU immobili merce, dichiarazione annuale tra obbligo e rischio di decadenza dall’esenzione",
+      "url": "https://www.fiscal-focus.it/news,190834",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "a8a06f82fe74552987",
+      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
+      "url": "https://www.fiscal-focus.it/news,190839",
       "source": "Fiscal Focus",
       "published_at": "2026-11-30T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
@@ -545,27 +565,18 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "c5c3ec231f262bb4e9",
-      "title": "Ore 13:05 - Rinegoziazione del canone di locazione, le regole per la compilazione del modello RLI",
-      "url": "https://www.fiscal-focus.it/news,190750",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
-      "id": "2f9bb494b0e8971d27",
-      "title": "Ore 16.52 – Dichiarazione precompilata, mensa e scuolabus: comunicazione obbligatoria per le spese dal 2027",
-      "url": "https://www.fiscal-focus.it/news,190766",
+      "id": "1e6b3f90b160e70508",
+      "title": "Ore 11:10 - Fatture a cavallo d’anno, la Corte UE mette in discussione la retroimputazione IVA",
+      "url": "https://www.fiscal-focus.it/news,190748",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "6ee0048e4e05e58e92",
-      "title": "Ore 09:12 - Bonus ristrutturazioni al 50% anche per il condòmino che sostiene integralmente le spes",
-      "url": "https://www.fiscal-focus.it/news,190745",
+      "id": "c5c3ec231f262bb4e9",
+      "title": "Ore 13:05 - Rinegoziazione del canone di locazione, le regole per la compilazione del modello RLI",
+      "url": "https://www.fiscal-focus.it/news,190750",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "category": "Locazioni e immobili",
@@ -581,9 +592,18 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "1e6b3f90b160e70508",
-      "title": "Ore 11:10 - Fatture a cavallo d’anno, la Corte UE mette in discussione la retroimputazione IVA",
-      "url": "https://www.fiscal-focus.it/news,190748",
+      "id": "6ee0048e4e05e58e92",
+      "title": "Ore 09:12 - Bonus ristrutturazioni al 50% anche per il condòmino che sostiene integralmente le spes",
+      "url": "https://www.fiscal-focus.it/news,190745",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "2f9bb494b0e8971d27",
+      "title": "Ore 16.52 – Dichiarazione precompilata, mensa e scuolabus: comunicazione obbligatoria per le spese dal 2027",
+      "url": "https://www.fiscal-focus.it/news,190766",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
@@ -671,21 +691,21 @@
       "status": "accesso_gratuito_verificato"
     },
     {
-      "id": "17d9579e5df9487f07",
-      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato"
-    },
-    {
       "id": "5c26d1d07395c813d6",
       "title": "Diritti dautore a non residenti quando non si applica la ritenuta del 30",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4846-diritti-dautore-a-non-residenti-quando-non-si-applica-la-ritenuta-del-30.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-26T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato"
+    },
+    {
+      "id": "17d9579e5df9487f07",
+      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato"
     },
     {
@@ -729,15 +749,14 @@
     "Fiscal Focus",
     "Fisco e Tasse",
     "Informazione Fiscale",
+    "IPSOA Fisco",
     "IPSOA Impresa",
     "LavoroSì",
     "Eutekne",
     "Euroconference News",
     "Redazione Fiscale"
   ],
-  "feeds_failed": [
-    "IPSOA Fisco"
-  ],
+  "feeds_failed": [],
   "other_sources": [
     {
       "name": "IPSOA - aree ulteriori",
