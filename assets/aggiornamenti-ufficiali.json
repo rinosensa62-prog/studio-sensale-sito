@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:09:10+00:00",
+  "updated_at": "2026-12-10T14:15:35+00:00",
   "items": [
+    {
+      "id": "a10c368685617a4a3d",
+      "title": "Assegno ordinario di invalidità: chiarimenti",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-chiarimenti.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "added_at": "2026-12-10T14:15:35+00:00"
+    },
+    {
+      "id": "f706280f5f53f2b2a9",
+      "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "added_at": "2026-12-10T14:15:35+00:00"
+    },
     {
       "id": "17e249ec0d91654266",
       "title": "Spazio: Urso, “La prima casa degli astronauti sulla Luna sarà Made in Italy e la costruiremo a Torino”",
