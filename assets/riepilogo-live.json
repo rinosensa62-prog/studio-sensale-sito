@@ -1,68 +1,553 @@
 {
-  "checked_at": "2026-12-10T07:00:55.388Z",
-  "previous_checked_at": null,
-  "baseline": true,
-  "archive_cards": 170,
-  "news_count": 163,
+  "checked_at": "2026-12-11T06:50:50.573Z",
+  "previous_checked_at": "2026-12-10T07:00:55.388Z",
+  "baseline": false,
+  "archive_cards": 192,
+  "news_count": 185,
   "home_feature": {
-    "title": "Assegno di inclusione: a dicembre 2026 pagamento in anticipo",
-    "url": "https://www.informazionefiscale.it/pagamento-assegno-di-inclusione-dicembre-2026-inps-data-anticipo-quando"
+    "title": "Pensioni erogate dal fondo Onu, sì alla tassazione agevolata al 7%",
+    "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-"
   },
   "home_latest": {
-    "title": "Assegno di inclusione: a dicembre 2026 pagamento in anticipo",
-    "url": "https://www.informazionefiscale.it/pagamento-assegno-di-inclusione-dicembre-2026-inps-data-anticipo-quando"
+    "title": "Pensioni erogate dal fondo Onu, sì alla tassazione agevolata al 7%",
+    "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-"
   },
   "latest_matches_feature": true,
   "sections": {
     "Bandi e finanziamenti": {
-      "cards": 22,
-      "official": 7,
+      "cards": 23,
+      "official": 8,
       "specialist": 7,
       "wrong_category": []
     },
     "Aprire e gestire un’attività": {
-      "cards": 17,
-      "official": 5,
-      "specialist": 8,
-      "wrong_category": []
-    },
-    "Lavoro e paghe": {
-      "cards": 28,
-      "official": 9,
-      "specialist": 14,
-      "wrong_category": []
-    },
-    "Famiglie e CAF": {
-      "cards": 25,
-      "official": 11,
+      "cards": 19,
+      "official": 6,
       "specialist": 9,
       "wrong_category": []
     },
-    "Dichiarazioni e Fisco": {
-      "cards": 37,
+    "Lavoro e paghe": {
+      "cards": 32,
       "official": 9,
-      "specialist": 22,
+      "specialist": 18,
+      "wrong_category": []
+    },
+    "Famiglie e CAF": {
+      "cards": 31,
+      "official": 14,
+      "specialist": 12,
+      "wrong_category": []
+    },
+    "Dichiarazioni e Fisco": {
+      "cards": 43,
+      "official": 9,
+      "specialist": 28,
       "wrong_category": []
     },
     "Locazioni e immobili": {
-      "cards": 18,
+      "cards": 19,
       "official": 4,
-      "specialist": 10,
+      "specialist": 11,
       "wrong_category": []
     },
     "Successioni e tributi locali": {
-      "cards": 16,
+      "cards": 18,
       "official": 2,
-      "specialist": 10,
+      "specialist": 12,
       "wrong_category": []
     }
   },
   "feed_updated_at": [
-    "2026-12-09T22:09:10+00:00",
-    "2026-12-09T22:14:14+00:00"
+    "2026-12-10T18:45:35+00:00",
+    "2026-12-10T20:12:32+00:00"
   ],
-  "new_since_previous": null,
+  "new_since_previous": [
+    {
+      "id": "c3e2f19203cb99c60c",
+      "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-",
+      "title": "Pensioni erogate dal fondo Onu, sì alla tassazione agevolata al 7%",
+      "category": "Famiglie e CAF",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-10T17:56:00+00:00",
+      "acquired_at": "2026-12-10T18:45:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "7f812faa0dc16fb755",
+      "url": "https://www.fiscooggi.it/portale/-/investimenti-nel-settore-agricolo-nuovo-credito-d-imposta-nel-2027",
+      "title": "Investimenti nel settore agricolo: nuovo credito d’imposta nel 2027",
+      "category": "Bandi e finanziamenti",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-10T17:50:00+00:00",
+      "acquired_at": "2026-12-10T18:45:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "14f2aeea03a7876a06",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/manovra-urso-bene-il-nuovo-pacchetto-imprese",
+      "title": "Manovra: Urso, “Bene il nuovo pacchetto imprese”",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-10T17:25:01+00:00",
+      "acquired_at": "2026-12-10T18:45:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "eb00aa04dec21bf0f7",
+      "url": "https://www.informazionefiscale.it/quando-pagamento-assegno-unico-dicembre-2026-novita-data-accredito-inps",
+      "title": "Pagamento assegno unico dicembre 2026: le date per l'accredito",
+      "category": "Famiglie e CAF",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T16:18:01+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "259101f7d7d90c2f6f",
+      "url": "https://www.informazionefiscale.it/domanda-contributi-figurativi-inps-congedo-maternita-paternita-fuori-rapporto-lavoro",
+      "title": "Maternità e paternità fuori dal rapporto di lavoro: come chiedere i contributi per il congedo",
+      "category": "Lavoro e paghe",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T14:34:14+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "94c3e934d78795c09d",
+      "url": "https://www.informazionefiscale.it/importo-minimo-imu-f24-versamento-quando-non-si-paga",
+      "title": "Importo minimo IMU 2026: le istruzioni per il calcolo",
+      "category": "Successioni e tributi locali",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T14:03:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "67411b40cb19a54206",
+      "url": "https://www.informazionefiscale.it/spese-universitarie-detrazione-master-pagamento-enti-privati",
+      "title": "Spese universitarie: detrazione piena anche per le quote del master pagate a enti privati",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T12:19:59+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "d3f6b6d0ef817775ad",
+      "url": "https://www.informazionefiscale.it/accertamento-disabilita-scadenza-certificato-medico-riforma-disabilita-novita-inps",
+      "title": "Accertamento disabilità: le novità dal 1° gennaio, scadenza a fine anno per i vecchi certificati",
+      "category": "Famiglie e CAF",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T11:52:52+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "87afea9a9bf1b0a117",
+      "url": "https://www.informazionefiscale.it/imu-calcolo-precompilato-2027-pagopa-novita-pagamento",
+      "title": "IMU precompilata dal 2027: così cambia il calcolo",
+      "category": "Successioni e tributi locali",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T11:13:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "dd5d9f207ebdd2f7d7",
+      "url": "https://www.informazionefiscale.it/acconto-iva-2026-scadenza-calcolo-cambio-periodicita-liquidazione",
+      "title": "Acconto IVA 2026, scadenza il 28 dicembre: calcolo, cambio di periodicità ed esoneri",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T10:47:46+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "3c6d347a720c313b7f",
+      "url": "https://www.informazionefiscale.it/catasto-proroga-credenziali-sister-31-luglio-2027-professionisti",
+      "title": "Catasto, SPID può attendere: SISTER fino al 31 luglio 2027 per i professionisti",
+      "category": "Locazioni e immobili",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T09:39:30+00:00",
+      "acquired_at": "2026-12-10T10:32:02+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "a10c368685617a4a3d",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-chiarimenti.html",
+      "title": "Assegno ordinario di invalidità: chiarimenti",
+      "category": "Famiglie e CAF",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T14:15:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "f706280f5f53f2b2a9",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
+      "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
+      "category": "Famiglie e CAF",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T14:15:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "56bc68c77a87222606",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4921-master-con-fondazione-privata-detrazione-come-universita-statale.html",
+      "title": "Master con fondazione privata detrazione come universit statale",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "1e1fcab6206362a5f3",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4916-contributi-figurativi-per-maternita-fuori-dal-lavoro-come-fare-domanda-online.html",
+      "title": "Contributi figurativi per maternit fuori dal lavoro la domanda online passo per passo",
+      "category": "Lavoro e paghe",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T10:32:02+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "19ef341d8430576d57",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4917-assegno-ordinario-di-invalidita-e-lavoro-nuovi-chiarimenti-inps.html",
+      "title": "Assegno ordinario di invalidit e lavoro nuovi chiarimenti esempio e FAQ",
+      "category": "Famiglie e CAF",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "aaaeb1e883f414216b",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17568-imprese-beneficiarie-di-fondi-pnrr-il-piano-chiude-i-controlli-no.html",
+      "title": "Imprese beneficiarie di fondi PNRR il Piano chiude i controlli no",
+      "category": "Aprire e gestire un’attività",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "686f577c531f0c350c",
+      "url": "https://www.fiscal-focus.it/news,191115",
+      "title": "Ore 09:04 - Cartelle di pagamento, dal 2027 nuovo modello adeguato ai Testi unici fiscali",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "ae116d3adb2c2272cf",
+      "url": "https://www.fiscal-focus.it/news,191119",
+      "title": "Ore 13:00 - Maternità fuori dal rapporto di lavoro, al via la domanda unificata per i contributi figurativi",
+      "category": "Lavoro e paghe",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "c4ef17892fdf78ac41",
+      "url": "https://www.fiscal-focus.it/news,191117",
+      "title": "Ore 11:15 - Acconto IVA 2026, entro il 28 dicembre la scelta del metodo di calcolo",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "4925ca5d4c91a7c4b6",
+      "url": "https://www.fiscal-focus.it/news,191140",
+      "title": "Ore 17.18 – Maternità fuori dal rapporto di lavoro, nuovo servizio INPS per l’accredito gratuito dei contributi figurativi",
+      "category": "Lavoro e paghe",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "1cb24534e16f81a3d2",
+      "url": "https://www.fiscal-focus.it/news,191118",
+      "title": "Ore 12:06 - Plusvalenze rateizzate nel 2025, ammesso il metodo previsionale per gli acconti IRES 2026",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    }
+  ],
   "items": [
+    {
+      "id": "c3e2f19203cb99c60c",
+      "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-",
+      "title": "Pensioni erogate dal fondo Onu, sì alla tassazione agevolata al 7%",
+      "category": "Famiglie e CAF",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-10T17:56:00+00:00",
+      "acquired_at": "2026-12-10T18:45:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "7f812faa0dc16fb755",
+      "url": "https://www.fiscooggi.it/portale/-/investimenti-nel-settore-agricolo-nuovo-credito-d-imposta-nel-2027",
+      "title": "Investimenti nel settore agricolo: nuovo credito d’imposta nel 2027",
+      "category": "Bandi e finanziamenti",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-10T17:50:00+00:00",
+      "acquired_at": "2026-12-10T18:45:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "14f2aeea03a7876a06",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/manovra-urso-bene-il-nuovo-pacchetto-imprese",
+      "title": "Manovra: Urso, “Bene il nuovo pacchetto imprese”",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-10T17:25:01+00:00",
+      "acquired_at": "2026-12-10T18:45:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "eb00aa04dec21bf0f7",
+      "url": "https://www.informazionefiscale.it/quando-pagamento-assegno-unico-dicembre-2026-novita-data-accredito-inps",
+      "title": "Pagamento assegno unico dicembre 2026: le date per l'accredito",
+      "category": "Famiglie e CAF",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T16:18:01+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "259101f7d7d90c2f6f",
+      "url": "https://www.informazionefiscale.it/domanda-contributi-figurativi-inps-congedo-maternita-paternita-fuori-rapporto-lavoro",
+      "title": "Maternità e paternità fuori dal rapporto di lavoro: come chiedere i contributi per il congedo",
+      "category": "Lavoro e paghe",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T14:34:14+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "94c3e934d78795c09d",
+      "url": "https://www.informazionefiscale.it/importo-minimo-imu-f24-versamento-quando-non-si-paga",
+      "title": "Importo minimo IMU 2026: le istruzioni per il calcolo",
+      "category": "Successioni e tributi locali",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T14:03:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "67411b40cb19a54206",
+      "url": "https://www.informazionefiscale.it/spese-universitarie-detrazione-master-pagamento-enti-privati",
+      "title": "Spese universitarie: detrazione piena anche per le quote del master pagate a enti privati",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T12:19:59+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "d3f6b6d0ef817775ad",
+      "url": "https://www.informazionefiscale.it/accertamento-disabilita-scadenza-certificato-medico-riforma-disabilita-novita-inps",
+      "title": "Accertamento disabilità: le novità dal 1° gennaio, scadenza a fine anno per i vecchi certificati",
+      "category": "Famiglie e CAF",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T11:52:52+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "87afea9a9bf1b0a117",
+      "url": "https://www.informazionefiscale.it/imu-calcolo-precompilato-2027-pagopa-novita-pagamento",
+      "title": "IMU precompilata dal 2027: così cambia il calcolo",
+      "category": "Successioni e tributi locali",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T11:13:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "dd5d9f207ebdd2f7d7",
+      "url": "https://www.informazionefiscale.it/acconto-iva-2026-scadenza-calcolo-cambio-periodicita-liquidazione",
+      "title": "Acconto IVA 2026, scadenza il 28 dicembre: calcolo, cambio di periodicità ed esoneri",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T10:47:46+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "3c6d347a720c313b7f",
+      "url": "https://www.informazionefiscale.it/catasto-proroga-credenziali-sister-31-luglio-2027-professionisti",
+      "title": "Catasto, SPID può attendere: SISTER fino al 31 luglio 2027 per i professionisti",
+      "category": "Locazioni e immobili",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-10T09:39:30+00:00",
+      "acquired_at": "2026-12-10T10:32:02+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "a10c368685617a4a3d",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-chiarimenti.html",
+      "title": "Assegno ordinario di invalidità: chiarimenti",
+      "category": "Famiglie e CAF",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T14:15:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "f706280f5f53f2b2a9",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
+      "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
+      "category": "Famiglie e CAF",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T14:15:35+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official"
+    },
+    {
+      "id": "56bc68c77a87222606",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4921-master-con-fondazione-privata-detrazione-come-universita-statale.html",
+      "title": "Master con fondazione privata detrazione come universit statale",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "1e1fcab6206362a5f3",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4916-contributi-figurativi-per-maternita-fuori-dal-lavoro-come-fare-domanda-online.html",
+      "title": "Contributi figurativi per maternit fuori dal lavoro la domanda online passo per passo",
+      "category": "Lavoro e paghe",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T10:32:02+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "19ef341d8430576d57",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4917-assegno-ordinario-di-invalidita-e-lavoro-nuovi-chiarimenti-inps.html",
+      "title": "Assegno ordinario di invalidit e lavoro nuovi chiarimenti esempio e FAQ",
+      "category": "Famiglie e CAF",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "aaaeb1e883f414216b",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17568-imprese-beneficiarie-di-fondi-pnrr-il-piano-chiude-i-controlli-no.html",
+      "title": "Imprese beneficiarie di fondi PNRR il Piano chiude i controlli no",
+      "category": "Aprire e gestire un’attività",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "686f577c531f0c350c",
+      "url": "https://www.fiscal-focus.it/news,191115",
+      "title": "Ore 09:04 - Cartelle di pagamento, dal 2027 nuovo modello adeguato ai Testi unici fiscali",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "ae116d3adb2c2272cf",
+      "url": "https://www.fiscal-focus.it/news,191119",
+      "title": "Ore 13:00 - Maternità fuori dal rapporto di lavoro, al via la domanda unificata per i contributi figurativi",
+      "category": "Lavoro e paghe",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "c4ef17892fdf78ac41",
+      "url": "https://www.fiscal-focus.it/news,191117",
+      "title": "Ore 11:15 - Acconto IVA 2026, entro il 28 dicembre la scelta del metodo di calcolo",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "4925ca5d4c91a7c4b6",
+      "url": "https://www.fiscal-focus.it/news,191140",
+      "title": "Ore 17.18 – Maternità fuori dal rapporto di lavoro, nuovo servizio INPS per l’accredito gratuito dei contributi figurativi",
+      "category": "Lavoro e paghe",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
+    {
+      "id": "1cb24534e16f81a3d2",
+      "url": "https://www.fiscal-focus.it/news,191118",
+      "title": "Ore 12:06 - Plusvalenze rateizzate nel 2025, ammesso il metodo previsionale per gli acconti IRES 2026",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-09T23:00:00+00:00",
+      "acquired_at": "2026-12-10T20:12:32+00:00",
+      "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "special"
+    },
     {
       "id": "4de47ced76563cc870",
       "url": "https://www.informazionefiscale.it/pagamento-assegno-di-inclusione-dicembre-2026-inps-data-anticipo-quando",
@@ -152,17 +637,6 @@
       "kind": "special"
     },
     {
-      "id": "67b2fbf93817585d85",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17564-start-up-innovative-vendita-parziale-di-quote-e-esenzione-della-plusvalenza.html",
-      "title": "Start up innovative vendita parziale di quote e esenzione della plusvalenza",
-      "category": "Bandi e finanziamenti",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "acquired_at": "2026-12-09T22:09:11+00:00",
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
       "id": "beb56d94d2b6098bc1",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4908-nuovo-codice-tributario-struttura-contenuti-e-tempi-di-entrata-in-vigore.html",
       "title": "Nuovo Codice tributario struttura contenuti e tempi di entrata in vigore",
@@ -174,9 +648,20 @@
       "kind": "special"
     },
     {
-      "id": "cc1798d896a6ae1239",
-      "url": "https://www.fiscal-focus.it/news,191047",
-      "title": "Ore 12.26 – Rivalutazione del TFR, acconto dell’imposta sostitutiva al 17% da versare entro il 16 dicembre",
+      "id": "67b2fbf93817585d85",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17564-start-up-innovative-vendita-parziale-di-quote-e-esenzione-della-plusvalenza.html",
+      "title": "Start up innovative vendita parziale di quote e esenzione della plusvalenza",
+      "category": "Bandi e finanziamenti",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "acquired_at": "2026-12-09T22:09:11+00:00",
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "1c2f4c1612f617d7fc",
+      "url": "https://www.fiscal-focus.it/news,191046",
+      "title": "Ore 11.37 – Infortunio in itinere dopo un corso facoltativo, la Cassazione chiamata a chiarire i confini della tutela INAIL",
       "category": "Lavoro e paghe",
       "source": "Fiscal Focus",
       "published_at": "2026-12-08T23:00:00+00:00",
@@ -207,9 +692,9 @@
       "kind": "special"
     },
     {
-      "id": "1c2f4c1612f617d7fc",
-      "url": "https://www.fiscal-focus.it/news,191046",
-      "title": "Ore 11.37 – Infortunio in itinere dopo un corso facoltativo, la Cassazione chiamata a chiarire i confini della tutela INAIL",
+      "id": "cc1798d896a6ae1239",
+      "url": "https://www.fiscal-focus.it/news,191047",
+      "title": "Ore 12.26 – Rivalutazione del TFR, acconto dell’imposta sostitutiva al 17% da versare entro il 16 dicembre",
       "category": "Lavoro e paghe",
       "source": "Fiscal Focus",
       "published_at": "2026-12-08T23:00:00+00:00",
@@ -372,9 +857,20 @@
       "kind": "special"
     },
     {
-      "id": "201bd175e1a8da84f4",
-      "url": "https://www.fiscal-focus.it/news,190975",
-      "title": "Ore 12:56 - Opere di urbanizzazione: IVA al 10% anche per gli interventi di adeguamento e risanamento",
+      "id": "60c162f7515d1339c2",
+      "url": "https://www.fiscal-focus.it/news,191000",
+      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
+      "category": "Locazioni e immobili",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-03T23:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "728e04d36287b6c36b",
+      "url": "https://www.fiscal-focus.it/news,190972",
+      "title": "Ore 10:23 - Testo unico IVA: non sanzionabile il richiamo alle norme previgenti in fattura",
       "category": "Dichiarazioni e Fisco",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
@@ -394,10 +890,10 @@
       "kind": "special"
     },
     {
-      "id": "60c162f7515d1339c2",
-      "url": "https://www.fiscal-focus.it/news,191000",
-      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
-      "category": "Locazioni e immobili",
+      "id": "201bd175e1a8da84f4",
+      "url": "https://www.fiscal-focus.it/news,190975",
+      "title": "Ore 12:56 - Opere di urbanizzazione: IVA al 10% anche per gli interventi di adeguamento e risanamento",
+      "category": "Dichiarazioni e Fisco",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
       "acquired_at": null,
@@ -409,17 +905,6 @@
       "url": "https://www.fiscal-focus.it/news,190973",
       "title": "Ore 11:00 - Credito d’imposta “prima casa”: rileva il termine annuale per ciascuna quota alienata",
       "category": "Locazioni e immobili",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
-      "id": "728e04d36287b6c36b",
-      "url": "https://www.fiscal-focus.it/news,190972",
-      "title": "Ore 10:23 - Testo unico IVA: non sanzionabile il richiamo alle norme previgenti in fattura",
-      "category": "Dichiarazioni e Fisco",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
       "acquired_at": null,
@@ -515,10 +1000,10 @@
       "kind": "special"
     },
     {
-      "id": "92ae78cd781f82bc7b",
-      "url": "https://www.fiscal-focus.it/news,190940",
-      "title": "Ore 12:25 - Locazioni brevi e turistiche: nuovo modello per la comunicazione di inizio attività",
-      "category": "Locazioni e immobili",
+      "id": "9e64c58408dce8ed3e",
+      "url": "https://www.fiscal-focus.it/news,190939",
+      "title": "Ore 11:02 -Accertamento IMU: termini differenziati per violazioni dichiarative e di versamento",
+      "category": "Successioni e tributi locali",
       "source": "Fiscal Focus",
       "published_at": "2026-12-02T23:00:00+00:00",
       "acquired_at": null,
@@ -526,10 +1011,10 @@
       "kind": "special"
     },
     {
-      "id": "9e64c58408dce8ed3e",
-      "url": "https://www.fiscal-focus.it/news,190939",
-      "title": "Ore 11:02 -Accertamento IMU: termini differenziati per violazioni dichiarative e di versamento",
-      "category": "Successioni e tributi locali",
+      "id": "92ae78cd781f82bc7b",
+      "url": "https://www.fiscal-focus.it/news,190940",
+      "title": "Ore 12:25 - Locazioni brevi e turistiche: nuovo modello per la comunicazione di inizio attività",
+      "category": "Locazioni e immobili",
       "source": "Fiscal Focus",
       "published_at": "2026-12-02T23:00:00+00:00",
       "acquired_at": null,
@@ -702,54 +1187,10 @@
       "kind": "official"
     },
     {
-      "id": "9f6ecca96b98e6db40",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
-      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
-      "category": "Dichiarazioni e Fisco",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
       "id": "f563ccb54dcd95319b",
       "url": "https://www.fiscoetasse.com/approfondimenti/17554-soci-lavoratori-di-srl-contribut-inps-esclusi-sugli-utili-non-distribuiti.html",
       "title": "Soci lavoratori di SRL contributi INPS esclusi sugli utili non distribuiti",
       "category": "Lavoro e paghe",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
-      "id": "f86abb9c570909e479",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4880-debiti-tributari-del-defunto-quando-gli-eredi-non-sono-tenuti-a-pagare.html",
-      "title": "Debiti fiscali del defunto quando gli eredi non sono tenuti a pagare",
-      "category": "Successioni e tributi locali",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
-      "id": "e30b3d88711deaad47",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4875-da-ssd-a-srl-ordinaria-quando-si-perdono-le-agevolazioni-fiscali.html",
-      "title": "Da SSD a SRL ordinaria quando si perdono le agevolazioni fiscali",
-      "category": "Bandi e finanziamenti",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
-      "id": "d22a4a83e59fc6ad99",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4886-enpaf-2027-contributi-ridotti-per-specializzandi-e-pensionati.html",
-      "title": "Enpaf 2027 contributi ridotti per specializzandi e pensionati",
-      "category": "Famiglie e CAF",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "acquired_at": null,
@@ -768,20 +1209,53 @@
       "kind": "special"
     },
     {
-      "id": "8e94b8dc69b7b06417",
-      "url": "https://www.fiscal-focus.it/news,190834",
-      "title": "Ore 09:06 - IMU immobili merce, dichiarazione annuale tra obbligo e rischio di decadenza dall’esenzione",
-      "category": "Successioni e tributi locali",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
+      "id": "d22a4a83e59fc6ad99",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4886-enpaf-2027-contributi-ridotti-per-specializzandi-e-pensionati.html",
+      "title": "Enpaf 2027 contributi ridotti per specializzandi e pensionati",
+      "category": "Famiglie e CAF",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
       "acquired_at": null,
       "first_seen_at": "2026-12-10T07:00:55.388Z",
       "kind": "special"
     },
     {
-      "id": "a8a06f82fe74552987",
-      "url": "https://www.fiscal-focus.it/news,190839",
-      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
+      "id": "e30b3d88711deaad47",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4875-da-ssd-a-srl-ordinaria-quando-si-perdono-le-agevolazioni-fiscali.html",
+      "title": "Da SSD a SRL ordinaria quando si perdono le agevolazioni fiscali",
+      "category": "Bandi e finanziamenti",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "f86abb9c570909e479",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4880-debiti-tributari-del-defunto-quando-gli-eredi-non-sono-tenuti-a-pagare.html",
+      "title": "Debiti fiscali del defunto quando gli eredi non sono tenuti a pagare",
+      "category": "Successioni e tributi locali",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "9f6ecca96b98e6db40",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
+      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "f1aeb76e59aae7f0b6",
+      "url": "https://www.fiscal-focus.it/news,190841",
+      "title": "Ore 18:04 - Fusioni societarie, riporto delle eccedenze fiscali nei limiti del patrimonio netto contabile",
       "category": "Aprire e gestire un’attività",
       "source": "Fiscal Focus",
       "published_at": "2026-11-30T23:00:00+00:00",
@@ -801,10 +1275,21 @@
       "kind": "special"
     },
     {
-      "id": "f1aeb76e59aae7f0b6",
-      "url": "https://www.fiscal-focus.it/news,190841",
-      "title": "Ore 18:04 - Fusioni societarie, riporto delle eccedenze fiscali nei limiti del patrimonio netto contabile",
+      "id": "a8a06f82fe74552987",
+      "url": "https://www.fiscal-focus.it/news,190839",
+      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
       "category": "Aprire e gestire un’attività",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "8e94b8dc69b7b06417",
+      "url": "https://www.fiscal-focus.it/news,190834",
+      "title": "Ore 09:06 - IMU immobili merce, dichiarazione annuale tra obbligo e rischio di decadenza dall’esenzione",
+      "category": "Successioni e tributi locali",
       "source": "Fiscal Focus",
       "published_at": "2026-11-30T23:00:00+00:00",
       "acquired_at": null,
@@ -878,10 +1363,32 @@
       "kind": "special"
     },
     {
+      "id": "1e6b3f90b160e70508",
+      "url": "https://www.fiscal-focus.it/news,190748",
+      "title": "Ore 11:10 - Fatture a cavallo d’anno, la Corte UE mette in discussione la retroimputazione IVA",
+      "category": "Dichiarazioni e Fisco",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
       "id": "c5c3ec231f262bb4e9",
       "url": "https://www.fiscal-focus.it/news,190750",
       "title": "Ore 13:05 - Rinegoziazione del canone di locazione, le regole per la compilazione del modello RLI",
       "category": "Locazioni e immobili",
+      "source": "Fiscal Focus",
+      "published_at": "2026-11-29T23:00:00+00:00",
+      "acquired_at": null,
+      "first_seen_at": "2026-12-10T07:00:55.388Z",
+      "kind": "special"
+    },
+    {
+      "id": "f23384cf526c3b9db3",
+      "url": "https://www.fiscal-focus.it/news,190746",
+      "title": "Ore 10:35 - Transizione 5.0, contributo diretto per le imprese escluse dal credito d’imposta",
+      "category": "Bandi e finanziamenti",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "acquired_at": null,
@@ -904,28 +1411,6 @@
       "url": "https://www.fiscal-focus.it/news,190745",
       "title": "Ore 09:12 - Bonus ristrutturazioni al 50% anche per il condòmino che sostiene integralmente le spes",
       "category": "Locazioni e immobili",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
-      "id": "f23384cf526c3b9db3",
-      "url": "https://www.fiscal-focus.it/news,190746",
-      "title": "Ore 10:35 - Transizione 5.0, contributo diretto per le imprese escluse dal credito d’imposta",
-      "category": "Bandi e finanziamenti",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "acquired_at": null,
-      "first_seen_at": "2026-12-10T07:00:55.388Z",
-      "kind": "special"
-    },
-    {
-      "id": "1e6b3f90b160e70508",
-      "url": "https://www.fiscal-focus.it/news,190748",
-      "title": "Ore 11:10 - Fatture a cavallo d’anno, la Corte UE mette in discussione la retroimputazione IVA",
-      "category": "Dichiarazioni e Fisco",
       "source": "Fiscal Focus",
       "published_at": "2026-11-29T23:00:00+00:00",
       "acquired_at": null,
@@ -1021,10 +1506,10 @@
       "kind": "official"
     },
     {
-      "id": "1afde30336dec2fdb7",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4866-demansionamento-del-dipendente-il-ccnl-puo-davvero-impedirlo.html",
-      "title": "Demansionamento del dipendente il CCNL pu davvero impedirlo",
-      "category": "Lavoro e paghe",
+      "id": "b56821f12b9434eb76",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4864-detrazione-iva-la-corte-ue-boccia-la-retroattivita-sulla-fattura.html",
+      "title": "Detrazione IVA la Corte UE boccia la retroattivit sulla fattura",
+      "category": "Dichiarazioni e Fisco",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-27T00:00:00+00:00",
       "acquired_at": null,
@@ -1043,10 +1528,10 @@
       "kind": "special"
     },
     {
-      "id": "b56821f12b9434eb76",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4864-detrazione-iva-la-corte-ue-boccia-la-retroattivita-sulla-fattura.html",
-      "title": "Detrazione IVA la Corte UE boccia la retroattivit sulla fattura",
-      "category": "Dichiarazioni e Fisco",
+      "id": "1afde30336dec2fdb7",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4866-demansionamento-del-dipendente-il-ccnl-puo-davvero-impedirlo.html",
+      "title": "Demansionamento del dipendente il CCNL pu davvero impedirlo",
+      "category": "Lavoro e paghe",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-27T00:00:00+00:00",
       "acquired_at": null,
@@ -1065,10 +1550,10 @@
       "kind": "special"
     },
     {
-      "id": "e926851536995faed7",
-      "url": "https://www.fiscal-focus.it/news,190724",
-      "title": "Ore 12.46 – Saldo IMU 2026, pagamento entro il 16 dicembre: decisive le aliquote pubblicate dai Comuni",
-      "category": "Successioni e tributi locali",
+      "id": "9920bfbe9119c0305d",
+      "url": "https://www.fiscal-focus.it/news,190726",
+      "title": "Ore 15.52 – Dogane, dal dicembre 2027 informazioni vincolanti anche sul valore delle merci: maggiore certezza per le imprese",
+      "category": "Aprire e gestire un’attività",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
       "acquired_at": null,
@@ -1076,10 +1561,10 @@
       "kind": "special"
     },
     {
-      "id": "9920bfbe9119c0305d",
-      "url": "https://www.fiscal-focus.it/news,190726",
-      "title": "Ore 15.52 – Dogane, dal dicembre 2027 informazioni vincolanti anche sul valore delle merci: maggiore certezza per le imprese",
-      "category": "Aprire e gestire un’attività",
+      "id": "e926851536995faed7",
+      "url": "https://www.fiscal-focus.it/news,190724",
+      "title": "Ore 12.46 – Saldo IMU 2026, pagamento entro il 16 dicembre: decisive le aliquote pubblicate dai Comuni",
+      "category": "Successioni e tributi locali",
       "source": "Fiscal Focus",
       "published_at": "2026-11-26T23:00:00+00:00",
       "acquired_at": null,
@@ -1109,10 +1594,10 @@
       "kind": "official"
     },
     {
-      "id": "17d9579e5df9487f07",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
-      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
-      "category": "Aprire e gestire un’attività",
+      "id": "5c26d1d07395c813d6",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4846-diritti-dautore-a-non-residenti-quando-non-si-applica-la-ritenuta-del-30.html",
+      "title": "Diritti dautore a non residenti quando non si applica la ritenuta del 30",
+      "category": "Dichiarazioni e Fisco",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-26T00:00:00+00:00",
       "acquired_at": null,
@@ -1120,10 +1605,10 @@
       "kind": "special"
     },
     {
-      "id": "5c26d1d07395c813d6",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4846-diritti-dautore-a-non-residenti-quando-non-si-applica-la-ritenuta-del-30.html",
-      "title": "Diritti dautore a non residenti quando non si applica la ritenuta del 30",
-      "category": "Dichiarazioni e Fisco",
+      "id": "17d9579e5df9487f07",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
+      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
+      "category": "Aprire e gestire un’attività",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-26T00:00:00+00:00",
       "acquired_at": null,
@@ -1175,10 +1660,10 @@
       "kind": "special"
     },
     {
-      "id": "373f6d30e831af8253",
-      "url": "https://www.fiscoetasse.com/normativa-prassi/13621-legge-2142026-sul-cinema-cosa-cambia-per-imprese-e-lavoratori.html",
-      "title": "Legge 2142026 sul cinema cosa cambia per imprese e lavoratori",
-      "category": "Lavoro e paghe",
+      "id": "c8f3a9279491c2808a",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4860-rivalutazione-pensioni-da-gennaio-2027-il-decreto.html",
+      "title": "Rivalutazione pensioni da gennaio 2027 il decreto ministeriale",
+      "category": "Famiglie e CAF",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-25T00:00:00+00:00",
       "acquired_at": null,
@@ -1186,10 +1671,10 @@
       "kind": "special"
     },
     {
-      "id": "c8f3a9279491c2808a",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4860-rivalutazione-pensioni-da-gennaio-2027-il-decreto.html",
-      "title": "Rivalutazione pensioni da gennaio 2027 il decreto ministeriale",
-      "category": "Famiglie e CAF",
+      "id": "373f6d30e831af8253",
+      "url": "https://www.fiscoetasse.com/normativa-prassi/13621-legge-2142026-sul-cinema-cosa-cambia-per-imprese-e-lavoratori.html",
+      "title": "Legge 2142026 sul cinema cosa cambia per imprese e lavoratori",
+      "category": "Lavoro e paghe",
       "source": "Fisco e Tasse",
       "published_at": "2026-11-25T00:00:00+00:00",
       "acquired_at": null,
