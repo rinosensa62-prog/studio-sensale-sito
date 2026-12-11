@@ -34,6 +34,12 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(m.classify('Prima casa: credito d’imposta per la nuda proprietà'), 'Locazioni e immobili')
         self.assertEqual(m.classify('Contributi per disabilità e grave malattia: pubblicato bando 2026'), 'Famiglie e CAF')
         self.assertEqual(m.headline_key('Prima casa: credito d’imposta per la nuda proprietà'), m.headline_key('Credito d’imposta prima casa anche per nuda proprietà'))
+    def test_filtro_ambiguo_e_annunci(self):
+        for title in ('Spazio: Urso, la prima casa degli astronauti sulla Luna', 'Catasto, SPID può attendere: SISTER fino al 31 luglio 2027 per i professionisti', 'Manovra: Urso, Bene il nuovo pacchetto imprese', 'Al via la distribuzione della cartolina dedicata al SIISL'):
+            self.assertIsNone(m.classify(title), title)
+        self.assertEqual(m.classify('Interpello: prima casa e articolo 1 della tariffa'), 'Locazioni e immobili')
+        self.assertEqual(m.classify('TARI: scadenza pagamento'), 'Successioni e tributi locali')
+        self.assertEqual(m.headline_key('Assegno ordinario di invalidità: chiarimenti'), m.headline_key('Assegno ordinario di invalidit e lavoro nuovi chiarimenti esempio e FAQ'))
     def test_atom_feed(self):
         doc = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Partita IVA e obblighi fiscali</title><link rel="alternate" href="https://www.inps.it/info/partita-iva"/><updated>2026-11-18T12:00:00Z</updated></entry></feed>'
         self.assertEqual(len(m.parse(doc, SOURCE, NOW)), 1)

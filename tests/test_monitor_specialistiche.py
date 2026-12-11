@@ -30,7 +30,7 @@ class EditorialTests(unittest.TestCase):
         v=m.build(fetcher=lambda _: (_ for _ in ()).throw(OSError("offline")),now=NOW,verify=lambda *args: False)
         self.assertEqual(len(v['feeds_failed']),len(m.FEEDS)+len(m.HTML_SOURCES))
         self.assertEqual(v['items'],[])
-        self.assertEqual(v['publication_mode'],'link_esterni_per_categoria')
+        self.assertEqual(v['publication_mode'],'solo_spunti_da_verificare')
     def test_esclusione_send_indebiti(self):
         self.assertIsNone(m.classify('Indebiti INPS dal 2027 notifiche online con SEND cosa cambia'))
         self.assertEqual(m.parse(sample(title='Indebiti INPS dal 2027 notifiche online con SEND cosa cambia'),FEED,NOW),[])
@@ -51,6 +51,8 @@ class EditorialTests(unittest.TestCase):
         v=m.build(fetcher=lambda _: (_ for _ in ()).throw(OSError("offline")), now=NOW,previous=previous,verify=lambda *args: True)
         self.assertEqual(len(v['items']),1)
         self.assertEqual(v['items'][0]['status'],'accesso_gratuito_verificato')
+        self.assertEqual(v['items'][0]['publication_status'],'in_attesa_verifica_fonte_primaria')
+        self.assertNotEqual(m.OUTPUT,m.PUBLIC_OUTPUT)
         self.assertEqual(v['items'][0]['category'],'Successioni e tributi locali')
     def test_html_redazione_fiscale(self):
         from scripts import fonti_web_pubbliche as web

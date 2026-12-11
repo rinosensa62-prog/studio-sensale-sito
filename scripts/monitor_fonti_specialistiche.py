@@ -23,11 +23,12 @@ except ImportError:
     from scripts.verifica_accesso_gratuito import articolo_gratuito
 
 try:
-    from aggiorna_fonti import editorial_reject, editorial_category, editorial_topic
+    from aggiorna_fonti import editorial_reject, editorial_category, editorial_topic, headline_key
 except ImportError:
-    from scripts.aggiorna_fonti import editorial_reject, editorial_category, editorial_topic
+    from scripts.aggiorna_fonti import editorial_reject, editorial_category, editorial_topic, headline_key
 
-OUTPUT = Path(__file__).resolve().parent.parent / "assets" / "spunti-editoriali.json"
+OUTPUT = Path(__file__).resolve().parent.parent / "assets" / "spunti-da-verificare.json"
+PUBLIC_OUTPUT = OUTPUT.parent / "spunti-editoriali.json"
 # Feed RSS reperiti dalla pagina RSS pubblica di Fiscal Focus.
 FEEDS = (
     ("Fiscal Focus", "https://www.fiscal-focus.it/rss/news24.rss", "fiscal-focus.it"),
@@ -255,10 +256,11 @@ def build(fetcher=fetch, now=None, previous=None, verify=articolo_gratuito):
     archive, seen_urls, seen_titles, counts = [], set(), set(), {}
     for item in entries:
         source = item["source"]
-        title_key = editorial_topic(item['title']) or re.sub(r'\W+', ' ', item["title"].casefold()).strip()
+        title_key = headline_key(re.sub(r'^Ore\s+\d{1,2}[.:]\d{2}\s*[-–—]\s*', '', item['title'], flags=re.I))
         if (item["url"] in seen_urls or title_key in seen_titles or
             counts.get(source, 0) >= 35):
             continue
+        item["publication_status"] = "in_attesa_verifica_fonte_primaria"
         archive.append(item)
         seen_urls.add(item["url"])
         seen_titles.add(title_key)
@@ -266,12 +268,19 @@ def build(fetcher=fetch, now=None, previous=None, verify=articolo_gratuito):
         if len(archive) >= 150:
             break
     return {"schema_version": 2, "updated_at": now.isoformat(timespec="seconds"),
-            "publication_mode": "link_esterni_per_categoria",
+            "publication_mode": "solo_spunti_da_verificare",
             "items": archive, "feeds_ok": ok, "feeds_failed": failed,
             "other_sources": [{"name":n,"url":u,"mode":"monitoraggio_editoriale"}
                               for n,u in OTHER_SOURCES]}
 if __name__ == "__main__":
     old = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
+    # Non esporre spunti non verificati sul sito, nemmeno in caso di guasto ai feed.
+    public = json.loads(PUBLIC_OUTPUT.read_text(encoding="utf-8")) if PUBLIC_OUTPUT.exists() else {}
+    if public.get("items") or public.get("editorial_policy") != "solo_fonti_primarie; spunti conservati separatamente":
+        public.update({"items": [], "publication_mode": "link_esterni_per_categoria",
+                       "editorial_policy": "solo_fonti_primarie; spunti conservati separatamente",
+                       "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+        PUBLIC_OUTPUT.write_text(json.dumps(public, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
     value = build(previous=old)
     if not value["feeds_ok"]:
         raise SystemExit("Nessun feed specialistico raggiungibile: preservo l'archivio precedente")

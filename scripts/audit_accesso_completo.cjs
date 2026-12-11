@@ -134,8 +134,9 @@ async function pool(items,limit,fn){
  const context=await browser.newContext({locale:"it-IT"});
  const site=await context.newPage();
  await site.goto(NEWS,{waitUntil:"domcontentloaded",timeout:30000});
- await site.locator("a.external-archive-card").first().waitFor({state:"attached",timeout:22000});
- const cards=await site.locator("#news-items > a.editorial-card").evaluateAll(nodes=>nodes.map(a=>({
+ await site.locator("a.official-archive-card, a.external-archive-card").first().waitFor({state:"attached",timeout:22000});
+ await site.waitForTimeout(2500);
+ const cards=await site.locator("#news-items a.editorial-card").evaluateAll(nodes=>nodes.map(a=>({
    kind:a.classList.contains("external-archive-card")?"special":
      a.classList.contains("official-archive-card")?"official":"native",
    url:a.href,
@@ -153,6 +154,8 @@ async function pool(items,limit,fn){
  const results=await pool(arr,5,item=>inspect(browser,item));
  await browser.close();
  const failed=results.filter(r=>r.status!=="PASS");
+ const specialistVisible=cards.filter(x=>x.kind==="special");
+ if(specialistVisible.length) {console.error("Spunti specialistici ancora pubblici: "+specialistVisible.length);process.exitCode=1;}
  const counts=results.reduce((o,r)=>((o[r.kind]??={pass:0,fail:0})[r.status==="PASS"?"pass":"fail"]++,o),{});
  for(const r of results){
    console.log("AUDIT_ITEM "+JSON.stringify({kind:r.kind,source:r.source,

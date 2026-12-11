@@ -10,7 +10,7 @@ const sections = {
  "fisco-dichiarazioni":"Dichiarazioni e Fisco","locazioni-immobili":"Locazioni e immobili",
  "successioni-tributi-locali":"Successioni e tributi locali"
 };
-const clean = url => { try {const u=new URL(url); u.hash="";for(const k of [...u.searchParams.keys()])if(/^utm_|^(fbclid|gclid)$/i.test(k))u.searchParams.delete(k);return u.href;}catch{return url;} };
+const clean = url => { try {const u=new URL(url); u.hash="";for(const k of [...u.searchParams.keys()])if(/^utm_|^(fbclid|gclid)$/i.test(k))u.searchParams.delete(k);return u.href.replace(/%[0-9a-f]{2}/gi,m=>m.toUpperCase());}catch{return url;} };
 const old=fs.existsSync(dest)?JSON.parse(fs.readFileSync(dest,"utf8")):{};
 (async()=>{
  const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
@@ -61,7 +61,15 @@ const old=fs.existsSync(dest)?JSON.parse(fs.readFileSync(dest,"utf8")):{};
  const checked_at=new Date().toISOString();
  const prevItems=new Map((old.items||[]).map(x=>[clean(x.url),x]));
  const items=[],seen=new Set(),dupes=[];
- for(const a of archive.cards){
+ const archiveUrls=new Set(archive.cards.map(a=>clean(a.url)));
+ const areaUrls=new Map();
+ Object.entries(sections).forEach(([slug,category],i)=>areas[i].cards.forEach(a=>{const url=clean(a.url);if(!areaUrls.has(url))areaUrls.set(url,[]);areaUrls.get(url).push({slug,category,card:a});}));
+ const homeUrls=new Set(home.cards.map(a=>clean(a.url)));
+ const union=[...archive.cards];
+ const inUnion=new Set(archiveUrls);
+ for(const [url,entries] of areaUrls)if(!inUnion.has(url)){union.push(entries[0].card);inUnion.add(url);}
+ for(const a of home.cards)if(!inUnion.has(clean(a.url))){union.push(a);inUnion.add(clean(a.url));}
+ for(const a of union){
    const url=clean(a.url);
    if(seen.has(url)){dupes.push(url);continue;}
    seen.add(url);
@@ -72,14 +80,17 @@ const old=fs.existsSync(dest)?JSON.parse(fs.readFileSync(dest,"utf8")):{};
      category:a.category||source?.category||Object.entries(sections).find(([slug],i)=>areas[i].cards.some(c=>clean(c.url)===url))?.[1]||null,
      source:source?.source||(a.kind==="native"?"Studio Commerciale Sensale":null),
      published_at:source?.published_at||a.published_at||null,
-     acquired_at:source?.added_at||null,first_seen_at:p?.first_seen_at||checked_at,kind:a.kind});
+     acquired_at:source?.added_at||null,first_seen_at:p?.first_seen_at||checked_at,kind:a.kind,
+     observed_on:[...(archiveUrls.has(url)?["/notizie/"]:[]),...(areaUrls.get(url)||[]).map(x=>"/argomenti/"+x.slug+"/"),...(homeUrls.has(url)?["/"]:[])]});
  }
  const byArea=Object.fromEntries(Object.entries(sections).map(([slug,cat],i)=>[cat,{
    cards:areas[i].cards.length,official:areas[i].cards.filter(x=>x.kind==="official").length,
    specialist:areas[i].cards.filter(x=>x.kind==="special").length,
    wrong_category:areas[i].cards.filter(x=>x.kind!=="native"&&x.category&&x.category!==cat).map(x=>x.url)
  }]));
- const missing=[...known.values()].filter(x=>!seen.has(clean(x.url))).map(x=>({id:x.id,url:x.url,title:x.title,category:x.category}));
+ const missing=[...known.values()].filter(x=>!archiveUrls.has(clean(x.url))).map(x=>({id:x.id,url:x.url,title:x.title,category:x.category,observed_in_sections:(areaUrls.get(clean(x.url))||[]).map(a=>a.category),observed_on_home:homeUrls.has(clean(x.url))}));
+ const nowhere=missing.filter(x=>!x.observed_in_sections.length&&!x.observed_on_home);
+ const newNativeOrExternal=items.filter(x=>x.kind==="special");
  const issueNative=items.filter(x=>x.kind==="native"&&/\/notizie\/(?:sister-catasto-credenziali-2026|sister-accesso-fine-2026|visto-conformita-vidicoweb)\//i.test(x.url)).map(x=>({url:x.url,title:x.title}));
  const delta=old.checked_at?items.filter(x=>!prevItems.has(clean(x.url))):null;
  const data={checked_at,previous_checked_at:old.checked_at||null,baseline:!old.checked_at,
@@ -87,8 +98,8 @@ const old=fs.existsSync(dest)?JSON.parse(fs.readFileSync(dest,"utf8")):{};
     home_latest:home.cards[0]?{title:home.cards[0].title,url:home.cards[0].url}:null,
     latest_matches_feature:home.feature&&home.cards[0]?clean(home.feature.url)===clean(home.cards[0].url):null,
     sections:byArea,feed_updated_at:feeds.map(f=>f.updated_at),
-    new_since_previous:delta,items,missing_from_archive:missing,duplicate_urls:dupes,native_editorial_issues:issueNative,
-    note:"first_seen_at indica la prima osservazione nel browser, non la data certa di pubblicazione. La griglia può avere paginazione. L'accessibilità integrale dei link è verificata dal workflow audit separato."};
+    new_since_previous:delta,items,missing_from_archive:missing,missing_from_all_pages:nowhere,duplicate_urls:dupes,native_editorial_issues:issueNative,unverified_specialist_visible:newNativeOrExternal.map(x=>({id:x.id,url:x.url,title:x.title})),
+    note:"first_seen_at indica la prima osservazione nel browser, non la data certa di pubblicazione. Il totale unisce archivio, homepage e categorie senza contare due volte gli stessi URL. Una notizia assente dall’archivio può essere accessibile nella categoria; controllare missing_from_all_pages. L’accessibilità integrale dei link è verificata dall’audit separato."};
  fs.writeFileSync(dest,JSON.stringify(data,null,2)+"\n");
  console.log(JSON.stringify({checked_at,archive_cards:data.archive_cards,news_count:data.news_count,
    new_since_previous:delta?.length??null,missing:missing.length,home_feature:data.home_feature,sections:byArea}));

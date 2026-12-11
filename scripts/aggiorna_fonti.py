@@ -30,7 +30,7 @@ FEEDS = [
 ]
 CATEGORIES = [
     ('Bandi e finanziamenti', r'\b(band[oi]|finanziament[oi] agevolat|finanziament[oi] a fondo perduto|voucher|incentiv|agevolazion|fondo perduto|bonus assunzion|credito (?:d.imposta|di imposta)|autoimpiego|start.up)\w*'),
-    ('Successioni e tributi locali', r'\b(succession|eredit|eredi|imu|tari|tributi locali|imposta di registro|donazion)\w*'),
+    ('Successioni e tributi locali', r'\b(?:succession\w*|eredit\w*|eredi|imu|tari|tributi locali|imposta di registro|donazion\w*)\b'),
     ('Locazioni e immobili', r'\b(locazion|affitt|catast|immobil|cedolare secca|sister)\w*'),
     ('Famiglie e CAF', r'\b(isee|assegno unico|assegno di inclusione|bonus mamm|famigli|dsu|730|pension|naspi|conged|invalidit|disabilit)\w*'),
     ('Lavoro e paghe', r'\b(contratt[oi] di lavoro|occupazion|cedolin|lavorator|dipendent|assunzion|contributiv|contributi previdenzial|previdenz|sicurezza sul lavoro|infortun|sgrav|dimission|disoccupazion|retribuzion|unilav)\w*'),
@@ -54,6 +54,13 @@ EDITORIAL_OVERRIDES = (
     ("Aprire e gestire un’attività", r'''\b(?:apertura.{0,25}partit[ae] iva|partit[ae] iva.{0,25}apertura|regime forfettari\w*)\b'''),
 )
 EDITORIAL_TOPICS = (
+    ("maternita-figurativi-fuori-lavoro", r'''(?:maternit\w*.{0,80}(?:fuori (?:dal rapporto di lavoro|dal lavoro)|fuori rapporto).{0,110}(?:contributi|domanda|servizio)|contributi figurativi.{0,55}maternit\w*.{0,55}fuori)'''),
+    ("assegno-ordinario-invalidita-chiarimenti", r'''assegno ordinario di invalidit\w*.*chiariment'''),
+    ("riforma-disabilita-2027", r'''(?:riforma della disabilit.*2027|accertamento disabilit.*(?:1.{0,4} gennaio|vecchi certificati))'''),
+    ("master-detrazione-privati", r'''(?:master.{0,60}(?:privat|fondazion).{0,60}detrazion|master.{0,60}detrazion.{0,60}(?:privat|fondazion)|detrazion.{0,65}master.{0,55}privat)'''),
+    ("acconto-iva-2026", r'''acconto iva 2026.*(?:28 dicembre|calcolo|periodicit|esoneri)'''),
+    ("plusvalenze-acconti-ires-2026", r'''(?:acconti plusvalenze ires 2026.*previsionale|plusvalenze.*previsionale.*acconti ires 2026)'''),
+    ("siisl-cartolina", r'''siisl.*cartolina|cartolina.*siisl'''),
     ("prima-casa-nuda", r'''(?:prima casa.*nuda propriet|nuda propriet.*prima casa)'''),
     ("partita-iva-online", r'''(?:partita iva.*(?:apertura online|nuovo servizio|online per artisti)|apertura.{0,25}(?:online|digitale).{0,30}partita iva|apertura partita iva.*(?:digitale|artist))'''),
     ("pensioni-dicembre-extra", r'''(?:pension.*dicembre.*(?:quattordicesima|154[,.]?94|importi extra)|pension.*importi extra.*dicembre)'''),
@@ -67,12 +74,19 @@ EDITORIAL_TOPICS = (
     ("tregua-fiscale-dicembre", r'''(?:avvisi bonari.*(?:stop|dicembre)|tregua di natale.*(?:fisco|controlli)|fisco.*tregua di natale)'''),
 )
 
+EXTRA_EDITORIAL_REJECT = re.compile(r'''(?:\bsister\b|\bvi[.\s]*di[.\s]*co[.\s]*web\b|\b(?:astronaut\w*|nasa|esa)\b|\bspazio\s*:|\b(?:cartolina|brochure)\b.{0,80}\b(?:siisl|catastal\w*)\b|\b(?:manovra|legge di bilancio)\b.{0,80}\b(?:urso|bene il|dietrofront|ancora stallo|proposta|emendamento|ipotesi|bozza|verso)\b|\b(?:dichiarazion\w*|annunci\w*|soddisfazion\w*)\b.{0,60}\b(?:ministro|urso)\b|\bavviso per la stipula di convenzioni\b|\bconsultazione sul ravvedimento guidato\b|\baccertamento delle medie dei cambi delle valute estere\b)''', re.I)
+
 def editorial_reject(title):
     if not isinstance(title, str):
         return True
-    return bool(EDITORIAL_REJECT.search(title) or (re.search(r'\b(?:manovra|legge di bilancio)\b', title, re.I) and re.search(r'\b(?:verso|in stallo|sfuma|esclus[oi]|penalizza|ipotesi)\b', title, re.I)) or re.search(r'\bregime forfettario.{0,20}ibrido\b', title, re.I))
+    return bool(EXTRA_EDITORIAL_REJECT.search(title) or EDITORIAL_REJECT.search(title) or (re.search(r'\b(?:manovra|legge di bilancio)\b', title, re.I) and re.search(r'\b(?:verso|in stallo|sfuma|esclus[oi]|penalizza|ipotesi)\b', title, re.I)) or re.search(r'\bregime forfettario.{0,20}ibrido\b', title, re.I))
 
 def editorial_category(title):
+    # Evita che le parole "tariffa" e "TARI" vengano confuse nei titoli lunghi.
+    if re.search(r'\b(?:prima casa|nuda propriet\w*)\b', title, re.I):
+        return 'Locazioni e immobili'
+    if re.search(r'\b(?:alluvion\w*|esonero)\b', title, re.I) and re.search(r'\b(?:esonero|contributiv\w*)\b', title, re.I):
+        return 'Lavoro e paghe'
     for category, pattern in EDITORIAL_OVERRIDES:
         if re.search(pattern, title, re.I):
             return category
@@ -188,7 +202,7 @@ def parse(xml_bytes, source, now):
     out = []
     for node in nodes[:120]:
         title = html.unescape(re.sub('<[^>]*>', ' ', child_text(node, ('title',))))
-        title = re.sub(r'\s+', ' ', title).strip()[:190]
+        title = re.sub(r'\s+', ' ', title).strip()
         date = pub_date(child_text(node, ('pubdate', 'published', 'updated', 'date', 'created')))
         url = official_url(link_of(node), source[2])
         # La Gazzetta Ufficiale usa titoli generici (es. "DECRETO 23 luglio")
@@ -212,7 +226,7 @@ def parse(xml_bytes, source, now):
             continue
         out.append({
             'id': hashlib.sha256(url.encode()).hexdigest()[:18],
-            'title': title, 'url': url, 'source': source[0],
+            'title': title[:400], 'url': url, 'source': source[0],
             'category': group, 'published_at': date.isoformat(timespec='seconds'),
         })
     return out

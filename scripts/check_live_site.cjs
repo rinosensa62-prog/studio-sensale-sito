@@ -23,7 +23,7 @@ const cases = [
       route === "/notizie/" ? "#news-items" : ".editorial-grid[data-category-archive]";
     await page.locator(container).first().waitFor({state:"visible",timeout:18000});
     try {
-      await page.locator(container+" a.external-archive-card").first()
+      await page.locator(container+" a.official-archive-card, "+container+" a.external-archive-card").first()
         .waitFor({state:"attached",timeout:11000});
     } catch(e) {
       // Alcune categorie potrebbero non avere ancora segnalazioni pertinenti.
@@ -31,7 +31,8 @@ const cases = [
     const result = await page.evaluate(({container,category})=>{
       const grid=document.querySelector(container);
       const cards=grid? [...grid.querySelectorAll("a.editorial-card")]:[];
-      const external=cards.filter(x=>x.matches(".external-archive-card"));
+      const external=cards.filter(x=>x.matches(".official-archive-card"));
+      const unverifiedSpecial=cards.filter(x=>x.matches(".external-archive-card")).length;
       const wrong=category?external.filter(x=>x.dataset.category!==category):[];
       const duplicates= new Set();
       let dupeCount=0;
@@ -44,7 +45,7 @@ const cases = [
         externalTitles: external.map(x=>x.querySelector("h3")?.textContent?.trim()).filter(Boolean),
         extraBlock:!!document.querySelector("#studio-news-live"),
         injectedScript:!!document.querySelector('script[src*="studio-news-live.js"]'),
-        cards:cards.length, external:external.length, wrongCategory:wrong.length,
+        cards:cards.length, external:external.length, unverifiedSpecial, wrongCategory:wrong.length,
         paywallSources:external.filter(x=>/(?:eutekne\.info|redazionefiscale\.it|ecnews\.it|formazione-academy)/i.test(x.href)).map(x=>x.href),
         duplicateUrls:dupeCount,
         excludedSend:cards.some(x=>/(?:indebit.{0,60}send|send.{0,60}indebit)/i.test(x.textContent)),
@@ -57,14 +58,14 @@ const cases = [
       archiveTodayTitles = result.externalTitles;
       archiveRecentCount = result.recentExternal;
     }
-    if(result.extraBlock||result.injectedScript||!result.cards||result.wrongCategory||result.excludedSend||result.duplicateUrls||result.paywallSources.length)failures++;
+    if(result.extraBlock||result.injectedScript||!result.cards||result.wrongCategory||result.excludedSend||result.duplicateUrls||result.paywallSources.length||result.unverifiedSpecial)failures++;
     if(result.external)hasAutomaticContent=true;
     console.log(JSON.stringify({route,...result}));
   }
   // Diagnostica di pubblicazione: il sito deve presentare almeno una parte delle
   // segnalazioni più recenti effettivamente presenti nell'archivio GitHub.
   const today = new Date().toISOString().slice(0,10);
-  const rawUrl = "https://raw.githubusercontent.com/rinosensa62-prog/studio-sensale-sito/main/assets/spunti-editoriali.json";
+  const rawUrl = "https://raw.githubusercontent.com/rinosensa62-prog/studio-sensale-sito/main/assets/aggiornamenti-ufficiali.json";
   const request = await page.request.get(rawUrl+"?ts="+Date.now(),{timeout:20000});
   if(!request.ok()) {
     console.error("Archivio editoriale GitHub non accessibile:",request.status());
@@ -86,13 +87,13 @@ const cases = [
     "https://raw.githubusercontent.com/rinosensa62-prog/studio-sensale-sito/main/assets/spunti-editoriali.json?t="+Date.now()
   );
   const archiveJson = await archiveResponse.json();
-  const unverified = (archiveJson.items||[]).filter(x=>x.status!=="accesso_gratuito_verificato");
+  const unverified = archiveJson.items||[];
   const forbidden = (archiveJson.items||[]).filter(x=>["Eutekne","Redazione Fiscale","Euroconference News"].includes(x.source));
   console.log(JSON.stringify({audit:"free_full_text",kept:archiveJson.items.length,
     unverified:unverified.length,restricted_sources:forbidden.length,
     mode:archiveJson.publication_mode}));
   if(unverified.length||forbidden.length||
-     archiveJson.publication_mode!=="link_esterni_per_categoria")failures++;
+     archiveJson.editorial_policy!=="solo_fonti_primarie; spunti conservati separatamente")failures++;
   await browser.close();
   if(!hasAutomaticContent)failures++;
   if(failures) {console.error("Controlli non superati: "+failures);process.exit(1);}

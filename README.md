@@ -33,3 +33,5 @@ Se un feed ufficiale smette di rispondere o cambia formato, il workflow può fal
 ## Avvertenza
 
 Questi sono **collegamenti automatici non revisionati caso per caso dal titolare**. Titoli e date derivano dalla fonte originale. Verificare sempre atti, validità delle disposizioni, requisiti, modifiche e rettifiche prima di consigliare un cliente.
+## Politica editoriale aggiornata
+Le testate specialistiche alimentano `assets/spunti-da-verificare.json`, non le schede del sito. La presenza di un testo gratuito non certifica l'applicabilità della normativa. Il file pubblico `assets/spunti-editoriali.json` rimane compatibile con il frontend ma non ospita spunti non verificati. Si pubblicano segnalazioni istituzionali pertinenti, evitando anticipazioni politiche, notizie esclusivamente professionali e duplicati noti. La verifica con Chromium registra la prima osservazione e le pagine in cui una scheda è presente, senza attribuire una data di pubblicazione non accertata.
