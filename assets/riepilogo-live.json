@@ -1,28 +1,28 @@
 {
-  "checked_at": "2026-12-11T12:04:22.079Z",
-  "previous_checked_at": "2026-12-11T06:50:50.573Z",
+  "checked_at": "2026-12-12T06:42:02.041Z",
+  "previous_checked_at": "2026-12-11T12:04:22.079Z",
   "baseline": false,
-  "archive_cards": 90,
-  "news_count": 83,
+  "archive_cards": 95,
+  "news_count": 88,
   "home_feature": {
-    "title": "Pensioni erogate dal fondo Onu, sì alla tassazione agevolata al 7%",
-    "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-"
+    "title": "Sulla tassazione della reversibilità prevale la convenzione fiscale",
+    "url": "https://www.fiscooggi.it/portale/-/sulla-tassazione-della-reversibilit%C3%A0-prevale-la-convenzione-fiscale"
   },
   "home_latest": {
-    "title": "Pensioni erogate dal fondo Onu, sì alla tassazione agevolata al 7%",
-    "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-"
+    "title": "Sulla tassazione della reversibilità prevale la convenzione fiscale",
+    "url": "https://www.fiscooggi.it/portale/-/sulla-tassazione-della-reversibilit%C3%A0-prevale-la-convenzione-fiscale"
   },
   "latest_matches_feature": true,
   "sections": {
     "Bandi e finanziamenti": {
-      "cards": 16,
-      "official": 8,
+      "cards": 17,
+      "official": 9,
       "specialist": 0,
       "wrong_category": []
     },
     "Aprire e gestire un’attività": {
-      "cards": 8,
-      "official": 4,
+      "cards": 9,
+      "official": 5,
       "specialist": 0,
       "wrong_category": []
     },
@@ -33,14 +33,14 @@
       "wrong_category": []
     },
     "Famiglie e CAF": {
-      "cards": 19,
-      "official": 14,
+      "cards": 21,
+      "official": 16,
       "specialist": 0,
       "wrong_category": []
     },
     "Dichiarazioni e Fisco": {
-      "cards": 14,
-      "official": 8,
+      "cards": 15,
+      "official": 9,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,28 +58,156 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-11T12:03:53+00:00",
+    "2026-12-11T18:39:36+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "5a75bdad5fbff66beb",
-      "url": "https://www.agenziaentrate.gov.it/portale/provvedimento-del-9/12/2026",
-      "title": "Modifica ai fogli avvertenze della cartella di pagamento ai sensi dell’articolo 25 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, confluito nell’articolo 101 del Testo unico in materia di versamenti e di riscossione, di cui al decreto legislativo 24 marzo 2025, n. 33 (provvedimento)",
+      "id": "c2635c1ef0cd56aeb9",
+      "url": "https://www.fiscooggi.it/portale/-/sulla-tassazione-della-reversibilit%C3%A0-prevale-la-convenzione-fiscale",
+      "title": "Sulla tassazione della reversibilità prevale la convenzione fiscale",
       "category": "Dichiarazioni e Fisco",
-      "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "acquired_at": "2026-12-11T12:03:53+00:00",
-      "first_seen_at": "2026-12-11T12:04:22.079Z",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-11T16:28:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
         "/argomenti/fisco-dichiarazioni/",
         "/"
       ]
+    },
+    {
+      "id": "3d3f21fc2563986c3b",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10554324/AGEDC001_423016_2026_3103.pdf+Provvedimento+11+dicembre+2026+Percentuale+ZES+Agricola/c10fb582-2db8-9765-713d-d51f28d07bed",
+      "title": "Determinazione della percentuale del credito d’imposta fruibile per gli investimenti nella Zona economica speciale per il Mezzogiorno – ZES unica, in favore delle imprese attive nel settore della produzione primaria di prodotti agricoli e delle imprese attive nel settore forestale e nel settore della pesca e dell’acquacoltura, di cui all’articolo 16-bis del decreto-legge 19 settembre 2023, n. 124,",
+      "category": "Bandi e finanziamenti",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "2a0c1eb998465e7bbb",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+245_2026/95f5cc4d-e25e-0090-2d12-716525341842",
+      "title": "Interpello: Applicazione della ritenuta alla fonte, da parte del sostituto d'imposta italiano, su una pensione di reversibilità erogata alla vedova di un ex lavoratore dipendente (risposta n. 245)",
+      "category": "Famiglie e CAF",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
+      "id": "6418a24662aa5f5371",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506776/Risposta+n.+11_2026/d00e4da6-c368-0c29-142a-2f49900c2995",
+      "title": "Consulenza giuridica: Applicazione delle Convenzioni contro le doppie imposizioni stipulate dall'Italia in presenza di flussi reddituali pagati da società italiane in favore di stabili organizzazioni estere in regime di branch exemption (risposta n. 11)",
+      "category": "Aprire e gestire un’attività",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "03b96cfc77d8f89355",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+244_2026/bac3341e-6b35-1395-e483-b523312e7623",
+      "title": "Interpello: Imposta sostitutiva dell'IRPEF, prevista per le persone fisiche titolari di redditi da pensione di fonte estera erogata da United Nations Joint Staff Pension Fund (UNJSPF) – fondo pensione delle Nazioni Unite – Articolo 24–ter del d.P.R. 22 dicembre 1986, n. 917 (risposta n. 244)",
+      "category": "Famiglie e CAF",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
     }
   ],
   "items": [
+    {
+      "id": "c2635c1ef0cd56aeb9",
+      "url": "https://www.fiscooggi.it/portale/-/sulla-tassazione-della-reversibilit%C3%A0-prevale-la-convenzione-fiscale",
+      "title": "Sulla tassazione della reversibilità prevale la convenzione fiscale",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-11T16:28:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "3d3f21fc2563986c3b",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10554324/AGEDC001_423016_2026_3103.pdf+Provvedimento+11+dicembre+2026+Percentuale+ZES+Agricola/c10fb582-2db8-9765-713d-d51f28d07bed",
+      "title": "Determinazione della percentuale del credito d’imposta fruibile per gli investimenti nella Zona economica speciale per il Mezzogiorno – ZES unica, in favore delle imprese attive nel settore della produzione primaria di prodotti agricoli e delle imprese attive nel settore forestale e nel settore della pesca e dell’acquacoltura, di cui all’articolo 16-bis del decreto-legge 19 settembre 2023, n. 124,",
+      "category": "Bandi e finanziamenti",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "2a0c1eb998465e7bbb",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+245_2026/95f5cc4d-e25e-0090-2d12-716525341842",
+      "title": "Interpello: Applicazione della ritenuta alla fonte, da parte del sostituto d'imposta italiano, su una pensione di reversibilità erogata alla vedova di un ex lavoratore dipendente (risposta n. 245)",
+      "category": "Famiglie e CAF",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
+      "id": "6418a24662aa5f5371",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506776/Risposta+n.+11_2026/d00e4da6-c368-0c29-142a-2f49900c2995",
+      "title": "Consulenza giuridica: Applicazione delle Convenzioni contro le doppie imposizioni stipulate dall'Italia in presenza di flussi reddituali pagati da società italiane in favore di stabili organizzazioni estere in regime di branch exemption (risposta n. 11)",
+      "category": "Aprire e gestire un’attività",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
     {
       "id": "c3e2f19203cb99c60c",
       "url": "https://www.fiscooggi.it/portale/-/pensioni-erogate-dal-fondo-onu-s%C3%AC-alla-tassazione-agevolata-al-7-",
@@ -137,6 +265,22 @@
       "published_at": "2026-12-10T00:00:00+00:00",
       "acquired_at": "2026-12-10T14:15:35+00:00",
       "first_seen_at": "2026-12-11T06:50:50.573Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
+      "id": "03b96cfc77d8f89355",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+244_2026/bac3341e-6b35-1395-e483-b523312e7623",
+      "title": "Interpello: Imposta sostitutiva dell'IRPEF, prevista per le persone fisiche titolari di redditi da pensione di fonte estera erogata da United Nations Joint Staff Pension Fund (UNJSPF) – fondo pensione delle Nazioni Unite – Articolo 24–ter del d.P.R. 22 dicembre 1986, n. 917 (risposta n. 244)",
+      "category": "Famiglie e CAF",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "acquired_at": "2026-12-11T18:39:36+00:00",
+      "first_seen_at": "2026-12-12T06:42:02.041Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -204,8 +348,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
@@ -220,8 +363,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/locazioni-immobili/",
-        "/"
+        "/argomenti/locazioni-immobili/"
       ]
     },
     {
@@ -236,8 +378,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
@@ -252,8 +393,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
+        "/argomenti/imprese-partita-iva/"
       ]
     },
     {
@@ -268,8 +408,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
