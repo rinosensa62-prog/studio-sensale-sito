@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T18:39:36+00:00",
+  "updated_at": "2026-12-12T08:56:52+00:00",
   "items": [
     {
       "id": "c2635c1ef0cd56aeb9",
@@ -37,6 +37,15 @@
       "category": "Aprire e gestire un’attività",
       "published_at": "2026-12-11T00:00:00+00:00",
       "added_at": "2026-12-11T18:39:36+00:00"
+    },
+    {
+      "id": "f6d36b1a574feabdce",
+      "title": "Dr Toscana: indagine di mercato per la ricerca di un immobile in locazione passiva per la sede di Arezzo",
+      "url": "https://www.inail.it/portale/it/inail-comunica/scadenze/scadenza.2026.12.scad-ricerca-immobile-locazione-passiva-arezzo.html",
+      "source": "INAIL Avvisi",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "added_at": "2026-12-12T08:56:52+00:00"
     },
     {
       "id": "c3e2f19203cb99c60c",
