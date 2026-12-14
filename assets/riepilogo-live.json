@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-13T07:16:05.374Z",
-  "previous_checked_at": "2026-12-12T06:42:02.041Z",
+  "checked_at": "2026-12-14T07:16:32.166Z",
+  "previous_checked_at": "2026-12-13T07:16:05.374Z",
   "baseline": false,
   "archive_cards": 96,
   "news_count": 89,
@@ -61,24 +61,7 @@
     "2026-12-12T08:56:52+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
-  "new_since_previous": [
-    {
-      "id": "f6d36b1a574feabdce",
-      "url": "https://www.inail.it/portale/it/inail-comunica/scadenze/scadenza.2026.12.scad-ricerca-immobile-locazione-passiva-arezzo.html",
-      "title": "Dr Toscana: indagine di mercato per la ricerca di un immobile in locazione passiva per la sede di Arezzo",
-      "category": "Locazioni e immobili",
-      "source": "INAIL Avvisi",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "acquired_at": "2026-12-12T08:56:52+00:00",
-      "first_seen_at": "2026-12-13T07:16:05.374Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/locazioni-immobili/",
-        "/"
-      ]
-    }
-  ],
+  "new_since_previous": [],
   "items": [
     {
       "id": "c2635c1ef0cd56aeb9",
