@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T14:06:32+00:00",
+  "updated_at": "2026-12-15T18:37:04+00:00",
   "items": [
     {
       "id": "bfa5d260554ff9e8af",
@@ -19,6 +19,15 @@
       "category": "Dichiarazioni e Fisco",
       "published_at": "2026-12-15T09:05:00+00:00",
       "added_at": "2026-12-15T14:06:32+00:00"
+    },
+    {
+      "id": "df6a10b944614e0281",
+      "title": "Credito d’imposta librerie 2026: dal Mic l’elenco dei beneficiari",
+      "url": "https://www.fiscooggi.it/portale/-/credito-d-imposta-librerie-2026-dal-mic-l-elenco-dei-beneficiari",
+      "source": "FiscoOggi Attualità",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-15T07:33:00+00:00",
+      "added_at": "2026-12-15T18:37:04+00:00"
     },
     {
       "id": "4ac05bc5a7acc6393c",
