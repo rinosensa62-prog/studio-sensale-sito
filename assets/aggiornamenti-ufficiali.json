@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T14:19:14+00:00",
+  "updated_at": "2026-12-15T09:25:37+00:00",
   "items": [
+    {
+      "id": "4ac05bc5a7acc6393c",
+      "title": "Modalità di riversamento all’Erario dell’acconto dell’imposta sul valore aggiunto del mese di dicembre 2026 (provvedimento)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10556222/AGEDC001_427045_2026_3103.pdf+Provvedimento+del+14+dicembre+2026+-+Acconto+Iva/c298eea9-94f4-4a37-b937-1f62cf76bffc",
+      "source": "Agenzia delle Entrate",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "added_at": "2026-12-15T09:25:37+00:00"
+    },
     {
       "id": "dcc5242db282696376",
       "title": "Imprese: via libera Ue a proroga incentivo fiscale al 30% per startup e Pmi innovative. Urso, “rafforza attrattività nostro sistema produttivo\"",
@@ -28,6 +37,24 @@
       "category": "Famiglie e CAF",
       "published_at": "2026-12-14T00:00:00+00:00",
       "added_at": "2026-12-14T14:19:14+00:00"
+    },
+    {
+      "id": "5297b8a7cfc6b32392",
+      "title": "Borse di studio ITS Academy 2026-2027: online il bando",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-its-academy-2026-2027-online-il-bando.html",
+      "source": "INPS Notizie",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "added_at": "2026-12-15T09:25:37+00:00"
+    },
+    {
+      "id": "8a9c34f2649c58a569",
+      "title": "Imprese, dal Mimit 15 milioni di euro per il rilancio delle aree di crisi del Brindisino",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/imprese-dal-mimit-15-milioni-di-euro-per-il-rilancio-delle-aree-di-crisi-del-brindisino",
+      "source": "MIMIT Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-11T17:58:47+00:00",
+      "added_at": "2026-12-15T09:25:37+00:00"
     },
     {
       "id": "c2635c1ef0cd56aeb9",
