@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:21:42+00:00",
+  "updated_at": "2026-12-16T17:51:39+00:00",
   "items": [
+    {
+      "id": "bb56cd3e85edae9374",
+      "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
+      "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027",
+      "source": "FiscoOggi Normativa",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-16T14:45:00+00:00",
+      "added_at": "2026-12-16T17:51:39+00:00"
+    },
     {
       "id": "4b25163309e5864d39",
       "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
@@ -46,6 +55,24 @@
       "category": "Dichiarazioni e Fisco",
       "published_at": "2026-12-15T00:00:00+00:00",
       "added_at": "2026-12-15T09:25:37+00:00"
+    },
+    {
+      "id": "412cc6c4e64ffdcbd1",
+      "title": "Sicurezza sul lavoro, dall’Inail 50 milioni di euro per finanziare la formazione aggiuntiva",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sicurezza-sul-lavoro-dall-inail-50-milioni-di-euro-per-finanziare-la-formazione-aggiuntiva.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "added_at": "2026-12-16T17:51:39+00:00"
+    },
+    {
+      "id": "0eb03279e53fbae073",
+      "title": "Dr Lombardia - Autoliquidazione 2026-2027: retribuzioni convenzionali di soci e familiari non artigiani",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-lombardia-autoliquidazione-2026.html",
+      "source": "INAIL Avvisi",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "added_at": "2026-12-16T17:51:39+00:00"
     },
     {
       "id": "dcc5242db282696376",
@@ -550,10 +577,11 @@
     "INAIL Notizie",
     "INAIL Avvisi",
     "Ministero del Lavoro",
-    "MIMIT Notizie",
     "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [],
+  "feeds_failed": [
+    "MIMIT Notizie"
+  ],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
