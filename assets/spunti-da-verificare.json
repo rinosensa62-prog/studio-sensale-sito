@@ -1,8 +1,195 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T09:36:42+00:00",
+  "updated_at": "2026-12-16T19:24:34+00:00",
   "publication_mode": "solo_spunti_da_verificare",
   "items": [
+    {
+      "id": "65ce231572cdb61df0",
+      "title": "Micro, piccole e medie: la classificazione delle dimensioni d'impresa",
+      "url": "https://www.informazionefiscale.it/Definizione-UE-micro-piccola-media-impresa-bandi-pubblici",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T16:37:19+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "4e738752d289ca5247",
+      "title": "Manovra 2027, cambia la card salute per over 75: bonus di 300 euro sulla pensione",
+      "url": "https://www.informazionefiscale.it/card-anziani-salute-75-bonus-inps-pensione-novita-manovra-2027",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T16:15:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "c0b1433c91d0e09137",
+      "title": "SIISL: obbligo di pubblicazione dell'offerta per il tirocinio",
+      "url": "https://www.informazionefiscale.it/tirocinio-obbligo-pubblicazione-offerta-lavoro-id-vacancy-siisl-comunicazione-obbligatoria",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T15:26:37+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "7fc0e2a48983f3b95f",
+      "title": "Dal condono alle pensioni, Manovra 2027 ancora in elaborazione tra errori e ritardi. Il punto di Dell'Olio (M5S)",
+      "url": "https://www.informazionefiscale.it/manovra-2027-pensioni-condono-novita-approvazione-dell-olio",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T14:22:55+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "d2c1bfa1108f144408",
+      "title": "Quota 64: quanto si perde con la pensione anticipata nel 2027",
+      "url": "https://www.informazionefiscale.it/Quota-64-pensione-anticipata-2027-quanto-si-perde-ricalcolo-assegno",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T12:17:34+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "9d49a31cc00830eee3",
+      "title": "Partite IVA, nuova stretta del Governo nella Manovra 2027: ritenuta B2B del 3% a regime",
+      "url": "https://www.informazionefiscale.it/ritenuta-b2b-3-per-cento-partite-iva-manovra-2027",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T11:48:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "8f1041b8b14a27e1d9",
+      "title": "Modello 730/2026, in arrivo il rimborso dall'Agenzia delle Entrate",
+      "url": "https://www.informazionefiscale.it/modello-730-2026-rimborso-agenzia-entrate-pagamento",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T11:06:56+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "f07a841be218197a0a",
+      "title": "Rivalutazione pensioni 2027: si allenta la stretta sugli assegni",
+      "url": "https://www.informazionefiscale.it/rivalutazione-pensioni-2027-perequazione-novita-taglio-assegno-legge-bilancio",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-16T10:04:58+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "651c93f7a358f85b25",
+      "title": "Sostegni al reddito e bonus assunzioni nel Decreto Ex ILVA convertito",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4947-ex-ilva-sostegno-reddito-e-bonus-assunzioni-nel-dl-1852026-convertito.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "3a288892a20d2ac927",
+      "title": "IVA vendita di mais aliquote e percentuali di compensazione",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17579-iva-vendita-di-mais-aliquote-e-percentuali-di-compensazione.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "25abcd3cf80b4d416f",
+      "title": "Revoca dimissioni contestata spetta al dipendente provare la consegna",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4948-revoca-delle-dimissioni-il-dipendente-deve-provare-la-consegna-al-datore.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "6caa82c7356b2d720b",
+      "title": "Pensione di reversibilit al residente in Tunisia esente o imponibile in Italia",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4950-pensione-di-reversibilita-in-tunisia-quando-non-e-tassata-in-italia.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "f6f1eebc6b9f5082a3",
+      "title": "Ore 17:34 - Imposta di registro, il prezzo di gara non vincola il Fisco nelle cessioni in amministrazione straordinaria",
+      "url": "https://www.fiscal-focus.it/news,191356",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "a48677fdad13ca0fd6",
+      "title": "Ore 12:34 - Concordato preventivo biennale, la tempistica della trasformazione societaria incide sui rinnovi",
+      "url": "https://www.fiscal-focus.it/news,191351",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "3aaf91aa6b1fbf361c",
+      "title": "Ore 16:10 - Quality Jobs Act, dall’UE nuove tutele per i lavoratori e maggiori obblighi per i datori di lavoro",
+      "url": "https://www.fiscal-focus.it/news,191354",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "1fa64af70dc8fc2879",
+      "title": "Ore 14:25 - Start-up e PMI innovative, via libera UE alla proroga dell’incentivo fiscale del 30% fino al 2031",
+      "url": "https://www.fiscal-focus.it/news,191353",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "a3ba07ec6eeacee3d0",
+      "title": "Ore 11:23 - Transizione 5.0, da oggi le domande di contributo per le imprese escluse dal credito d’imposta",
+      "url": "https://www.fiscal-focus.it/news,191350",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
     {
       "id": "5a13607b32b6cba502",
       "title": "Riduzione IMU 2026: come funziona per i pensionati residenti all'estero",
@@ -70,9 +257,9 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "dadb744a18bf4253c7",
-      "title": "Ore 15.16 – Fondo di solidarietà di Trento, contributi ridotti allo 0,30% nel 2027 per le piccole imprese",
-      "url": "https://www.fiscal-focus.it/news,191295",
+      "id": "b5bb61061de07b50c1",
+      "title": "Ore 17.34 – Edilizia, confermato lo sgravio contributivo dell’11,50% per il 2026: attese le istruzioni INPS",
+      "url": "https://www.fiscal-focus.it/news,191296",
       "source": "Fiscal Focus",
       "published_at": "2026-12-14T23:00:00+00:00",
       "category": "Lavoro e paghe",
@@ -81,9 +268,20 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "b5bb61061de07b50c1",
-      "title": "Ore 17.34 – Edilizia, confermato lo sgravio contributivo dell’11,50% per il 2026: attese le istruzioni INPS",
-      "url": "https://www.fiscal-focus.it/news,191296",
+      "id": "2dbc472928a772a4fe",
+      "title": "Ore 10.37 – Specialisti ambulatoriali INAIL, aggiornate le regole sulle sanzioni e sui procedimenti disciplinari",
+      "url": "https://www.fiscal-focus.it/news,191293",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-14T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-15T20:02:25+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "dadb744a18bf4253c7",
+      "title": "Ore 15.16 – Fondo di solidarietà di Trento, contributi ridotti allo 0,30% nel 2027 per le piccole imprese",
+      "url": "https://www.fiscal-focus.it/news,191295",
       "source": "Fiscal Focus",
       "published_at": "2026-12-14T23:00:00+00:00",
       "category": "Lavoro e paghe",
@@ -98,17 +296,6 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-14T23:00:00+00:00",
       "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-15T20:02:25+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "2dbc472928a772a4fe",
-      "title": "Ore 10.37 – Specialisti ambulatoriali INAIL, aggiornate le regole sulle sanzioni e sui procedimenti disciplinari",
-      "url": "https://www.fiscal-focus.it/news,191293",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-14T23:00:00+00:00",
-      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-15T20:02:25+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -224,9 +411,9 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "849c2284ab832cd59e",
-      "title": "Ore 10:32 - Iper-ammortamento, comunicazione di completamento entro il 31 dicembre per beneficiare dell’agevolazione dal 2026",
-      "url": "https://www.fiscal-focus.it/news,191232",
+      "id": "3c8e7e7626a2e52f66",
+      "title": "Ore 11:18 - ZES unica agricola 2026, credito d’imposta ridotto al 15,9983% per le PMI agricole e forestali",
+      "url": "https://www.fiscal-focus.it/news,191233",
       "source": "Fiscal Focus",
       "published_at": "2026-12-13T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
@@ -235,9 +422,9 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "3c8e7e7626a2e52f66",
-      "title": "Ore 11:18 - ZES unica agricola 2026, credito d’imposta ridotto al 15,9983% per le PMI agricole e forestali",
-      "url": "https://www.fiscal-focus.it/news,191233",
+      "id": "849c2284ab832cd59e",
+      "title": "Ore 10:32 - Iper-ammortamento, comunicazione di completamento entro il 31 dicembre per beneficiare dell’agevolazione dal 2026",
+      "url": "https://www.fiscal-focus.it/news,191232",
       "source": "Fiscal Focus",
       "published_at": "2026-12-13T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
@@ -323,6 +510,17 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "435ad1e29cc6ca0619",
+      "title": "Fatture odontoiatriche anche il bollo riaddebitato soggetto a ritenuta dacconto",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4927-fatture-odontoiatriche-anche-il-bollo-riaddebitato-e-soggetto-a-ritenuta.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-11T10:24:45+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "b3ab9a5404816ef5f7",
       "title": "Posta dellex dipendente prova di concorrenza sleale perche non evita la sanzione",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4932-posta-dellex-dipendente-inoltrata-ad-altri-uffici-sanzione-di-27mila-eur.html",
@@ -345,14 +543,14 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "435ad1e29cc6ca0619",
-      "title": "Fatture odontoiatriche anche il bollo riaddebitato soggetto a ritenuta dacconto",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4927-fatture-odontoiatriche-anche-il-bollo-riaddebitato-e-soggetto-a-ritenuta.html",
+      "id": "315da973123787418f",
+      "title": "Formazione commercialisti ed esonero per malattia quali documenti pu chiedere lOrdine",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4923-formazione-commercialisti-ed-esonero-per-malattia-quali-documenti-puo-chiedere-lordine.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-11T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T10:24:45+00:00",
+      "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -367,45 +565,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "315da973123787418f",
-      "title": "Formazione commercialisti ed esonero per malattia quali documenti pu chiedere lOrdine",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4923-formazione-commercialisti-ed-esonero-per-malattia-quali-documenti-puo-chiedere-lordine.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T17:20:06+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "bc3b4a7fcf0ffeaab2",
       "title": "Legge di Bilancio 2027 nuovi incentivi alle imprese per 115 milioni di euro",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4925-legge-di-bilancio-2027-nuovi-incentivi-alle-imprese-per-115-milioni-di-euro.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-11T00:00:00+00:00",
       "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T17:20:06+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "faab47340dfb0d5bf6",
-      "title": "Ore 12:03 - Acconto IVA 2026: il cambio di periodicità impone il ricalcolo della base storica",
-      "url": "https://www.fiscal-focus.it/news,191164",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-10T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T17:20:06+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "abd7b4eeb82d0184e5",
-      "title": "Ore 13:08 - Pensioni delle Nazioni Unite: accesso alla flat tax del 7% per chi trasferisce la residenza in Italia",
-      "url": "https://www.fiscal-focus.it/news,191165",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-10T23:00:00+00:00",
-      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -428,6 +593,28 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-10T23:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-11T17:20:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "faab47340dfb0d5bf6",
+      "title": "Ore 12:03 - Acconto IVA 2026: il cambio di periodicità impone il ricalcolo della base storica",
+      "url": "https://www.fiscal-focus.it/news,191164",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-10T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-11T17:20:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "abd7b4eeb82d0184e5",
+      "title": "Ore 13:08 - Pensioni delle Nazioni Unite: accesso alla flat tax del 7% per chi trasferisce la residenza in Italia",
+      "url": "https://www.fiscal-focus.it/news,191165",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-10T23:00:00+00:00",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -713,66 +900,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "d8149eb83b858df115",
-      "title": "Regime forfettario, scattano i controlli di fine anno e le novità dal 2027 moltiplicano le verifiche",
-      "url": "https://www.informazionefiscale.it/regime-forfettario-controlli-fine-anno-novita-2027",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-04T16:52:48+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "05f3d100ce44c28d08",
-      "title": "Regime forfettario e compensi esteri: non è possibile la detrazione",
-      "url": "https://www.informazionefiscale.it/regime-forfettario-compensi-esteri-detrazione-dichiarazione-dei-redditi",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-04T16:02:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "f7c840607b83623490",
-      "title": "Dalla fatturazione elettronica al cassetto fiscale, deleghe in scadenza a inizio anno",
-      "url": "https://www.informazionefiscale.it/delega-agenzia-delle-entrate-servizi-scadenza-2027-fatturazione-cassetto-fiscale",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-04T15:02:42+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "d0258228eb4eb81365",
-      "title": "Saldo IMU 2026, calcolo con il nuovo prospetto delle aliquote: cosa verificare",
-      "url": "https://www.informazionefiscale.it/saldo-imu-2026-calcolo-prospetto-aliquote-comune",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-04T11:43:11+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "8ca3dba6f484d878c1",
-      "title": "Ape Sociale 2027: verso l'apertura ai lavoratori nel contributivo",
-      "url": "https://www.informazionefiscale.it/Ape-Sociale-2027-lavoratori-contributivo-novita-requisiti-importo-soglia",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-04T10:35:45+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "f01703910b97b66eec",
-      "title": "Divisioni immobiliari e stime OMI: stop alle tasse sui conguagli fantasma",
-      "url": "https://www.informazionefiscale.it/divisioni-immobiliari-stime-OMI-conguagli-fantasma-divieto-abuso-statuto",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "ce813045afc5346847",
       "title": "Ore 11:00 - Credito d’imposta “prima casa”: rileva il termine annuale per ciascuna quota alienata",
       "url": "https://www.fiscal-focus.it/news,190973",
@@ -828,26 +955,6 @@
       "url": "https://www.fiscal-focus.it/news,190972",
       "source": "Fiscal Focus",
       "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "64212f174a8d9a2510",
-      "title": "Arriva il codice tributario, ma il cantiere della riforma è ancora aperto",
-      "url": "https://www.informazionefiscale.it/codice-tributario-cos-e-normativa-fiscale-novita-riforma",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-03T11:36:37+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "f835ca7d96b1c50c07",
-      "title": "Fatture a cavallo di anno: la Corte UE mette un freno alla retroimputazione della detrazione IVA",
-      "url": "https://www.informazionefiscale.it/fatture-a-cavallo-di-anno-retroimputazione-detrazione-iva-corte-ue",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-03T11:23:31+00:00",
       "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -913,52 +1020,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "1c047328e124df5448",
-      "title": "Ore 11:34 - Auto aziendali, maggiorazione del fringe benefit nel conguaglio 2026",
-      "url": "https://www.fiscal-focus.it/news,190858",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "73feb3425e319c1de5",
-      "title": "Ore 13:00 - Saldo IMU 2026, per le aree fabbricabili rileva il valore venale in comune commercio",
-      "url": "https://www.fiscal-focus.it/news,190859",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "d22a4a83e59fc6ad99",
-      "title": "Enpaf 2027 contributi ridotti per specializzandi e pensionati",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4886-enpaf-2027-contributi-ridotti-per-specializzandi-e-pensionati.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "f563ccb54dcd95319b",
       "title": "Soci lavoratori di SRL contributi INPS esclusi sugli utili non distribuiti",
       "url": "https://www.fiscoetasse.com/approfondimenti/17554-soci-lavoratori-di-srl-contribut-inps-esclusi-sugli-utili-non-distribuiti.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "9f6ecca96b98e6db40",
-      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
@@ -983,42 +1050,32 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "9f6ecca96b98e6db40",
+      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "d22a4a83e59fc6ad99",
+      "title": "Enpaf 2027 contributi ridotti per specializzandi e pensionati",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4886-enpaf-2027-contributi-ridotti-per-specializzandi-e-pensionati.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "e30b3d88711deaad47",
       "title": "Da SSD a SRL ordinaria quando si perdono le agevolazioni fiscali",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4875-da-ssd-a-srl-ordinaria-quando-si-perdono-le-agevolazioni-fiscali.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "a8a06f82fe74552987",
-      "title": "Ore 15:50 - Beni d’impresa concessi ai soci, rileva la durata effettiva del godimento",
-      "url": "https://www.fiscal-focus.it/news,190839",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "f1aeb76e59aae7f0b6",
-      "title": "Ore 18:04 - Fusioni societarie, riporto delle eccedenze fiscali nei limiti del patrimonio netto contabile",
-      "url": "https://www.fiscal-focus.it/news,190841",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "972822f92fb3f16b1d",
-      "title": "Ore 11:36 - Locazioni turistiche, l’organizzazione dell’attività determina la natura imprenditoriale",
-      "url": "https://www.fiscal-focus.it/news,190836",
-      "source": "Fiscal Focus",
-      "published_at": "2026-11-30T23:00:00+00:00",
-      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
@@ -1053,26 +1110,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "b56821f12b9434eb76",
-      "title": "Detrazione IVA la Corte UE boccia la retroattivit sulla fattura",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4864-detrazione-iva-la-corte-ue-boccia-la-retroattivita-sulla-fattura.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "5ee3afe1484b889b90",
-      "title": "Partita IVA in regime forfettario si pu ancora accedere al regime impatriati",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4856-partita-iva-aperta-in-regime-forfettario-si-puo-ancora-accedere-al-regime-impatriati-.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "1afde30336dec2fdb7",
       "title": "Demansionamento del dipendente il CCNL pu davvero impedirlo",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4866-demansionamento-del-dipendente-il-ccnl-puo-davvero-impedirlo.html",
@@ -1081,41 +1118,20 @@
       "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "5c26d1d07395c813d6",
-      "title": "Diritti dautore a non residenti quando non si applica la ritenuta del 30",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4846-diritti-dautore-a-non-residenti-quando-non-si-applica-la-ritenuta-del-30.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "17d9579e5df9487f07",
-      "title": "Professionisti obbligo comunicazioni digitali con la PA nel nuovo Codice",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4861-nuovo-cad-obbligo-comunicazioni-digitali-con-la-pa-per-i-professionisti.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
     }
   ],
   "feeds_ok": [
     "Fiscal Focus",
     "Fisco e Tasse",
     "Informazione Fiscale",
+    "IPSOA Fisco",
+    "IPSOA Impresa",
     "LavoroSì",
     "Eutekne",
     "Euroconference News",
     "Redazione Fiscale"
   ],
-  "feeds_failed": [
-    "IPSOA Fisco",
-    "IPSOA Impresa"
-  ],
+  "feeds_failed": [],
   "other_sources": [
     {
       "name": "IPSOA - aree ulteriori",
