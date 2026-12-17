@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:51:39+00:00",
+  "updated_at": "2026-12-17T08:15:27+00:00",
   "items": [
+    {
+      "id": "4b25163309e5864d39",
+      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
+      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
+      "source": "FiscoOggi Attualità",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-16T18:18:00+00:00",
+      "added_at": "2026-12-16T13:21:42+00:00"
+    },
+    {
+      "id": "4618b947a045ce43d2",
+      "title": "Compensi agli amministratori e requisito di non commercialità",
+      "url": "https://www.fiscooggi.it/portale/-/compensi-agli-amministratori-e-requisito-di-non-commercialit%C3%A0",
+      "source": "FiscoOggi Normativa",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-16T17:15:00+00:00",
+      "added_at": "2026-12-17T08:15:27+00:00"
+    },
     {
       "id": "bb56cd3e85edae9374",
       "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
@@ -10,15 +28,6 @@
       "category": "Dichiarazioni e Fisco",
       "published_at": "2026-12-16T14:45:00+00:00",
       "added_at": "2026-12-16T17:51:39+00:00"
-    },
-    {
-      "id": "4b25163309e5864d39",
-      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
-      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
-      "source": "FiscoOggi Attualità",
-      "category": "Locazioni e immobili",
-      "published_at": "2026-12-16T11:05:00+00:00",
-      "added_at": "2026-12-16T13:21:42+00:00"
     },
     {
       "id": "8458e1687734def904",
@@ -577,11 +586,10 @@
     "INAIL Notizie",
     "INAIL Avvisi",
     "Ministero del Lavoro",
+    "MIMIT Notizie",
     "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [
-    "MIMIT Notizie"
-  ],
+  "feeds_failed": [],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
