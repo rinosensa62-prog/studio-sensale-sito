@@ -1,8 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T09:29:18+00:00",
+  "updated_at": "2026-12-17T19:27:28+00:00",
   "publication_mode": "solo_spunti_da_verificare",
   "items": [
+    {
+      "id": "eeda30526361ddd0ca",
+      "title": "Bonus mamme 2027: via il limite di reddito per le lavoratrici con almeno 3 figli",
+      "url": "https://www.informazionefiscale.it/bonus-mamme-2027-limite-reddito-lavoratrici-3-figli-novita-legge-bilancio",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-17T11:44:15+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "ae0236c7fae74c1398",
+      "title": "IMU 2026, sanzione al minimo per chi paga entro il 30 dicembre: come funziona il ravvedimento sprint",
+      "url": "https://www.informazionefiscale.it/imu-2026-sanzione-ravvedimento-sprint-scadenza",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-17T10:59:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "b5b6508c9e6ae5a90a",
+      "title": "RSA e novit sulle rette in legge di bilancio cosa pu cambiare per le famiglie",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4955-rsa-e-novita-sulle-rette-in%20legge-di-bilancio-pu%C3%B2-cambiare-per-le-famiglie.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "58b2d3e308866a1acd",
+      "title": "Saldo IMU 2026 non versato come rimediare con il ravvedimento operoso",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4952-saldo-imu-2026-non-versato-come-rimediare-con-il-ravvedimento-operoso.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
     {
       "id": "71018446d4ac03ce7d",
       "title": "Vacancy SIISL una sola pubblicazione per agenzia e impresa cliente",
@@ -12,6 +56,72 @@
       "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-17T09:29:18+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "04ee4679d0f3b73563",
+      "title": "Partite IVA ritenuta B2B al 3 dal 2032 con la Manovra 2027",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4949-partite-iva-ritenuta-b2b-al-3-dal-2032-con-la-manovra-2027.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "8def9cb85f96c00470",
+      "title": "Ore 16:20 - Ritenuta B2B, ANC e Confimi chiedono lo stop e propongono i buoni di tesoreria",
+      "url": "https://www.fiscal-focus.it/news,191401",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "9614603314c7e8ffef",
+      "title": "Ore 10:34 - Maxi-deduzione 2027, verso il dimezzamento della maggiorazione per le assunzioni di lavoratrici madri",
+      "url": "https://www.fiscal-focus.it/news,191396",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "313f12c8981836b579",
+      "title": "Ore 14:55 - Società di fatto tra coniugi, il Fisco deve provare l’esistenza del vincolo societario",
+      "url": "https://www.fiscal-focus.it/news,191400",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "8c6588af6444504e44",
+      "title": "Ore 18:10 - Infortunio sul lavoro, l’imprudenza del dipendente non esonera il datore che omette la formazione",
+      "url": "https://www.fiscal-focus.it/news,191402",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "b096d56b8f3f92adbb",
+      "title": "Ore 14:10 - Assunzioni agevolate, un’unica pubblicazione sul SIISL per agenzia e impresa",
+      "url": "https://www.fiscal-focus.it/news,191399",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -158,12 +268,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "a48677fdad13ca0fd6",
-      "title": "Ore 12:34 - Concordato preventivo biennale, la tempistica della trasformazione societaria incide sui rinnovi",
-      "url": "https://www.fiscal-focus.it/news,191351",
+      "id": "3aaf91aa6b1fbf361c",
+      "title": "Ore 16:10 - Quality Jobs Act, dall’UE nuove tutele per i lavoratori e maggiori obblighi per i datori di lavoro",
+      "url": "https://www.fiscal-focus.it/news,191354",
       "source": "Fiscal Focus",
       "published_at": "2026-12-15T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-16T19:24:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -175,17 +285,6 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-15T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-16T19:24:34+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "3aaf91aa6b1fbf361c",
-      "title": "Ore 16:10 - Quality Jobs Act, dall’UE nuove tutele per i lavoratori e maggiori obblighi per i datori di lavoro",
-      "url": "https://www.fiscal-focus.it/news,191354",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-15T23:00:00+00:00",
-      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-16T19:24:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -208,6 +307,17 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-15T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "a48677fdad13ca0fd6",
+      "title": "Ore 12:34 - Concordato preventivo biennale, la tempistica della trasformazione societaria incide sui rinnovi",
+      "url": "https://www.fiscal-focus.it/news,191351",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-16T19:24:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -290,6 +400,17 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "dadb744a18bf4253c7",
+      "title": "Ore 15.16 – Fondo di solidarietà di Trento, contributi ridotti allo 0,30% nel 2027 per le piccole imprese",
+      "url": "https://www.fiscal-focus.it/news,191295",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-14T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-15T20:02:25+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "2dbc472928a772a4fe",
       "title": "Ore 10.37 – Specialisti ambulatoriali INAIL, aggiornate le regole sulle sanzioni e sui procedimenti disciplinari",
       "url": "https://www.fiscal-focus.it/news,191293",
@@ -307,17 +428,6 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-14T23:00:00+00:00",
       "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-15T20:02:25+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "dadb744a18bf4253c7",
-      "title": "Ore 15.16 – Fondo di solidarietà di Trento, contributi ridotti allo 0,30% nel 2027 per le piccole imprese",
-      "url": "https://www.fiscal-focus.it/news,191295",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-14T23:00:00+00:00",
-      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-15T20:02:25+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -400,6 +510,17 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "e1d82ee552f92d5da9",
+      "title": "Bancarotta fraudolenta amministratore di fatto anche nelle societ non operative",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4926-bancarotta-fraudolenta-amministratore-di-fatto-anche-nelle-societa-non-operative.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-14T19:59:32+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "8fb06a977c7da21562",
       "title": "Omessa dichiarazione dei redditi la denuncia del consulente non esclude le sanzioni",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4936-omessa-dichiarazione-dei-redditi-la-denuncia-del-consulente-non-esclude-le-sanzioni.html",
@@ -419,17 +540,6 @@
       "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-14T10:41:16+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "e1d82ee552f92d5da9",
-      "title": "Bancarotta fraudolenta amministratore di fatto anche nelle societ non operative",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4926-bancarotta-fraudolenta-amministratore-di-fatto-anche-nelle-societa-non-operative.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-14T19:59:32+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -532,6 +642,17 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "bc3b4a7fcf0ffeaab2",
+      "title": "Legge di Bilancio 2027 nuovi incentivi alle imprese per 115 milioni di euro",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4925-legge-di-bilancio-2027-nuovi-incentivi-alle-imprese-per-115-milioni-di-euro.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-11T17:20:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "435ad1e29cc6ca0619",
       "title": "Fatture odontoiatriche anche il bollo riaddebitato soggetto a ritenuta dacconto",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4927-fatture-odontoiatriche-anche-il-bollo-riaddebitato-e-soggetto-a-ritenuta.html",
@@ -543,23 +664,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "315da973123787418f",
+      "title": "Formazione commercialisti ed esonero per malattia quali documenti pu chiedere lOrdine",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4923-formazione-commercialisti-ed-esonero-per-malattia-quali-documenti-puo-chiedere-lordine.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-11T17:20:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "6b1c59e8315834d74d",
       "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
       "url": "https://www.fiscoetasse.com/approfondimenti/17570-imu-accertamenti-in-scadenza-il-31-dicembre-2026-quali-annualita-sono-interessate.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-11T00:00:00+00:00",
       "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T17:20:06+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "b3ab9a5404816ef5f7",
-      "title": "Posta dellex dipendente prova di concorrenza sleale perche non evita la sanzione",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4932-posta-dellex-dipendente-inoltrata-ad-altri-uffici-sanzione-di-27mila-eur.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -576,23 +697,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "315da973123787418f",
-      "title": "Formazione commercialisti ed esonero per malattia quali documenti pu chiedere lOrdine",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4923-formazione-commercialisti-ed-esonero-per-malattia-quali-documenti-puo-chiedere-lordine.html",
+      "id": "b3ab9a5404816ef5f7",
+      "title": "Posta dellex dipendente prova di concorrenza sleale perche non evita la sanzione",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4932-posta-dellex-dipendente-inoltrata-ad-altri-uffici-sanzione-di-27mila-eur.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-11T00:00:00+00:00",
       "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T17:20:06+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "bc3b4a7fcf0ffeaab2",
-      "title": "Legge di Bilancio 2027 nuovi incentivi alle imprese per 115 milioni di euro",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4925-legge-di-bilancio-2027-nuovi-incentivi-alle-imprese-per-115-milioni-di-euro.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -822,22 +932,22 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "c8436d7095624eb5d4",
-      "title": "Eredit incassare laffitto vale come accettazione tacita",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4911-eredita-incassare-laffitto-vale-come-accettazione-tacita.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "beb56d94d2b6098bc1",
       "title": "Nuovo Codice tributario struttura contenuti e tempi di entrata in vigore",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4908-nuovo-codice-tributario-struttura-contenuti-e-tempi-di-entrata-in-vigore.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-09T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "c8436d7095624eb5d4",
+      "title": "Eredit incassare laffitto vale come accettazione tacita",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4911-eredita-incassare-laffitto-vale-come-accettazione-tacita.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
@@ -852,22 +962,22 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "cc1798d896a6ae1239",
-      "title": "Ore 12.26 – Rivalutazione del TFR, acconto dell’imposta sostitutiva al 17% da versare entro il 16 dicembre",
-      "url": "https://www.fiscal-focus.it/news,191047",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-08T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "aaa8d126f41d132352",
       "title": "Ore 10.54 – Intelligenza artificiale nelle imprese, la Strategia 2027-2029 punta su formazione e supervisione umana",
       "url": "https://www.fiscal-focus.it/news,191045",
       "source": "Fiscal Focus",
       "published_at": "2026-12-08T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "cc1798d896a6ae1239",
+      "title": "Ore 12.26 – Rivalutazione del TFR, acconto dell’imposta sostitutiva al 17% da versare entro il 16 dicembre",
+      "url": "https://www.fiscal-focus.it/news,191047",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-08T23:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
@@ -897,26 +1007,6 @@
       "url": "https://www.informazionefiscale.it/recupero-minusvalenze-31-dicembre-zainetto-fiscale",
       "source": "Informazione Fiscale",
       "published_at": "2026-12-07T05:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "9e6c73f3cb79e911b9",
-      "title": "Prestazioni occasionali e libretto famiglia INPS: ricariche con PagoPA per evitare ritardi a dicembre",
-      "url": "https://www.informazionefiscale.it/prestazioni-occasionali-libretto-famiglia-INPS-ricarica-PagoPA-ritardo-dicembre",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-05T06:30:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "f2b86549443f7fbc8f",
-      "title": "Testi unici al debutto, poi il Codice: così si fa impazzire il fisco",
-      "url": "https://www.informazionefiscale.it/codice-tributario-italia-testi-unici-delirio-fiscale-appello-legislatore",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-05T05:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -972,16 +1062,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "9d7d57f46ee845f178",
-      "title": "Ore 17:00 - Rottamazione: pagamenti entro il 7 dicembre, ma non per tutti",
-      "url": "https://www.fiscal-focus.it/news,191002",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "74d0e37f8c016959b0",
       "title": "Prima casa e IVA agevolata conta laccatastamento e non il terreno",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4894-.html",
@@ -992,52 +1072,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "92ae78cd781f82bc7b",
-      "title": "Ore 12:25 - Locazioni brevi e turistiche: nuovo modello per la comunicazione di inizio attività",
-      "url": "https://www.fiscal-focus.it/news,190940",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-02T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "aa0f802c054ec6b7db",
-      "title": "Ore 10:38 - Omaggi natalizi 2026: deducibilità, trattamento IVA e tracciabilità delle spese",
-      "url": "https://www.fiscal-focus.it/news,190938",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-02T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "9e64c58408dce8ed3e",
-      "title": "Ore 11:02 -Accertamento IMU: termini differenziati per violazioni dichiarative e di versamento",
-      "url": "https://www.fiscal-focus.it/news,190939",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-02T23:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "3d8f8dfa8eff2589a4",
       "title": "Avvisi bonari e alle lettere di compliance stop per il mese di dicembre",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4891-avvisi-bonari-e-alle-lettere-di-compliance-stop-per-il-mese-di-dicembre.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-02T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "331acdb93bb9893e17",
-      "title": "Ore 10:22 - Prima casa, la dichiarazione mendace comporta la decadenza dall’agevolazione",
-      "url": "https://www.fiscal-focus.it/news,190856",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-01T23:00:00+00:00",
-      "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
@@ -1062,16 +1102,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "f86abb9c570909e479",
-      "title": "Debiti fiscali del defunto quando gli eredi non sono tenuti a pagare",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4880-debiti-tributari-del-defunto-quando-gli-eredi-non-sono-tenuti-a-pagare.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "9f6ecca96b98e6db40",
       "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
       "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
@@ -1092,32 +1122,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "e30b3d88711deaad47",
-      "title": "Da SSD a SRL ordinaria quando si perdono le agevolazioni fiscali",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4875-da-ssd-a-srl-ordinaria-quando-si-perdono-le-agevolazioni-fiscali.html",
+      "id": "f86abb9c570909e479",
+      "title": "Debiti fiscali del defunto quando gli eredi non sono tenuti a pagare",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4880-debiti-tributari-del-defunto-quando-gli-eredi-non-sono-tenuti-a-pagare.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "95353a499fd9bf7fec",
-      "title": "Obbligo SIISL per ex ILVA e indotto istruzioni INPS",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4873-obbligo-siisl-ex-ilva-e-indotto-istruzioni-inps.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "1fbf8e0c42740c4b73",
-      "title": "Ristrutturazioni in condominio detrazione maggiorata sullintera spesa quando spetta",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4869-ristrutturazioni-in-condominio-detrazione-maggiorata-intera-spesa-quando-spetta.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "category": "Locazioni e immobili",
+      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     }
@@ -1127,13 +1137,13 @@
     "Fisco e Tasse",
     "Informazione Fiscale",
     "IPSOA Impresa",
-    "LavoroSì",
     "Eutekne",
     "Euroconference News",
     "Redazione Fiscale"
   ],
   "feeds_failed": [
-    "IPSOA Fisco"
+    "IPSOA Fisco",
+    "LavoroSì"
   ],
   "other_sources": [
     {
