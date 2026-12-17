@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-16T05:53:24.547Z",
-  "previous_checked_at": "2026-12-15T06:54:12.784Z",
+  "checked_at": "2026-12-17T05:54:26.952Z",
+  "previous_checked_at": "2026-12-16T05:53:24.547Z",
   "baseline": false,
-  "archive_cards": 105,
-  "news_count": 98,
+  "archive_cards": 109,
+  "news_count": 102,
   "home_feature": {
-    "title": "Accertamento valute estere, online i cambi di novembre 2026",
-    "url": "https://www.fiscooggi.it/portale/-/accertamento-valute-estere-on-line-i-cambi-di-novembre-2026"
+    "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
+    "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027"
   },
   "home_latest": {
-    "title": "Accertamento valute estere, online i cambi di novembre 2026",
-    "url": "https://www.fiscooggi.it/portale/-/accertamento-valute-estere-on-line-i-cambi-di-novembre-2026"
+    "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
+    "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027"
   },
   "latest_matches_feature": true,
   "sections": {
@@ -27,8 +27,8 @@
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 13,
-      "official": 8,
+      "cards": 15,
+      "official": 10,
       "specialist": 0,
       "wrong_category": []
     },
@@ -39,14 +39,14 @@
       "wrong_category": []
     },
     "Dichiarazioni e Fisco": {
-      "cards": 18,
-      "official": 12,
+      "cards": 19,
+      "official": 13,
       "specialist": 0,
       "wrong_category": []
     },
     "Locazioni e immobili": {
-      "cards": 9,
-      "official": 5,
+      "cards": 10,
+      "official": 6,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,19 +58,19 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-15T18:37:04+00:00",
+    "2026-12-16T17:51:39+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "bfa5d260554ff9e8af",
-      "url": "https://www.fiscooggi.it/portale/-/accertamento-valute-estere-on-line-i-cambi-di-novembre-2026",
-      "title": "Accertamento valute estere, online i cambi di novembre 2026",
+      "id": "bb56cd3e85edae9374",
+      "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027",
+      "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
       "category": "Dichiarazioni e Fisco",
       "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-15T11:22:00+00:00",
-      "acquired_at": "2026-12-15T14:06:32+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
+      "published_at": "2026-12-16T14:45:00+00:00",
+      "acquired_at": "2026-12-16T17:51:39+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -79,100 +79,84 @@
       ]
     },
     {
-      "id": "8458e1687734def904",
-      "url": "https://www.fiscooggi.it/portale/-/acconto-iva-dicembre-2026-stabiliti-i-tempi-per-il-riversamento",
-      "title": "Acconto Iva dicembre 2026, stabiliti i tempi per il riversamento",
-      "category": "Dichiarazioni e Fisco",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-15T09:05:00+00:00",
-      "acquired_at": "2026-12-15T14:06:32+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
-      ]
-    },
-    {
-      "id": "df6a10b944614e0281",
-      "url": "https://www.fiscooggi.it/portale/-/credito-d-imposta-librerie-2026-dal-mic-l-elenco-dei-beneficiari",
-      "title": "Credito d’imposta librerie 2026: dal Mic l’elenco dei beneficiari",
-      "category": "Bandi e finanziamenti",
+      "id": "4b25163309e5864d39",
+      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
+      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
+      "category": "Locazioni e immobili",
       "source": "FiscoOggi Attualità",
-      "published_at": "2026-12-15T07:33:00+00:00",
-      "acquired_at": "2026-12-15T18:37:04+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
+      "published_at": "2026-12-16T11:05:00+00:00",
+      "acquired_at": "2026-12-16T13:21:42+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
+        "/argomenti/locazioni-immobili/",
         "/"
       ]
     },
     {
-      "id": "4ac05bc5a7acc6393c",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10556222/AGEDC001_427045_2026_3103.pdf+Provvedimento+del+14+dicembre+2026+-+Acconto+Iva/c298eea9-94f4-4a37-b937-1f62cf76bffc",
-      "title": "Modalità di riversamento all’Erario dell’acconto dell’imposta sul valore aggiunto del mese di dicembre 2026 (provvedimento)",
-      "category": "Dichiarazioni e Fisco",
-      "source": "Agenzia delle Entrate",
+      "id": "412cc6c4e64ffdcbd1",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sicurezza-sul-lavoro-dall-inail-50-milioni-di-euro-per-finanziare-la-formazione-aggiuntiva.html",
+      "title": "Sicurezza sul lavoro, dall’Inail 50 milioni di euro per finanziare la formazione aggiuntiva",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
       "published_at": "2026-12-15T00:00:00+00:00",
-      "acquired_at": "2026-12-15T09:25:37+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
+      "acquired_at": "2026-12-16T17:51:39+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     },
     {
-      "id": "5297b8a7cfc6b32392",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-its-academy-2026-2027-online-il-bando.html",
-      "title": "Borse di studio ITS Academy 2026-2027: online il bando",
-      "category": "Bandi e finanziamenti",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "acquired_at": "2026-12-15T09:25:37+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
+      "id": "0eb03279e53fbae073",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-lombardia-autoliquidazione-2026.html",
+      "title": "Dr Lombardia - Autoliquidazione 2026-2027: retribuzioni convenzionali di soci e familiari non artigiani",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Avvisi",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "acquired_at": "2026-12-16T17:51:39+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
-      ]
-    },
-    {
-      "id": "8a9c34f2649c58a569",
-      "url": "https://www.mimit.gov.it/it/notizie-stampa/imprese-dal-mimit-15-milioni-di-euro-per-il-rilancio-delle-aree-di-crisi-del-brindisino",
-      "title": "Imprese, dal Mimit 15 milioni di euro per il rilancio delle aree di crisi del Brindisino",
-      "category": "Aprire e gestire un’attività",
-      "source": "MIMIT Notizie",
-      "published_at": "2026-12-11T17:58:47+00:00",
-      "acquired_at": "2026-12-15T09:25:37+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/imprese-partita-iva/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     }
   ],
   "items": [
     {
-      "id": "bfa5d260554ff9e8af",
-      "url": "https://www.fiscooggi.it/portale/-/accertamento-valute-estere-on-line-i-cambi-di-novembre-2026",
-      "title": "Accertamento valute estere, online i cambi di novembre 2026",
+      "id": "bb56cd3e85edae9374",
+      "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027",
+      "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
       "category": "Dichiarazioni e Fisco",
       "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-15T11:22:00+00:00",
-      "acquired_at": "2026-12-15T14:06:32+00:00",
-      "first_seen_at": "2026-12-16T05:53:24.547Z",
+      "published_at": "2026-12-16T14:45:00+00:00",
+      "acquired_at": "2026-12-16T17:51:39+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
         "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "4b25163309e5864d39",
+      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
+      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
+      "category": "Locazioni e immobili",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-16T11:05:00+00:00",
+      "acquired_at": "2026-12-16T13:21:42+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/locazioni-immobili/",
         "/"
       ]
     },
@@ -183,6 +167,22 @@
       "category": "Dichiarazioni e Fisco",
       "source": "FiscoOggi Normativa",
       "published_at": "2026-12-15T09:05:00+00:00",
+      "acquired_at": "2026-12-15T14:06:32+00:00",
+      "first_seen_at": "2026-12-16T05:53:24.547Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "bfa5d260554ff9e8af",
+      "url": "https://www.fiscooggi.it/portale/-/accertamento-valute-estere-on-line-i-cambi-di-novembre-2026",
+      "title": "Accertamento valute estere, online i cambi di novembre 2026",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-15T09:00:00+00:00",
       "acquired_at": "2026-12-15T14:06:32+00:00",
       "first_seen_at": "2026-12-16T05:53:24.547Z",
       "kind": "official",
@@ -221,6 +221,38 @@
       "observed_on": [
         "/notizie/",
         "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "412cc6c4e64ffdcbd1",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sicurezza-sul-lavoro-dall-inail-50-milioni-di-euro-per-finanziare-la-formazione-aggiuntiva.html",
+      "title": "Sicurezza sul lavoro, dall’Inail 50 milioni di euro per finanziare la formazione aggiuntiva",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "acquired_at": "2026-12-16T17:51:39+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "0eb03279e53fbae073",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-lombardia-autoliquidazione-2026.html",
+      "title": "Dr Lombardia - Autoliquidazione 2026-2027: retribuzioni convenzionali di soci e familiari non artigiani",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Avvisi",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "acquired_at": "2026-12-16T17:51:39+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     },
@@ -300,8 +332,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
+        "/argomenti/imprese-partita-iva/"
       ]
     },
     {
@@ -316,8 +347,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
+        "/argomenti/fisco-dichiarazioni/"
       ]
     },
     {
@@ -332,8 +362,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
@@ -348,8 +377,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
