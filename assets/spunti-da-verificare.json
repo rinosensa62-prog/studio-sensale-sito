@@ -1,8 +1,118 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T09:28:06+00:00",
+  "updated_at": "2026-12-18T19:28:08+00:00",
   "publication_mode": "solo_spunti_da_verificare",
   "items": [
+    {
+      "id": "451dc7b63194f5c574",
+      "title": "TFR: verso nuove soglie per il versamento al fondo tesoreria INPS",
+      "url": "https://www.informazionefiscale.it/TFR-fondo-tesoreria-INPS-novita-legge-bilancio-2027",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T14:57:21+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "44daa8f79c9ee03a96",
+      "title": "Sconto IRPEF per neo assunti: verso la sostituzione della flat tax giovani",
+      "url": "https://www.informazionefiscale.it/irpef-2027-riduzione-giovani-assunzioni-novita-manovra",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T12:23:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "efd297b55e51fa8319",
+      "title": "Dichiarazione dei redditi 2027, pubblicate le bozze: taglio IRPEF, bonus e flat tax, cosa cambia",
+      "url": "https://www.informazionefiscale.it/dichiarazione-redditi-2027-bozze-730-cu-novita-irpef-bonus-flat-tax",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T11:55:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "e6f04190d67746a86c",
+      "title": "Affitti brevi tra Fisco e vincoli urbanistici: il contenzioso tra Stato, Regioni e iniziativa privata",
+      "url": "https://www.informazionefiscale.it/affitti-brevi-vincoli-urbanistici-stato-regioni-comuni",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T11:54:14+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "3bd22681be3ea87055",
+      "title": "Codice tributario: sul testo la parola passa a professionisti, imprese, università",
+      "url": "https://www.informazionefiscale.it/codice-tributario-testo-novita-normativa-fiscale-consultazione",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T10:33:16+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "9ee317fc1a89b87fa4",
+      "title": "Pagamento pensione gennaio 2027: le date di accredito e i dubbi sulla rivalutazione",
+      "url": "https://www.informazionefiscale.it/pagamento-pensione-gennaio-2027-cedolino-accredito-inps-data-quando",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T10:26:48+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "f3bec832b0f98fda7e",
+      "title": "Cedolare secca, la semplificazione che non c'è nella Manovra 2027: cosa cambia davvero sulla raccomandata",
+      "url": "https://www.informazionefiscale.it/cedolare-secca-manovra-2027-raccomandata-cosa-cambia",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-18T10:14:44+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "43171d55814d43a924",
+      "title": "Sanzioni alla Russia le novit del XXII pacchetto UE e i controlli per le imprese",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17583-sanzioni-alla-russia-le-novita-del-xxii-pacchetto-ue-e-i-controlli-per-le-imprese.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "8789c58d30bc3387e7",
+      "title": "Dichiarazioni 2027 online le bozze di 730 Redditi CU e 770",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4961-dichiarazioni-2027-online-le-bozze-di-730-redditi-cu-e-770.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "81572e7a6874cb9845",
+      "title": "Immobiliari e finanziarie di gruppo il test ricavi decide chi assimilato alle holding",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17581-immobiliari-e-finanziarie-di-gruppo-il-test-ricavi-decide-chi-e-assibilimato-alle-holding.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T09:28:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
     {
       "id": "58bb6348ef41b8678b",
       "title": "Manovra sconto Irpef giovani neoassunti del 30 ma stop sugli aumenti",
@@ -15,14 +125,58 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "81572e7a6874cb9845",
-      "title": "Immobiliari e finanziarie di gruppo il test ricavi decide chi assimilato alle holding",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17581-immobiliari-e-finanziarie-di-gruppo-il-test-ricavi-decide-chi-e-assibilimato-alle-holding.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "category": "Locazioni e immobili",
+      "id": "6da9808ecc32d5b95b",
+      "title": "Ore 14:52 - Liti IVA, definizione agevolata del 2023 incompatibile con il diritto UE",
+      "url": "https://www.fiscal-focus.it/news,191440",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-18T09:28:06+00:00",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "6cfd11dff5353f6f93",
+      "title": "Ore 18:00 - Assunzioni agevolate, per i commercialisti abbinamento tra vacancy e UNILAV solo tramite file XLS",
+      "url": "https://www.fiscal-focus.it/news,191444",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "9469a9c815e927f893",
+      "title": "Ore 11:36 - Agenzie di viaggio, verso il regime IVA ordinario per le operazioni B2B",
+      "url": "https://www.fiscal-focus.it/news,191438",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "d6df01a52efe65128e",
+      "title": "Ore 16:10 - Accertamento tributario, l’utilizzo dell’IA non invalida di per sé l’atto impositivo",
+      "url": "https://www.fiscal-focus.it/news,191442",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "64e2e1f12f3d89465a",
+      "title": "Ore 13:00 - Dichiarazioni 2027, disponibili le bozze dei modelli 730, Redditi PF, CU e 770",
+      "url": "https://www.fiscal-focus.it/news,191439",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -92,6 +246,28 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "8def9cb85f96c00470",
+      "title": "Ore 16:20 - Ritenuta B2B, ANC e Confimi chiedono lo stop e propongono i buoni di tesoreria",
+      "url": "https://www.fiscal-focus.it/news,191401",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "b096d56b8f3f92adbb",
+      "title": "Ore 14:10 - Assunzioni agevolate, un’unica pubblicazione sul SIISL per agenzia e impresa",
+      "url": "https://www.fiscal-focus.it/news,191399",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-16T23:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-17T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "9614603314c7e8ffef",
       "title": "Ore 10:34 - Maxi-deduzione 2027, verso il dimezzamento della maggiorazione per le assunzioni di lavoratrici madri",
       "url": "https://www.fiscal-focus.it/news,191396",
@@ -120,28 +296,6 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-16T23:00:00+00:00",
       "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-17T19:27:28+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "b096d56b8f3f92adbb",
-      "title": "Ore 14:10 - Assunzioni agevolate, un’unica pubblicazione sul SIISL per agenzia e impresa",
-      "url": "https://www.fiscal-focus.it/news,191399",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-16T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-17T19:27:28+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "8def9cb85f96c00470",
-      "title": "Ore 16:20 - Ritenuta B2B, ANC e Confimi chiedono lo stop e propongono i buoni di tesoreria",
-      "url": "https://www.fiscal-focus.it/news,191401",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-16T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-17T19:27:28+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -246,34 +400,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "6caa82c7356b2d720b",
-      "title": "Pensione di reversibilit al residente in Tunisia esente o imponibile in Italia",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4950-pensione-di-reversibilita-in-tunisia-quando-non-e-tassata-in-italia.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-16T19:24:34+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "651c93f7a358f85b25",
-      "title": "Sostegni al reddito e bonus assunzioni nel Decreto Ex ILVA convertito",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4947-ex-ilva-sostegno-reddito-e-bonus-assunzioni-nel-dl-1852026-convertito.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-16T19:24:34+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "3a288892a20d2ac927",
       "title": "IVA vendita di mais aliquote e percentuali di compensazione",
       "url": "https://www.fiscoetasse.com/approfondimenti/17579-iva-vendita-di-mais-aliquote-e-percentuali-di-compensazione.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-16T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "6caa82c7356b2d720b",
+      "title": "Pensione di reversibilit al residente in Tunisia esente o imponibile in Italia",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4950-pensione-di-reversibilita-in-tunisia-quando-non-e-tassata-in-italia.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-16T19:24:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -290,23 +433,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "651c93f7a358f85b25",
+      "title": "Sostegni al reddito e bonus assunzioni nel Decreto Ex ILVA convertito",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4947-ex-ilva-sostegno-reddito-e-bonus-assunzioni-nel-dl-1852026-convertito.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "f6f1eebc6b9f5082a3",
       "title": "Ore 17:34 - Imposta di registro, il prezzo di gara non vincola il Fisco nelle cessioni in amministrazione straordinaria",
       "url": "https://www.fiscal-focus.it/news,191356",
       "source": "Fiscal Focus",
       "published_at": "2026-12-15T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-16T19:24:34+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "a48677fdad13ca0fd6",
-      "title": "Ore 12:34 - Concordato preventivo biennale, la tempistica della trasformazione societaria incide sui rinnovi",
-      "url": "https://www.fiscal-focus.it/news,191351",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-15T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-16T19:24:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -329,6 +472,17 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-15T23:00:00+00:00",
       "category": "Bandi e finanziamenti",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-16T19:24:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "a48677fdad13ca0fd6",
+      "title": "Ore 12:34 - Concordato preventivo biennale, la tempistica della trasformazione societaria incide sui rinnovi",
+      "url": "https://www.fiscal-focus.it/news,191351",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-15T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-16T19:24:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -378,17 +532,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "6c23ba2ea4807730b2",
-      "title": "Iperammortamento 2026 gli adempimenti di fine anno per gestire il vantaggio fiscale",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17575-iperammortamento-2026-gli-adempimenti-di-fine-anno-per-gestire-il-vantaggio-fiscale.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-15T20:02:25+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "b2dd426d35db4e7bd0",
       "title": "Start up e PMI innovative incentivo fiscale del 30 prorogato fino al 2031",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4941-start-up-e-pmi-innovative-incentivo-fiscale-del-30-prorogato-fino-al-2031.html",
@@ -397,6 +540,17 @@
       "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-15T10:24:59+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "6c23ba2ea4807730b2",
+      "title": "Iperammortamento 2026 gli adempimenti di fine anno per gestire il vantaggio fiscale",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17575-iperammortamento-2026-gli-adempimenti-di-fine-anno-per-gestire-il-vantaggio-fiscale.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-15T20:02:25+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -422,9 +576,9 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "b5bb61061de07b50c1",
-      "title": "Ore 17.34 – Edilizia, confermato lo sgravio contributivo dell’11,50% per il 2026: attese le istruzioni INPS",
-      "url": "https://www.fiscal-focus.it/news,191296",
+      "id": "2dbc472928a772a4fe",
+      "title": "Ore 10.37 – Specialisti ambulatoriali INAIL, aggiornate le regole sulle sanzioni e sui procedimenti disciplinari",
+      "url": "https://www.fiscal-focus.it/news,191293",
       "source": "Fiscal Focus",
       "published_at": "2026-12-14T23:00:00+00:00",
       "category": "Lavoro e paghe",
@@ -433,9 +587,9 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "2dbc472928a772a4fe",
-      "title": "Ore 10.37 – Specialisti ambulatoriali INAIL, aggiornate le regole sulle sanzioni e sui procedimenti disciplinari",
-      "url": "https://www.fiscal-focus.it/news,191293",
+      "id": "b5bb61061de07b50c1",
+      "title": "Ore 17.34 – Edilizia, confermato lo sgravio contributivo dell’11,50% per il 2026: attese le istruzioni INPS",
+      "url": "https://www.fiscal-focus.it/news,191296",
       "source": "Fiscal Focus",
       "published_at": "2026-12-14T23:00:00+00:00",
       "category": "Lavoro e paghe",
@@ -565,23 +719,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "849c2284ab832cd59e",
-      "title": "Ore 10:32 - Iper-ammortamento, comunicazione di completamento entro il 31 dicembre per beneficiare dell’agevolazione dal 2026",
-      "url": "https://www.fiscal-focus.it/news,191232",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-13T23:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-14T19:59:32+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "25b44977c72f3ad3c8",
       "title": "Ore 12:56 - Congedo per malattie oncologiche e invalidanti, copertura previdenziale con i contributi volontari",
       "url": "https://www.fiscal-focus.it/news,191237",
       "source": "Fiscal Focus",
       "published_at": "2026-12-13T23:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-14T19:59:32+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "849c2284ab832cd59e",
+      "title": "Ore 10:32 - Iper-ammortamento, comunicazione di completamento entro il 31 dicembre per beneficiare dell’agevolazione dal 2026",
+      "url": "https://www.fiscal-focus.it/news,191232",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-13T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-14T19:59:32+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -664,6 +818,17 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "6b1c59e8315834d74d",
+      "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17570-imu-accertamenti-in-scadenza-il-31-dicembre-2026-quali-annualita-sono-interessate.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "category": "Successioni e tributi locali",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-11T17:20:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "435ad1e29cc6ca0619",
       "title": "Fatture odontoiatriche anche il bollo riaddebitato soggetto a ritenuta dacconto",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4927-fatture-odontoiatriche-anche-il-bollo-riaddebitato-e-soggetto-a-ritenuta.html",
@@ -681,17 +846,6 @@
       "source": "Fisco e Tasse",
       "published_at": "2026-12-11T00:00:00+00:00",
       "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-11T17:20:06+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "6b1c59e8315834d74d",
-      "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17570-imu-accertamenti-in-scadenza-il-31-dicembre-2026-quali-annualita-sono-interessate.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "category": "Successioni e tributi locali",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -741,12 +895,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "83792f49e319be89df",
-      "title": "Ore 15.47 – Maternità e paternità fuori dal rapporto di lavoro, domanda unica INPS per il riconoscimento dei contributi figurativi",
-      "url": "https://www.fiscal-focus.it/news,191187",
+      "id": "faab47340dfb0d5bf6",
+      "title": "Ore 12:03 - Acconto IVA 2026: il cambio di periodicità impone il ricalcolo della base storica",
+      "url": "https://www.fiscal-focus.it/news,191164",
       "source": "Fiscal Focus",
       "published_at": "2026-12-10T23:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -763,12 +917,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "faab47340dfb0d5bf6",
-      "title": "Ore 12:03 - Acconto IVA 2026: il cambio di periodicità impone il ricalcolo della base storica",
-      "url": "https://www.fiscal-focus.it/news,191164",
+      "id": "83792f49e319be89df",
+      "title": "Ore 15.47 – Maternità e paternità fuori dal rapporto di lavoro, domanda unica INPS per il riconoscimento dei contributi figurativi",
+      "url": "https://www.fiscal-focus.it/news,191187",
       "source": "Fiscal Focus",
       "published_at": "2026-12-10T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-11T17:20:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -873,56 +1027,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "4de47ced76563cc870",
-      "title": "Assegno di inclusione: a dicembre 2026 pagamento in anticipo",
-      "url": "https://www.informazionefiscale.it/pagamento-assegno-di-inclusione-dicembre-2026-inps-data-anticipo-quando",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-09T15:28:29+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "5d7dd0975137fb47fa",
-      "title": "IMU 2026: chi paga? Dagli immobili di lusso alla casa in affitto, le istruzioni",
-      "url": "https://www.informazionefiscale.it/imu-chi-paga-esenzioni",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-09T14:56:00+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "8a493ac88470cacedd",
-      "title": "Detrazioni lavoro dipendente 2026-2027: importo, calcolo e novità",
-      "url": "https://www.informazionefiscale.it/detrazioni-lavoro-dipendente-importo-calcolo",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-09T14:30:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "32743ddd63ccf1da2f",
-      "title": "Vendite online e non solo: le nuove regole sull'IVA cambiano anche il Testo Unico",
-      "url": "https://www.informazionefiscale.it/vendite-online-iva-novita-direttiva-ue-vida-testo-unico",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-09T11:55:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "7bf407a719038fc73f",
-      "title": "Saldo IMU 2026, ancora fermo lo sconto per i residenti all'estero",
-      "url": "https://www.informazionefiscale.it/saldo-imu-2026-sconto-aire-residenti-estero",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-09T11:33:16+00:00",
-      "category": "Successioni e tributi locali",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "67b2fbf93817585d85",
       "title": "Start up innovative vendita parziale di quote e esenzione della plusvalenza",
       "url": "https://www.fiscoetasse.com/approfondimenti/17564-start-up-innovative-vendita-parziale-di-quote-e-esenzione-della-plusvalenza.html",
@@ -984,16 +1088,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "b6b6ccfc6799c1e393",
-      "title": "Ore 09.31 – Conto Energia, entro il 16 dicembre le domande per l’uscita anticipata dagli incentivi",
-      "url": "https://www.fiscal-focus.it/news,191042",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-08T23:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "1c2f4c1612f617d7fc",
       "title": "Ore 11.37 – Infortunio in itinere dopo un corso facoltativo, la Cassazione chiamata a chiarire i confini della tutela INAIL",
       "url": "https://www.fiscal-focus.it/news,191046",
@@ -1014,72 +1108,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "1565336edac16dad07",
-      "title": "Bonus IRPEF sulla Naspi: cosa succede senza rinuncia",
-      "url": "https://www.informazionefiscale.it/bonus-IRPEF-naspi-cosa-succede-senza-rinuncia-scadenza",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-07T06:03:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "3c3ae1e9a8ebbfdb6d",
-      "title": "Recupero minusvalenze entro il 31 dicembre: come funziona lo zainetto fiscale",
-      "url": "https://www.informazionefiscale.it/recupero-minusvalenze-31-dicembre-zainetto-fiscale",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "f5864802bcd9360d04",
-      "title": "Ore 12:08 - Licenziamento via WhatsApp: valida la comunicazione scritta nella lingua madre del lavoratore",
-      "url": "https://www.fiscal-focus.it/news,190974",
+      "id": "b6b6ccfc6799c1e393",
+      "title": "Ore 09.31 – Conto Energia, entro il 16 dicembre le domande per l’uscita anticipata dagli incentivi",
+      "url": "https://www.fiscal-focus.it/news,191042",
       "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "ce813045afc5346847",
-      "title": "Ore 11:00 - Credito d’imposta “prima casa”: rileva il termine annuale per ciascuna quota alienata",
-      "url": "https://www.fiscal-focus.it/news,190973",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "60c162f7515d1339c2",
-      "title": "Ore 14:33 - Bonus ristrutturazioni, limite di spesa per singola unità anche per gli interventi sulle parti comuni",
-      "url": "https://www.fiscal-focus.it/news,191000",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "728e04d36287b6c36b",
-      "title": "Ore 10:23 - Testo unico IVA: non sanzionabile il richiamo alle norme previgenti in fattura",
-      "url": "https://www.fiscal-focus.it/news,190972",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "201bd175e1a8da84f4",
-      "title": "Ore 12:56 - Opere di urbanizzazione: IVA al 10% anche per gli interventi di adeguamento e risanamento",
-      "url": "https://www.fiscal-focus.it/news,190975",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-03T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-08T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
@@ -1110,26 +1144,6 @@
       "source": "Fisco e Tasse",
       "published_at": "2026-12-01T00:00:00+00:00",
       "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "8b7e897303248de352",
-      "title": "Contributi pesca e acquacoltura per danni meteo per chi come richiederli",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4882-pesca-e-acquacoltura-contributi-per-danni-da-avversita-meteo.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "9f6ecca96b98e6db40",
-      "title": "Dal tax control framework al Modello 231 la mappa dei rischi fiscali",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17553-dal-tax-control-framework-al-modello-231-la-mappa-dei-rischi-fiscali.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-01T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     }
