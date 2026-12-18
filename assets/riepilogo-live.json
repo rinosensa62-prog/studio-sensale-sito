@@ -1,28 +1,28 @@
 {
-  "checked_at": "2026-12-17T05:54:26.952Z",
-  "previous_checked_at": "2026-12-16T05:53:24.547Z",
+  "checked_at": "2026-12-18T05:54:12.910Z",
+  "previous_checked_at": "2026-12-17T05:54:26.952Z",
   "baseline": false,
-  "archive_cards": 109,
-  "news_count": 102,
+  "archive_cards": 112,
+  "news_count": 105,
   "home_feature": {
-    "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
-    "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027"
+    "title": "Cinema, due finestre per i tax credit: domande aperte per imprese e sale",
+    "url": "https://www.fiscooggi.it/portale/-/cinema-due-finestre-per-i-tax-credit-domande-aperte-per-imprese-e-sale"
   },
   "home_latest": {
-    "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
-    "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027"
+    "title": "Cinema, due finestre per i tax credit: domande aperte per imprese e sale",
+    "url": "https://www.fiscooggi.it/portale/-/cinema-due-finestre-per-i-tax-credit-domande-aperte-per-imprese-e-sale"
   },
   "latest_matches_feature": true,
   "sections": {
     "Bandi e finanziamenti": {
-      "cards": 20,
-      "official": 12,
+      "cards": 21,
+      "official": 13,
       "specialist": 0,
       "wrong_category": []
     },
     "Aprire e gestire un’attività": {
-      "cards": 10,
-      "official": 6,
+      "cards": 12,
+      "official": 8,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,77 +58,125 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-16T17:51:39+00:00",
+    "2026-12-17T17:52:50+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "bb56cd3e85edae9374",
-      "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027",
-      "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
-      "category": "Dichiarazioni e Fisco",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-16T14:45:00+00:00",
-      "acquired_at": "2026-12-16T17:51:39+00:00",
-      "first_seen_at": "2026-12-17T05:54:26.952Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
-      ]
-    },
-    {
-      "id": "4b25163309e5864d39",
-      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
-      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
-      "category": "Locazioni e immobili",
+      "id": "95ed60106a0e888d94",
+      "url": "https://www.fiscooggi.it/portale/-/cinema-due-finestre-per-i-tax-credit-domande-aperte-per-imprese-e-sale",
+      "title": "Cinema, due finestre per i tax credit: domande aperte per imprese e sale",
+      "category": "Aprire e gestire un’attività",
       "source": "FiscoOggi Attualità",
-      "published_at": "2026-12-16T11:05:00+00:00",
-      "acquired_at": "2026-12-16T13:21:42+00:00",
-      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "published_at": "2026-12-17T16:39:00+00:00",
+      "acquired_at": "2026-12-17T17:52:50+00:00",
+      "first_seen_at": "2026-12-18T05:54:12.910Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/locazioni-immobili/",
+        "/argomenti/imprese-partita-iva/",
         "/"
       ]
     },
     {
-      "id": "412cc6c4e64ffdcbd1",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.sicurezza-sul-lavoro-dall-inail-50-milioni-di-euro-per-finanziare-la-formazione-aggiuntiva.html",
-      "title": "Sicurezza sul lavoro, dall’Inail 50 milioni di euro per finanziare la formazione aggiuntiva",
-      "category": "Lavoro e paghe",
-      "source": "INAIL Notizie",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "acquired_at": "2026-12-16T17:51:39+00:00",
-      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "id": "e62cc0be7ebf49c0b6",
+      "url": "https://www.fiscooggi.it/portale/-/aiuti-agli-esclusi-da-transizione-5.0-domande-entro-il-prossimo-15-aprile",
+      "title": "Aiuti agli esclusi da Transizione 5.0, domande entro il prossimo 15 aprile",
+      "category": "Bandi e finanziamenti",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-17T14:27:00+00:00",
+      "acquired_at": "2026-12-17T17:52:50+00:00",
+      "first_seen_at": "2026-12-18T05:54:12.910Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
+        "/argomenti/bandi-finanziamenti/",
         "/"
       ]
     },
     {
-      "id": "0eb03279e53fbae073",
-      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-lombardia-autoliquidazione-2026.html",
-      "title": "Dr Lombardia - Autoliquidazione 2026-2027: retribuzioni convenzionali di soci e familiari non artigiani",
-      "category": "Lavoro e paghe",
-      "source": "INAIL Avvisi",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "acquired_at": "2026-12-16T17:51:39+00:00",
-      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "id": "4618b947a045ce43d2",
+      "url": "https://www.fiscooggi.it/portale/-/compensi-agli-amministratori-e-requisito-di-non-commercialit%C3%A0",
+      "title": "Compensi agli amministratori e requisito di non commercialità",
+      "category": "Aprire e gestire un’attività",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-16T17:15:00+00:00",
+      "acquired_at": "2026-12-17T08:15:27+00:00",
+      "first_seen_at": "2026-12-18T05:54:12.910Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
+        "/argomenti/imprese-partita-iva/",
         "/"
       ]
     }
   ],
   "items": [
     {
+      "id": "95ed60106a0e888d94",
+      "url": "https://www.fiscooggi.it/portale/-/cinema-due-finestre-per-i-tax-credit-domande-aperte-per-imprese-e-sale",
+      "title": "Cinema, due finestre per i tax credit: domande aperte per imprese e sale",
+      "category": "Aprire e gestire un’attività",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-17T16:39:00+00:00",
+      "acquired_at": "2026-12-17T17:52:50+00:00",
+      "first_seen_at": "2026-12-18T05:54:12.910Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "e62cc0be7ebf49c0b6",
+      "url": "https://www.fiscooggi.it/portale/-/aiuti-agli-esclusi-da-transizione-5.0-domande-entro-il-prossimo-15-aprile",
+      "title": "Aiuti agli esclusi da Transizione 5.0, domande entro il prossimo 15 aprile",
+      "category": "Bandi e finanziamenti",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-17T14:27:00+00:00",
+      "acquired_at": "2026-12-17T17:52:50+00:00",
+      "first_seen_at": "2026-12-18T05:54:12.910Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "4b25163309e5864d39",
+      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
+      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
+      "category": "Locazioni e immobili",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-16T18:18:00+00:00",
+      "acquired_at": "2026-12-16T13:21:42+00:00",
+      "first_seen_at": "2026-12-17T05:54:26.952Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/locazioni-immobili/",
+        "/"
+      ]
+    },
+    {
+      "id": "4618b947a045ce43d2",
+      "url": "https://www.fiscooggi.it/portale/-/compensi-agli-amministratori-e-requisito-di-non-commercialit%C3%A0",
+      "title": "Compensi agli amministratori e requisito di non commercialità",
+      "category": "Aprire e gestire un’attività",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-16T17:15:00+00:00",
+      "acquired_at": "2026-12-17T08:15:27+00:00",
+      "first_seen_at": "2026-12-18T05:54:12.910Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
       "id": "bb56cd3e85edae9374",
       "url": "https://www.fiscooggi.it/portale/-/iva-nuove-regole-per-l-era-digitale.-le-novit%C3%A0-in-vigore-dal-2027",
       "title": "Iva, nuove regole per l'era digitale. Le novità in vigore dal 2027",
@@ -141,22 +189,6 @@
       "observed_on": [
         "/notizie/",
         "/argomenti/fisco-dichiarazioni/",
-        "/"
-      ]
-    },
-    {
-      "id": "4b25163309e5864d39",
-      "url": "https://www.fiscooggi.it/portale/-/territorio-italia-2026-il-catasto-tra-storia-ricerca-e-innovazione",
-      "title": "Territorio Italia 2026, il Catasto tra storia, ricerca e innovazione",
-      "category": "Locazioni e immobili",
-      "source": "FiscoOggi Attualità",
-      "published_at": "2026-12-16T11:05:00+00:00",
-      "acquired_at": "2026-12-16T13:21:42+00:00",
-      "first_seen_at": "2026-12-17T05:54:26.952Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/locazioni-immobili/",
         "/"
       ]
     },
@@ -284,8 +316,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/successioni-tributi-locali/",
-        "/"
+        "/argomenti/successioni-tributi-locali/"
       ]
     },
     {
@@ -300,8 +331,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
@@ -316,8 +346,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
