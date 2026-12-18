@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:52:50+00:00",
+  "updated_at": "2026-12-18T08:18:26+00:00",
   "items": [
     {
       "id": "95ed60106a0e888d94",
@@ -605,10 +605,9 @@
     "INAIL Avvisi",
     "Ministero del Lavoro",
     "MIMIT Notizie",
+    "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [
-    "Gazzetta Ufficiale - Serie Generale"
-  ],
+  "feeds_failed": [],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
