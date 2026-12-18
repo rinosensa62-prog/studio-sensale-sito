@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:16:41+00:00",
+  "updated_at": "2026-12-18T17:50:39+00:00",
   "items": [
+    {
+      "id": "e6eee92ed6951b9412",
+      "title": "Locazioni con più proprietari, imposta di registro differenziata",
+      "url": "https://www.fiscooggi.it/portale/-/locazioni-con-pi%C3%B9-proprietari-",
+      "source": "FiscoOggi Normativa",
+      "category": "Locazioni e immobili",
+      "published_at": "2026-12-18T16:58:00+00:00",
+      "added_at": "2026-12-18T17:50:39+00:00"
+    },
+    {
+      "id": "f52607df4cf3680354",
+      "title": "COMMISSIONE DI VIGILANZA SUI FONDI PENSIONE - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06598/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-18T16:47:25+00:00",
+      "added_at": "2026-12-18T17:50:39+00:00"
+    },
     {
       "id": "0c1af8e693c1d27309",
       "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
