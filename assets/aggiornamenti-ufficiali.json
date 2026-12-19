@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:50:39+00:00",
+  "updated_at": "2026-12-19T07:58:46+00:00",
   "items": [
+    {
+      "id": "0c1af8e693c1d27309",
+      "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
+      "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf",
+      "source": "FiscoOggi Attualità",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-18T18:19:00+00:00",
+      "added_at": "2026-12-18T13:16:41+00:00"
+    },
     {
       "id": "e6eee92ed6951b9412",
       "title": "Locazioni con più proprietari, imposta di registro differenziata",
@@ -21,15 +30,6 @@
       "added_at": "2026-12-18T17:50:39+00:00"
     },
     {
-      "id": "0c1af8e693c1d27309",
-      "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
-      "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf",
-      "source": "FiscoOggi Attualità",
-      "category": "Famiglie e CAF",
-      "published_at": "2026-12-18T11:19:00+00:00",
-      "added_at": "2026-12-18T13:16:41+00:00"
-    },
-    {
       "id": "26cb77c1c3c635bfdd",
       "title": "Interpello: Differente applicazione dell'imposta di registro in ragione della soggettività IVA del locatore; modifica soggettiva della parte locatrice del contratto di locazione in corso di annualità; articolo 5, comma 1, della Tariffa, Parte prima, allegata al Testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n.",
       "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+249_2026/1214b894-045d-2c2f-6e81-fee86378cb9b",
@@ -46,6 +46,33 @@
       "category": "Famiglie e CAF",
       "published_at": "2026-12-18T00:00:00+00:00",
       "added_at": "2026-12-18T13:16:41+00:00"
+    },
+    {
+      "id": "9d7cad3298f2c1094f",
+      "title": "Dal rilancio del Santa Lucia al decreto 159, la tutela globale integrata del lavoratore al centro del XXV seminario nazionale degli avvocati Inail",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.dal-rilancio-del-santa-lucia-al-decreto-159-la-tutela-globale-integrata-del-lavoratore-al-centro-del-xxv-seminario-nazionale-degli-avvocati-inail.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "added_at": "2026-12-19T07:58:46+00:00"
+    },
+    {
+      "id": "85fc5175a74d470ec3",
+      "title": "Inail Umbria e Federmanager Perugia per la sicurezza sul lavoro nei comportamenti",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-umbria-e-federmanager-perugia-per-la-sicurezza-sul-lavoro-nei-comportamenti.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "added_at": "2026-12-19T07:58:46+00:00"
+    },
+    {
+      "id": "5d6e6205c65e8f3cc0",
+      "title": "Rating di sinistrosità e prevenzione, dall’Inail un nuovo strumento per migliorare la sicurezza sul lavoro",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.rating-di-sinistrosit--e-prevenzione--dall-inail-un-nuovo-strumento-per-migliorare-la-sicurezza-sul-lavoro.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "added_at": "2026-12-19T07:58:46+00:00"
     },
     {
       "id": "95ed60106a0e888d94",
@@ -646,14 +673,13 @@
     "INPS Notizie",
     "INPS Circolari",
     "INPS Messaggi",
+    "INAIL Notizie",
+    "INAIL Avvisi",
     "Ministero del Lavoro",
+    "MIMIT Notizie",
     "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [
-    "INAIL Notizie",
-    "INAIL Avvisi",
-    "MIMIT Notizie"
-  ],
+  "feeds_failed": [],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
