@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-19T05:48:35.871Z",
-  "previous_checked_at": "2026-12-18T05:54:12.910Z",
+  "checked_at": "2026-12-20T05:47:39.470Z",
+  "previous_checked_at": "2026-12-19T05:48:35.871Z",
   "baseline": false,
-  "archive_cards": 116,
-  "news_count": 109,
+  "archive_cards": 119,
+  "news_count": 112,
   "home_feature": {
-    "title": "Locazioni con più proprietari, imposta di registro differenziata",
-    "url": "https://www.fiscooggi.it/portale/-/locazioni-con-pi%C3%B9-proprietari-"
+    "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
+    "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf"
   },
   "home_latest": {
-    "title": "Locazioni con più proprietari, imposta di registro differenziata",
-    "url": "https://www.fiscooggi.it/portale/-/locazioni-con-pi%C3%B9-proprietari-"
+    "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
+    "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf"
   },
   "latest_matches_feature": true,
   "sections": {
@@ -27,8 +27,8 @@
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 15,
-      "official": 10,
+      "cards": 18,
+      "official": 13,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,77 +58,77 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-18T17:50:39+00:00",
+    "2026-12-19T07:58:46+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "e6eee92ed6951b9412",
-      "url": "https://www.fiscooggi.it/portale/-/locazioni-con-pi%C3%B9-proprietari-",
-      "title": "Locazioni con più proprietari, imposta di registro differenziata",
-      "category": "Locazioni e immobili",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-18T16:58:00+00:00",
-      "acquired_at": "2026-12-18T17:50:39+00:00",
-      "first_seen_at": "2026-12-19T05:48:35.871Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/locazioni-immobili/",
-        "/"
-      ]
-    },
-    {
-      "id": "0c1af8e693c1d27309",
-      "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf",
-      "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
-      "category": "Famiglie e CAF",
-      "source": "FiscoOggi Attualità",
-      "published_at": "2026-12-18T11:19:00+00:00",
-      "acquired_at": "2026-12-18T13:16:41+00:00",
-      "first_seen_at": "2026-12-19T05:48:35.871Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
-      ]
-    },
-    {
-      "id": "26cb77c1c3c635bfdd",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+249_2026/1214b894-045d-2c2f-6e81-fee86378cb9b",
-      "title": "Interpello: Differente applicazione dell'imposta di registro in ragione della soggettività IVA del locatore; modifica soggettiva della parte locatrice del contratto di locazione in corso di annualità; articolo 5, comma 1, della Tariffa, Parte prima, allegata al Testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n.",
-      "category": "Locazioni e immobili",
-      "source": "Agenzia delle Entrate",
+      "id": "9d7cad3298f2c1094f",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.dal-rilancio-del-santa-lucia-al-decreto-159-la-tutela-globale-integrata-del-lavoratore-al-centro-del-xxv-seminario-nazionale-degli-avvocati-inail.html",
+      "title": "Dal rilancio del Santa Lucia al decreto 159, la tutela globale integrata del lavoratore al centro del XXV seminario nazionale degli avvocati Inail",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "acquired_at": "2026-12-18T13:16:41+00:00",
-      "first_seen_at": "2026-12-19T05:48:35.871Z",
+      "acquired_at": "2026-12-19T07:58:46+00:00",
+      "first_seen_at": "2026-12-20T05:47:39.470Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/locazioni-immobili/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     },
     {
-      "id": "a0e6fe456f1bf5b378",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
-      "title": "Pensionati: il cedolino di pensione di gennaio 2027",
-      "category": "Famiglie e CAF",
-      "source": "INPS Notizie",
+      "id": "85fc5175a74d470ec3",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-umbria-e-federmanager-perugia-per-la-sicurezza-sul-lavoro-nei-comportamenti.html",
+      "title": "Inail Umbria e Federmanager Perugia per la sicurezza sul lavoro nei comportamenti",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "acquired_at": "2026-12-18T13:16:41+00:00",
-      "first_seen_at": "2026-12-19T05:48:35.871Z",
+      "acquired_at": "2026-12-19T07:58:46+00:00",
+      "first_seen_at": "2026-12-20T05:47:39.470Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "5d6e6205c65e8f3cc0",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.rating-di-sinistrosit--e-prevenzione--dall-inail-un-nuovo-strumento-per-migliorare-la-sicurezza-sul-lavoro.html",
+      "title": "Rating di sinistrosità e prevenzione, dall’Inail un nuovo strumento per migliorare la sicurezza sul lavoro",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "acquired_at": "2026-12-19T07:58:46+00:00",
+      "first_seen_at": "2026-12-20T05:47:39.470Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     }
   ],
   "items": [
     {
+      "id": "0c1af8e693c1d27309",
+      "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf",
+      "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
+      "category": "Famiglie e CAF",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-18T18:19:00+00:00",
+      "acquired_at": "2026-12-18T13:16:41+00:00",
+      "first_seen_at": "2026-12-19T05:48:35.871Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
       "id": "e6eee92ed6951b9412",
       "url": "https://www.fiscooggi.it/portale/-/locazioni-con-pi%C3%B9-proprietari-",
       "title": "Locazioni con più proprietari, imposta di registro differenziata",
@@ -141,22 +141,6 @@
       "observed_on": [
         "/notizie/",
         "/argomenti/locazioni-immobili/",
-        "/"
-      ]
-    },
-    {
-      "id": "0c1af8e693c1d27309",
-      "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf",
-      "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
-      "category": "Famiglie e CAF",
-      "source": "FiscoOggi Attualità",
-      "published_at": "2026-12-18T11:19:00+00:00",
-      "acquired_at": "2026-12-18T13:16:41+00:00",
-      "first_seen_at": "2026-12-19T05:48:35.871Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/caf-famiglie/",
         "/"
       ]
     },
@@ -189,6 +173,54 @@
       "observed_on": [
         "/notizie/",
         "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
+      "id": "9d7cad3298f2c1094f",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.dal-rilancio-del-santa-lucia-al-decreto-159-la-tutela-globale-integrata-del-lavoratore-al-centro-del-xxv-seminario-nazionale-degli-avvocati-inail.html",
+      "title": "Dal rilancio del Santa Lucia al decreto 159, la tutela globale integrata del lavoratore al centro del XXV seminario nazionale degli avvocati Inail",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "acquired_at": "2026-12-19T07:58:46+00:00",
+      "first_seen_at": "2026-12-20T05:47:39.470Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "85fc5175a74d470ec3",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-umbria-e-federmanager-perugia-per-la-sicurezza-sul-lavoro-nei-comportamenti.html",
+      "title": "Inail Umbria e Federmanager Perugia per la sicurezza sul lavoro nei comportamenti",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "acquired_at": "2026-12-19T07:58:46+00:00",
+      "first_seen_at": "2026-12-20T05:47:39.470Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "5d6e6205c65e8f3cc0",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.rating-di-sinistrosit--e-prevenzione--dall-inail-un-nuovo-strumento-per-migliorare-la-sicurezza-sul-lavoro.html",
+      "title": "Rating di sinistrosità e prevenzione, dall’Inail un nuovo strumento per migliorare la sicurezza sul lavoro",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "acquired_at": "2026-12-19T07:58:46+00:00",
+      "first_seen_at": "2026-12-20T05:47:39.470Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     },
@@ -284,8 +316,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
+        "/argomenti/fisco-dichiarazioni/"
       ]
     },
     {
@@ -300,8 +331,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
+        "/argomenti/fisco-dichiarazioni/"
       ]
     },
     {
@@ -316,8 +346,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
