@@ -1,15 +1,42 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T16:57:07+00:00",
+  "updated_at": "2026-12-21T23:39:04+00:00",
   "items": [
+    {
+      "id": "7fa7e6901fc7fc7eea",
+      "title": "ISTITUTO NAZIONALE PER L'ASSICURAZIONE CONTRO GLI INFORTUNI SUL LAVORO - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-21T19:04:33+00:00",
+      "added_at": "2026-12-21T23:39:04+00:00"
+    },
+    {
+      "id": "a16eb64c07b65d97af",
+      "title": "COMMISSIONE NAZIONALE PER LE SOCIETA' E LA BORSA - DELIBERA 9 dicembre 2026",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06619/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-21T19:04:32+00:00",
+      "added_at": "2026-12-21T23:39:04+00:00"
+    },
     {
       "id": "249dc7ecc02aa49e82",
       "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
       "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc",
       "source": "FiscoOggi Attualità",
       "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-12-21T15:46:00+00:00",
+      "published_at": "2026-12-21T18:20:00+00:00",
       "added_at": "2026-12-21T16:57:07+00:00"
+    },
+    {
+      "id": "9420270478df65a7cf",
+      "title": "Acquisto extra Ue, il visto tardivo non preclude il rimborso Iva",
+      "url": "https://www.fiscooggi.it/portale/-/acquisto-extra-ue-il-visto-tardivo-non-preclude-il-rimborso-iva",
+      "source": "FiscoOggi Normativa",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-21T16:47:00+00:00",
+      "added_at": "2026-12-21T23:39:04+00:00"
     },
     {
       "id": "359e69768d05678830",
