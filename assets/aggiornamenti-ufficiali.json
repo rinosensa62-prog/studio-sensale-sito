@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T07:58:46+00:00",
+  "updated_at": "2026-12-21T16:57:07+00:00",
   "items": [
+    {
+      "id": "249dc7ecc02aa49e82",
+      "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
+      "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc",
+      "source": "FiscoOggi Attualità",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-21T15:46:00+00:00",
+      "added_at": "2026-12-21T16:57:07+00:00"
+    },
+    {
+      "id": "359e69768d05678830",
+      "title": "Made in Italy: firmato accordo Mimit-Adsi. Urso, “Dimore storiche patrimonio di cultura e d’impresa”",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/made-in-italy-firmato-accordo-mimit-adsi-urso-dimore-storiche-patrimonio-di-cultura-e-dimpresa",
+      "source": "MIMIT Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-21T13:38:06+00:00",
+      "added_at": "2026-12-21T16:57:07+00:00"
+    },
     {
       "id": "0c1af8e693c1d27309",
       "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
