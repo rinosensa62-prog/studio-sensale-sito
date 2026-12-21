@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-20T05:47:39.470Z",
-  "previous_checked_at": "2026-12-19T05:48:35.871Z",
+  "checked_at": "2026-12-21T13:01:28.621Z",
+  "previous_checked_at": "2026-12-20T05:47:39.470Z",
   "baseline": false,
   "archive_cards": 119,
   "news_count": 112,
@@ -61,56 +61,7 @@
     "2026-12-19T07:58:46+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
-  "new_since_previous": [
-    {
-      "id": "9d7cad3298f2c1094f",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.dal-rilancio-del-santa-lucia-al-decreto-159-la-tutela-globale-integrata-del-lavoratore-al-centro-del-xxv-seminario-nazionale-degli-avvocati-inail.html",
-      "title": "Dal rilancio del Santa Lucia al decreto 159, la tutela globale integrata del lavoratore al centro del XXV seminario nazionale degli avvocati Inail",
-      "category": "Lavoro e paghe",
-      "source": "INAIL Notizie",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "acquired_at": "2026-12-19T07:58:46+00:00",
-      "first_seen_at": "2026-12-20T05:47:39.470Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
-      ]
-    },
-    {
-      "id": "85fc5175a74d470ec3",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-umbria-e-federmanager-perugia-per-la-sicurezza-sul-lavoro-nei-comportamenti.html",
-      "title": "Inail Umbria e Federmanager Perugia per la sicurezza sul lavoro nei comportamenti",
-      "category": "Lavoro e paghe",
-      "source": "INAIL Notizie",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "acquired_at": "2026-12-19T07:58:46+00:00",
-      "first_seen_at": "2026-12-20T05:47:39.470Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
-      ]
-    },
-    {
-      "id": "5d6e6205c65e8f3cc0",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.rating-di-sinistrosit--e-prevenzione--dall-inail-un-nuovo-strumento-per-migliorare-la-sicurezza-sul-lavoro.html",
-      "title": "Rating di sinistrosità e prevenzione, dall’Inail un nuovo strumento per migliorare la sicurezza sul lavoro",
-      "category": "Lavoro e paghe",
-      "source": "INAIL Notizie",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "acquired_at": "2026-12-19T07:58:46+00:00",
-      "first_seen_at": "2026-12-20T05:47:39.470Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
-      ]
-    }
-  ],
+  "new_since_previous": [],
   "items": [
     {
       "id": "0c1af8e693c1d27309",
