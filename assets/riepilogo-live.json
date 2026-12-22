@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-21T13:01:28.621Z",
-  "previous_checked_at": "2026-12-20T05:47:39.470Z",
+  "checked_at": "2026-12-22T12:43:33.519Z",
+  "previous_checked_at": "2026-12-21T13:01:28.621Z",
   "baseline": false,
-  "archive_cards": 119,
-  "news_count": 112,
+  "archive_cards": 122,
+  "news_count": 115,
   "home_feature": {
-    "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
-    "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf"
+    "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
+    "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc"
   },
   "home_latest": {
-    "title": "Modelli dichiarativi 2027, in bozza 730, CU, 770 e Redditi PF",
-    "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf"
+    "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
+    "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc"
   },
   "latest_matches_feature": true,
   "sections": {
@@ -21,8 +21,8 @@
       "wrong_category": []
     },
     "Aprire e gestire un’attività": {
-      "cards": 12,
-      "official": 8,
+      "cards": 13,
+      "official": 9,
       "specialist": 0,
       "wrong_category": []
     },
@@ -39,8 +39,8 @@
       "wrong_category": []
     },
     "Dichiarazioni e Fisco": {
-      "cards": 19,
-      "official": 13,
+      "cards": 21,
+      "official": 15,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,11 +58,108 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-19T07:58:46+00:00",
+    "2026-12-21T23:39:04+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
-  "new_since_previous": [],
+  "new_since_previous": [
+    {
+      "id": "249dc7ecc02aa49e82",
+      "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc",
+      "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-21T18:20:00+00:00",
+      "acquired_at": "2026-12-21T16:57:07+00:00",
+      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "9420270478df65a7cf",
+      "url": "https://www.fiscooggi.it/portale/-/acquisto-extra-ue-il-visto-tardivo-non-preclude-il-rimborso-iva",
+      "title": "Acquisto extra Ue, il visto tardivo non preclude il rimborso Iva",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-21T16:47:00+00:00",
+      "acquired_at": "2026-12-21T23:39:04+00:00",
+      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "359e69768d05678830",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/made-in-italy-firmato-accordo-mimit-adsi-urso-dimore-storiche-patrimonio-di-cultura-e-dimpresa",
+      "title": "Made in Italy: firmato accordo Mimit-Adsi. Urso, “Dimore storiche patrimonio di cultura e d’impresa”",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-21T13:38:06+00:00",
+      "acquired_at": "2026-12-21T16:57:07+00:00",
+      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    }
+  ],
   "items": [
+    {
+      "id": "249dc7ecc02aa49e82",
+      "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc",
+      "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-21T18:20:00+00:00",
+      "acquired_at": "2026-12-21T16:57:07+00:00",
+      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "9420270478df65a7cf",
+      "url": "https://www.fiscooggi.it/portale/-/acquisto-extra-ue-il-visto-tardivo-non-preclude-il-rimborso-iva",
+      "title": "Acquisto extra Ue, il visto tardivo non preclude il rimborso Iva",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-21T16:47:00+00:00",
+      "acquired_at": "2026-12-21T23:39:04+00:00",
+      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "359e69768d05678830",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/made-in-italy-firmato-accordo-mimit-adsi-urso-dimore-storiche-patrimonio-di-cultura-e-dimpresa",
+      "title": "Made in Italy: firmato accordo Mimit-Adsi. Urso, “Dimore storiche patrimonio di cultura e d’impresa”",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-21T13:38:06+00:00",
+      "acquired_at": "2026-12-21T16:57:07+00:00",
+      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
     {
       "id": "0c1af8e693c1d27309",
       "url": "https://www.fiscooggi.it/portale/-/modelli-dichiarativi-2027-in-bozza-730-cu-770-e-redditi-pf",
@@ -219,8 +316,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/locazioni-immobili/",
-        "/"
+        "/argomenti/locazioni-immobili/"
       ]
     },
     {
@@ -235,8 +331,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
+        "/argomenti/imprese-partita-iva/"
       ]
     },
     {
@@ -251,8 +346,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
+        "/argomenti/fisco-dichiarazioni/"
       ]
     },
     {
@@ -1758,6 +1852,22 @@
   ],
   "missing_from_archive": [
     {
+      "id": "7fa7e6901fc7fc7eea",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/SG",
+      "title": "ISTITUTO NAZIONALE PER L'ASSICURAZIONE CONTRO GLI INFORTUNI SUL LAVORO - COMUNICATO",
+      "category": "Lavoro e paghe",
+      "observed_in_sections": [],
+      "observed_on_home": false
+    },
+    {
+      "id": "a16eb64c07b65d97af",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06619/SG",
+      "title": "COMMISSIONE NAZIONALE PER LE SOCIETA' E LA BORSA - DELIBERA 9 dicembre 2026",
+      "category": "Aprire e gestire un’attività",
+      "observed_in_sections": [],
+      "observed_on_home": false
+    },
+    {
       "id": "f52607df4cf3680354",
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06598/SG",
       "title": "COMMISSIONE DI VIGILANZA SUI FONDI PENSIONE - COMUNICATO",
@@ -1775,6 +1885,22 @@
     }
   ],
   "missing_from_all_pages": [
+    {
+      "id": "7fa7e6901fc7fc7eea",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/SG",
+      "title": "ISTITUTO NAZIONALE PER L'ASSICURAZIONE CONTRO GLI INFORTUNI SUL LAVORO - COMUNICATO",
+      "category": "Lavoro e paghe",
+      "observed_in_sections": [],
+      "observed_on_home": false
+    },
+    {
+      "id": "a16eb64c07b65d97af",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06619/SG",
+      "title": "COMMISSIONE NAZIONALE PER LE SOCIETA' E LA BORSA - DELIBERA 9 dicembre 2026",
+      "category": "Aprire e gestire un’attività",
+      "observed_in_sections": [],
+      "observed_on_home": false
+    },
     {
       "id": "f52607df4cf3680354",
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06598/SG",
