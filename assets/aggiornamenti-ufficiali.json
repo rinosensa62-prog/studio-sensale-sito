@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T15:06:29+00:00",
+  "updated_at": "2026-12-22T22:09:21+00:00",
   "items": [
+    {
+      "id": "3404a28d928bafc982",
+      "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio",
+      "source": "MIMIT Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-22T18:02:25+00:00",
+      "added_at": "2026-12-22T22:09:21+00:00"
+    },
+    {
+      "id": "dc96bd8f2862abf789",
+      "title": "Artigianato: via libera definitivo del Cdm alla riforma della legge quadro",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/artigianato-via-libera-definitivo-cdm-alla-riforma-della-legge-quadro",
+      "source": "MIMIT Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-22T17:53:28+00:00",
+      "added_at": "2026-12-22T22:09:21+00:00"
+    },
     {
       "id": "c9f8f1d9248d64d3dd",
       "title": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
@@ -19,6 +37,15 @@
       "category": "Bandi e finanziamenti",
       "published_at": "2026-12-22T00:00:00+00:00",
       "added_at": "2026-12-22T15:06:29+00:00"
+    },
+    {
+      "id": "573ab9624c69d7ff42",
+      "title": "Interpello: Imposta sulle successioni e donazioni. Inapplicabilità dell'esenzione al trasferimento delle quote sociali di controllo di società di capitali e di quote di società di persone che affittano l'unica azienda detenuta ad altra società – Articolo 3, comma 4–ter, del TUSD (risposta n. 257)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+257_2026/4f74437d-ee44-18ab-30d4-2c499b1a1031",
+      "source": "Agenzia delle Entrate",
+      "category": "Successioni e tributi locali",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "added_at": "2026-12-22T22:09:21+00:00"
     },
     {
       "id": "7fa7e6901fc7fc7eea",
@@ -748,6 +775,9 @@
     }
   ],
   "feeds_ok": [
+    "Agenzia delle Entrate",
+    "FiscoOggi Attualità",
+    "FiscoOggi Normativa",
     "INPS Notizie",
     "INPS Circolari",
     "INPS Messaggi",
@@ -755,13 +785,9 @@
     "INAIL Avvisi",
     "Ministero del Lavoro",
     "MIMIT Notizie",
-    "Gazzetta Ufficiale - Serie Generale"
-  ],
-  "feeds_failed": [
-    "Agenzia delle Entrate",
-    "FiscoOggi Attualità",
-    "FiscoOggi Normativa",
+    "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
+  "feeds_failed": [],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
