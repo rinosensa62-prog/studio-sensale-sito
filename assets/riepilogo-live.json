@@ -1,34 +1,34 @@
 {
-  "checked_at": "2026-12-22T12:43:33.519Z",
-  "previous_checked_at": "2026-12-21T13:01:28.621Z",
+  "checked_at": "2026-12-23T12:21:15.594Z",
+  "previous_checked_at": "2026-12-22T12:43:33.519Z",
   "baseline": false,
-  "archive_cards": 122,
-  "news_count": 115,
+  "archive_cards": 129,
+  "news_count": 122,
   "home_feature": {
-    "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
-    "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc"
+    "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio"
   },
   "home_latest": {
-    "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
-    "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc"
+    "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio"
   },
   "latest_matches_feature": true,
   "sections": {
     "Bandi e finanziamenti": {
-      "cards": 21,
-      "official": 13,
+      "cards": 24,
+      "official": 16,
       "specialist": 0,
       "wrong_category": []
     },
     "Aprire e gestire un’attività": {
-      "cards": 13,
-      "official": 9,
+      "cards": 15,
+      "official": 11,
       "specialist": 0,
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 18,
-      "official": 13,
+      "cards": 19,
+      "official": 14,
       "specialist": 0,
       "wrong_category": []
     },
@@ -51,68 +51,212 @@
       "wrong_category": []
     },
     "Successioni e tributi locali": {
-      "cards": 6,
-      "official": 2,
+      "cards": 7,
+      "official": 3,
       "specialist": 0,
       "wrong_category": []
     }
   },
   "feed_updated_at": [
-    "2026-12-21T23:39:04+00:00",
+    "2026-12-22T22:09:21+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "249dc7ecc02aa49e82",
-      "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc",
-      "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
-      "category": "Dichiarazioni e Fisco",
-      "source": "FiscoOggi Attualità",
-      "published_at": "2026-12-21T18:20:00+00:00",
-      "acquired_at": "2026-12-21T16:57:07+00:00",
-      "first_seen_at": "2026-12-22T12:43:33.519Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
-      ]
-    },
-    {
-      "id": "9420270478df65a7cf",
-      "url": "https://www.fiscooggi.it/portale/-/acquisto-extra-ue-il-visto-tardivo-non-preclude-il-rimborso-iva",
-      "title": "Acquisto extra Ue, il visto tardivo non preclude il rimborso Iva",
-      "category": "Dichiarazioni e Fisco",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-21T16:47:00+00:00",
-      "acquired_at": "2026-12-21T23:39:04+00:00",
-      "first_seen_at": "2026-12-22T12:43:33.519Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
-      ]
-    },
-    {
-      "id": "359e69768d05678830",
-      "url": "https://www.mimit.gov.it/it/notizie-stampa/made-in-italy-firmato-accordo-mimit-adsi-urso-dimore-storiche-patrimonio-di-cultura-e-dimpresa",
-      "title": "Made in Italy: firmato accordo Mimit-Adsi. Urso, “Dimore storiche patrimonio di cultura e d’impresa”",
+      "id": "3404a28d928bafc982",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio",
+      "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
       "category": "Aprire e gestire un’attività",
       "source": "MIMIT Notizie",
-      "published_at": "2026-12-21T13:38:06+00:00",
-      "acquired_at": "2026-12-21T16:57:07+00:00",
-      "first_seen_at": "2026-12-22T12:43:33.519Z",
+      "published_at": "2026-12-22T18:02:25+00:00",
+      "acquired_at": "2026-12-22T22:09:21+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
         "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "dc96bd8f2862abf789",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/artigianato-via-libera-definitivo-cdm-alla-riforma-della-legge-quadro",
+      "title": "Artigianato: via libera definitivo del Cdm alla riforma della legge quadro",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-22T17:53:28+00:00",
+      "acquired_at": "2026-12-22T22:09:21+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "c9f8f1d9248d64d3dd",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
+      "title": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
+      "category": "Lavoro e paghe",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "4861f3a4b01c8e0dbf",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+      "title": "Gestione Postelegrafonici: online bando sussidi scolastici 2025-2026",
+      "category": "Bandi e finanziamenti",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "573ab9624c69d7ff42",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+257_2026/4f74437d-ee44-18ab-30d4-2c499b1a1031",
+      "title": "Interpello: Imposta sulle successioni e donazioni. Inapplicabilità dell'esenzione al trasferimento delle quote sociali di controllo di società di capitali e di quote di società di persone che affittano l'unica azienda detenuta ad altra società – Articolo 3, comma 4–ter, del TUSD (risposta n. 257)",
+      "category": "Successioni e tributi locali",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-22T22:09:21+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/successioni-tributi-locali/",
+        "/"
+      ]
+    },
+    {
+      "id": "e6400d98b2cd72c91b",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.bando-isi-2026-da-inail-650-milioni-di-euro-a-fondo-perduto-per-le-aziende-che-investono-in-prevenzione.html",
+      "title": "Bando Isi 2026, dall’Inail 650 milioni di euro a fondo perduto per le aziende che investono in prevenzione",
+      "category": "Bandi e finanziamenti",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "bf7e22041244a901d6",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-bando-isi-2026.html",
+      "title": "Bando Isi 2026",
+      "category": "Bandi e finanziamenti",
+      "source": "INAIL Avvisi",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
         "/"
       ]
     }
   ],
   "items": [
     {
+      "id": "3404a28d928bafc982",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio",
+      "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-22T18:02:25+00:00",
+      "acquired_at": "2026-12-22T22:09:21+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "dc96bd8f2862abf789",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/artigianato-via-libera-definitivo-cdm-alla-riforma-della-legge-quadro",
+      "title": "Artigianato: via libera definitivo del Cdm alla riforma della legge quadro",
+      "category": "Aprire e gestire un’attività",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-22T17:53:28+00:00",
+      "acquired_at": "2026-12-22T22:09:21+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "c9f8f1d9248d64d3dd",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
+      "title": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
+      "category": "Lavoro e paghe",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "4861f3a4b01c8e0dbf",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
+      "title": "Gestione Postelegrafonici: online bando sussidi scolastici 2025-2026",
+      "category": "Bandi e finanziamenti",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "573ab9624c69d7ff42",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+257_2026/4f74437d-ee44-18ab-30d4-2c499b1a1031",
+      "title": "Interpello: Imposta sulle successioni e donazioni. Inapplicabilità dell'esenzione al trasferimento delle quote sociali di controllo di società di capitali e di quote di società di persone che affittano l'unica azienda detenuta ad altra società – Articolo 3, comma 4–ter, del TUSD (risposta n. 257)",
+      "category": "Successioni e tributi locali",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-22T22:09:21+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/successioni-tributi-locali/",
+        "/"
+      ]
+    },
+    {
       "id": "249dc7ecc02aa49e82",
       "url": "https://www.fiscooggi.it/portale/-/dichiarazioni-2027-online-le-bozze-iva-irap-cnm-e-redditi-sp-sc-ed-enc",
       "title": "Dichiarazioni 2027, online le bozze Iva, Irap, Cnm e Redditi Sp, Sc ed Enc",
@@ -157,6 +301,38 @@
       "observed_on": [
         "/notizie/",
         "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
+    {
+      "id": "e6400d98b2cd72c91b",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.bando-isi-2026-da-inail-650-milioni-di-euro-a-fondo-perduto-per-le-aziende-che-investono-in-prevenzione.html",
+      "title": "Bando Isi 2026, dall’Inail 650 milioni di euro a fondo perduto per le aziende che investono in prevenzione",
+      "category": "Bandi e finanziamenti",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "bf7e22041244a901d6",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-bando-isi-2026.html",
+      "title": "Bando Isi 2026",
+      "category": "Bandi e finanziamenti",
+      "source": "INAIL Avvisi",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "acquired_at": "2026-12-22T15:06:29+00:00",
+      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
         "/"
       ]
     },
@@ -204,8 +380,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/locazioni-immobili/",
-        "/"
+        "/argomenti/locazioni-immobili/"
       ]
     },
     {
@@ -220,8 +395,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
@@ -236,8 +410,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -252,8 +425,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -268,8 +440,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -284,8 +455,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
+        "/argomenti/imprese-partita-iva/"
       ]
     },
     {
@@ -300,8 +470,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
