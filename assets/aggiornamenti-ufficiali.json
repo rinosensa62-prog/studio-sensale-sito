@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:09:21+00:00",
+  "updated_at": "2026-12-23T14:58:35+00:00",
   "items": [
+    {
+      "id": "a879161a05179a1a2d",
+      "title": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit",
+      "source": "MIMIT Notizie",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-23T08:51:42+00:00",
+      "added_at": "2026-12-23T14:58:35+00:00"
+    },
+    {
+      "id": "44d21ae4af8e2f1ed9",
+      "title": "Interpello: Comunicazione all'Anagrafe Tributaria ex art. 7, comma 13, d.P.R. n. 605 del 1973 – Esonero emissione CU ex art.4, comma 6–septies, d.P.R. n. 322 del 1998 – Professionisti sanitari in regime forfettario – Invio dati al Sistema Tessera Sanitaria (risposta n. 258)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+258_2026/0fc01622-1db8-8c11-c845-b756d954b0f7",
+      "source": "Agenzia delle Entrate",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "added_at": "2026-12-23T14:58:35+00:00"
+    },
     {
       "id": "3404a28d928bafc982",
       "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
@@ -46,6 +64,15 @@
       "category": "Successioni e tributi locali",
       "published_at": "2026-12-22T00:00:00+00:00",
       "added_at": "2026-12-22T22:09:21+00:00"
+    },
+    {
+      "id": "b2d41b294ce7f168c7",
+      "title": "Inail Sicilia, siglati tre accordi con le Autorità portuali operanti nell’Isola per la sicurezza dei lavoratori",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-sicilia-siglati-tre-accordi-con-le-autorit--portuali-operanti-nell-isola-per-la-sicurezza-dei-lavoratori.html",
+      "source": "INAIL Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "added_at": "2026-12-23T14:58:35+00:00"
     },
     {
       "id": "7fa7e6901fc7fc7eea",
