@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T14:58:35+00:00",
+  "updated_at": "2026-12-23T21:59:32+00:00",
   "items": [
+    {
+      "id": "a797b982beeabefa07",
+      "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
+      "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento",
+      "source": "FiscoOggi Normativa",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "added_at": "2026-12-23T21:59:32+00:00"
+    },
     {
       "id": "a879161a05179a1a2d",
       "title": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
@@ -19,6 +28,15 @@
       "category": "Lavoro e paghe",
       "published_at": "2026-12-23T00:00:00+00:00",
       "added_at": "2026-12-23T14:58:35+00:00"
+    },
+    {
+      "id": "be249050b17a4c7d81",
+      "title": "Circolari Reddito e Bilancio/1. IFRS 3 e articolo 3 del decreto-legge 27 marzo 2026, n. 38, convertito, con modificazioni, nella legge 22 maggio 2026, n. 88 – Rateizzazione, ai fini IRES e IRAP, dell’avviamento negativo rilevato nelle operazioni di cessione d’azienda con continuazione dell’attività e mantenimento degli assetti occupazionali (circolare n. 10)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506772/Circolare_n_10_del_23_12_2026/c7735d76-e818-2f4c-971f-b6db1071e83a",
+      "source": "Agenzia delle Entrate",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "added_at": "2026-12-23T21:59:32+00:00"
     },
     {
       "id": "3404a28d928bafc982",
@@ -812,9 +830,10 @@
     "INAIL Avvisi",
     "Ministero del Lavoro",
     "MIMIT Notizie",
-    "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
-  "feeds_failed": [],
+  "feeds_failed": [
+    "Gazzetta Ufficiale - Serie Generale"
+  ],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
