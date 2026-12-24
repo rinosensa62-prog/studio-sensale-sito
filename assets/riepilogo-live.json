@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-23T12:21:15.594Z",
-  "previous_checked_at": "2026-12-22T12:43:33.519Z",
+  "checked_at": "2026-12-24T12:30:49.791Z",
+  "previous_checked_at": "2026-12-23T12:21:15.594Z",
   "baseline": false,
-  "archive_cards": 129,
-  "news_count": 122,
+  "archive_cards": 134,
+  "news_count": 127,
   "home_feature": {
-    "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
-    "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio"
+    "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
+    "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento"
   },
   "home_latest": {
-    "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
-    "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio"
+    "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
+    "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento"
   },
   "latest_matches_feature": true,
   "sections": {
     "Bandi e finanziamenti": {
-      "cards": 24,
-      "official": 16,
+      "cards": 26,
+      "official": 18,
       "specialist": 0,
       "wrong_category": []
     },
@@ -27,8 +27,8 @@
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 19,
-      "official": 14,
+      "cards": 22,
+      "official": 17,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,51 +58,51 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-22T22:09:21+00:00",
+    "2026-12-23T21:59:32+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "3404a28d928bafc982",
-      "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio",
-      "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
-      "category": "Aprire e gestire un’attività",
-      "source": "MIMIT Notizie",
-      "published_at": "2026-12-22T18:02:25+00:00",
-      "acquired_at": "2026-12-22T22:09:21+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "id": "a797b982beeabefa07",
+      "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento",
+      "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
+      "category": "Bandi e finanziamenti",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "acquired_at": "2026-12-23T21:59:32+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
+        "/argomenti/bandi-finanziamenti/",
         "/"
       ]
     },
     {
-      "id": "dc96bd8f2862abf789",
-      "url": "https://www.mimit.gov.it/it/notizie-stampa/artigianato-via-libera-definitivo-cdm-alla-riforma-della-legge-quadro",
-      "title": "Artigianato: via libera definitivo del Cdm alla riforma della legge quadro",
-      "category": "Aprire e gestire un’attività",
+      "id": "a879161a05179a1a2d",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit",
+      "title": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
+      "category": "Bandi e finanziamenti",
       "source": "MIMIT Notizie",
-      "published_at": "2026-12-22T17:53:28+00:00",
-      "acquired_at": "2026-12-22T22:09:21+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "published_at": "2026-12-23T08:51:42+00:00",
+      "acquired_at": "2026-12-23T14:58:35+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
+        "/argomenti/bandi-finanziamenti/",
         "/"
       ]
     },
     {
-      "id": "c9f8f1d9248d64d3dd",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.versamento-contributi-previdenziali-modifiche-dal-23-dicembre.html",
-      "title": "Versamento contributi previdenziali: modifiche dal 23 dicembre",
+      "id": "44d21ae4af8e2f1ed9",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+258_2026/0fc01622-1db8-8c11-c845-b756d954b0f7",
+      "title": "Interpello: Comunicazione all'Anagrafe Tributaria ex art. 7, comma 13, d.P.R. n. 605 del 1973 – Esonero emissione CU ex art.4, comma 6–septies, d.P.R. n. 322 del 1998 – Professionisti sanitari in regime forfettario – Invio dati al Sistema Tessera Sanitaria (risposta n. 258)",
       "category": "Lavoro e paghe",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "acquired_at": "2026-12-22T15:06:29+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "acquired_at": "2026-12-23T14:58:35+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -111,72 +111,104 @@
       ]
     },
     {
-      "id": "4861f3a4b01c8e0dbf",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gestione-postelegrafonici-online-bando-sussidi-scolastici-2025-2026.html",
-      "title": "Gestione Postelegrafonici: online bando sussidi scolastici 2025-2026",
-      "category": "Bandi e finanziamenti",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "acquired_at": "2026-12-22T15:06:29+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
-      ]
-    },
-    {
-      "id": "573ab9624c69d7ff42",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+257_2026/4f74437d-ee44-18ab-30d4-2c499b1a1031",
-      "title": "Interpello: Imposta sulle successioni e donazioni. Inapplicabilità dell'esenzione al trasferimento delle quote sociali di controllo di società di capitali e di quote di società di persone che affittano l'unica azienda detenuta ad altra società – Articolo 3, comma 4–ter, del TUSD (risposta n. 257)",
-      "category": "Successioni e tributi locali",
+      "id": "be249050b17a4c7d81",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506772/Circolare_n_10_del_23_12_2026/c7735d76-e818-2f4c-971f-b6db1071e83a",
+      "title": "Circolari Reddito e Bilancio/1. IFRS 3 e articolo 3 del decreto-legge 27 marzo 2026, n. 38, convertito, con modificazioni, nella legge 22 maggio 2026, n. 88 – Rateizzazione, ai fini IRES e IRAP, dell’avviamento negativo rilevato nelle operazioni di cessione d’azienda con continuazione dell’attività e mantenimento degli assetti occupazionali (circolare n. 10)",
+      "category": "Lavoro e paghe",
       "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "acquired_at": "2026-12-22T22:09:21+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "acquired_at": "2026-12-23T21:59:32+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/successioni-tributi-locali/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     },
     {
-      "id": "e6400d98b2cd72c91b",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.bando-isi-2026-da-inail-650-milioni-di-euro-a-fondo-perduto-per-le-aziende-che-investono-in-prevenzione.html",
-      "title": "Bando Isi 2026, dall’Inail 650 milioni di euro a fondo perduto per le aziende che investono in prevenzione",
-      "category": "Bandi e finanziamenti",
+      "id": "b2d41b294ce7f168c7",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-sicilia-siglati-tre-accordi-con-le-autorit--portuali-operanti-nell-isola-per-la-sicurezza-dei-lavoratori.html",
+      "title": "Inail Sicilia, siglati tre accordi con le Autorità portuali operanti nell’Isola per la sicurezza dei lavoratori",
+      "category": "Lavoro e paghe",
       "source": "INAIL Notizie",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "acquired_at": "2026-12-22T15:06:29+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-23T14:58:35+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
-      ]
-    },
-    {
-      "id": "bf7e22041244a901d6",
-      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-bando-isi-2026.html",
-      "title": "Bando Isi 2026",
-      "category": "Bandi e finanziamenti",
-      "source": "INAIL Avvisi",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "acquired_at": "2026-12-22T15:06:29+00:00",
-      "first_seen_at": "2026-12-23T12:21:15.594Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     }
   ],
   "items": [
     {
+      "id": "a797b982beeabefa07",
+      "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento",
+      "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
+      "category": "Bandi e finanziamenti",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "acquired_at": "2026-12-23T21:59:32+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "a879161a05179a1a2d",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit",
+      "title": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
+      "category": "Bandi e finanziamenti",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-23T08:51:42+00:00",
+      "acquired_at": "2026-12-23T14:58:35+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "44d21ae4af8e2f1ed9",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+258_2026/0fc01622-1db8-8c11-c845-b756d954b0f7",
+      "title": "Interpello: Comunicazione all'Anagrafe Tributaria ex art. 7, comma 13, d.P.R. n. 605 del 1973 – Esonero emissione CU ex art.4, comma 6–septies, d.P.R. n. 322 del 1998 – Professionisti sanitari in regime forfettario – Invio dati al Sistema Tessera Sanitaria (risposta n. 258)",
+      "category": "Lavoro e paghe",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "acquired_at": "2026-12-23T14:58:35+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "be249050b17a4c7d81",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506772/Circolare_n_10_del_23_12_2026/c7735d76-e818-2f4c-971f-b6db1071e83a",
+      "title": "Circolari Reddito e Bilancio/1. IFRS 3 e articolo 3 del decreto-legge 27 marzo 2026, n. 38, convertito, con modificazioni, nella legge 22 maggio 2026, n. 88 – Rateizzazione, ai fini IRES e IRAP, dell’avviamento negativo rilevato nelle operazioni di cessione d’azienda con continuazione dell’attività e mantenimento degli assetti occupazionali (circolare n. 10)",
+      "category": "Lavoro e paghe",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "acquired_at": "2026-12-23T21:59:32+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
       "id": "3404a28d928bafc982",
       "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio",
       "title": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
@@ -253,6 +285,22 @@
       "observed_on": [
         "/notizie/",
         "/argomenti/successioni-tributi-locali/",
+        "/"
+      ]
+    },
+    {
+      "id": "b2d41b294ce7f168c7",
+      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-sicilia-siglati-tre-accordi-con-le-autorit--portuali-operanti-nell-isola-per-la-sicurezza-dei-lavoratori.html",
+      "title": "Inail Sicilia, siglati tre accordi con le Autorità portuali operanti nell’Isola per la sicurezza dei lavoratori",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Notizie",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "acquired_at": "2026-12-23T14:58:35+00:00",
+      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
         "/"
       ]
     },
@@ -300,8 +348,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
+        "/argomenti/imprese-partita-iva/"
       ]
     },
     {
@@ -316,8 +363,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
@@ -332,8 +378,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
       ]
     },
     {
@@ -348,8 +393,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
@@ -364,8 +408,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/locazioni-immobili/",
-        "/"
+        "/argomenti/locazioni-immobili/"
       ]
     },
     {
