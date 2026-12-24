@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T14:55:24+00:00",
+  "updated_at": "2026-12-24T22:02:27+00:00",
   "items": [
+    {
+      "id": "918c5f678891f3e699",
+      "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "added_at": "2026-12-24T22:02:27+00:00"
+    },
+    {
+      "id": "f078f146ee35839dbc",
+      "title": "Edilizia: confermato lo sgravio contributivo dell'11,5%",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.edilizia-confermato-lo-sgravio-contributivo-dell-11-5.html",
+      "source": "INPS Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "added_at": "2026-12-24T22:02:27+00:00"
+    },
+    {
+      "id": "e54b3203136cd93718",
+      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
+      "source": "INPS Notizie",
+      "category": "Aprire e gestire un’attività",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "added_at": "2026-12-24T22:02:27+00:00"
+    },
     {
       "id": "a797b982beeabefa07",
       "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
