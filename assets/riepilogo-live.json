@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-24T12:30:49.791Z",
-  "previous_checked_at": "2026-12-23T12:21:15.594Z",
+  "checked_at": "2026-12-25T12:16:09.350Z",
+  "previous_checked_at": "2026-12-24T12:30:49.791Z",
   "baseline": false,
-  "archive_cards": 134,
-  "news_count": 127,
+  "archive_cards": 137,
+  "news_count": 130,
   "home_feature": {
-    "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
-    "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento"
+    "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
+    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html"
   },
   "home_latest": {
-    "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
-    "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento"
+    "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
+    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html"
   },
   "latest_matches_feature": true,
   "sections": {
@@ -21,20 +21,20 @@
       "wrong_category": []
     },
     "Aprire e gestire un’attività": {
-      "cards": 15,
-      "official": 11,
+      "cards": 16,
+      "official": 12,
       "specialist": 0,
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 22,
-      "official": 17,
+      "cards": 23,
+      "official": 18,
       "specialist": 0,
       "wrong_category": []
     },
     "Famiglie e CAF": {
-      "cards": 24,
-      "official": 19,
+      "cards": 25,
+      "official": 20,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,51 +58,35 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-23T21:59:32+00:00",
+    "2026-12-24T22:02:27+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "a797b982beeabefa07",
-      "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento",
-      "title": "Piano Transizione 5.0, dal Mimit regole operative sull’iperammortamento",
-      "category": "Bandi e finanziamenti",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-23T09:00:00+00:00",
-      "acquired_at": "2026-12-23T21:59:32+00:00",
-      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "id": "918c5f678891f3e699",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html",
+      "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
+      "category": "Famiglie e CAF",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "acquired_at": "2026-12-24T22:02:27+00:00",
+      "first_seen_at": "2026-12-25T12:16:09.350Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
+        "/argomenti/caf-famiglie/",
         "/"
       ]
     },
     {
-      "id": "a879161a05179a1a2d",
-      "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit",
-      "title": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
-      "category": "Bandi e finanziamenti",
-      "source": "MIMIT Notizie",
-      "published_at": "2026-12-23T08:51:42+00:00",
-      "acquired_at": "2026-12-23T14:58:35+00:00",
-      "first_seen_at": "2026-12-24T12:30:49.791Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
-      ]
-    },
-    {
-      "id": "44d21ae4af8e2f1ed9",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+258_2026/0fc01622-1db8-8c11-c845-b756d954b0f7",
-      "title": "Interpello: Comunicazione all'Anagrafe Tributaria ex art. 7, comma 13, d.P.R. n. 605 del 1973 – Esonero emissione CU ex art.4, comma 6–septies, d.P.R. n. 322 del 1998 – Professionisti sanitari in regime forfettario – Invio dati al Sistema Tessera Sanitaria (risposta n. 258)",
+      "id": "f078f146ee35839dbc",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.edilizia-confermato-lo-sgravio-contributivo-dell-11-5.html",
+      "title": "Edilizia: confermato lo sgravio contributivo dell'11,5%",
       "category": "Lavoro e paghe",
-      "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "acquired_at": "2026-12-23T14:58:35+00:00",
-      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "acquired_at": "2026-12-24T22:02:27+00:00",
+      "first_seen_at": "2026-12-25T12:16:09.350Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -111,39 +95,71 @@
       ]
     },
     {
-      "id": "be249050b17a4c7d81",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506772/Circolare_n_10_del_23_12_2026/c7735d76-e818-2f4c-971f-b6db1071e83a",
-      "title": "Circolari Reddito e Bilancio/1. IFRS 3 e articolo 3 del decreto-legge 27 marzo 2026, n. 38, convertito, con modificazioni, nella legge 22 maggio 2026, n. 88 – Rateizzazione, ai fini IRES e IRAP, dell’avviamento negativo rilevato nelle operazioni di cessione d’azienda con continuazione dell’attività e mantenimento degli assetti occupazionali (circolare n. 10)",
-      "category": "Lavoro e paghe",
-      "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "acquired_at": "2026-12-23T21:59:32+00:00",
-      "first_seen_at": "2026-12-24T12:30:49.791Z",
+      "id": "e54b3203136cd93718",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
+      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
+      "category": "Aprire e gestire un’attività",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "acquired_at": "2026-12-24T22:02:27+00:00",
+      "first_seen_at": "2026-12-25T12:16:09.350Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
-      ]
-    },
-    {
-      "id": "b2d41b294ce7f168c7",
-      "url": "https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.12.inail-sicilia-siglati-tre-accordi-con-le-autorit--portuali-operanti-nell-isola-per-la-sicurezza-dei-lavoratori.html",
-      "title": "Inail Sicilia, siglati tre accordi con le Autorità portuali operanti nell’Isola per la sicurezza dei lavoratori",
-      "category": "Lavoro e paghe",
-      "source": "INAIL Notizie",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "acquired_at": "2026-12-23T14:58:35+00:00",
-      "first_seen_at": "2026-12-24T12:30:49.791Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/lavoro-paghe/",
+        "/argomenti/imprese-partita-iva/",
         "/"
       ]
     }
   ],
   "items": [
+    {
+      "id": "918c5f678891f3e699",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html",
+      "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
+      "category": "Famiglie e CAF",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "acquired_at": "2026-12-24T22:02:27+00:00",
+      "first_seen_at": "2026-12-25T12:16:09.350Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
+      "id": "f078f146ee35839dbc",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.edilizia-confermato-lo-sgravio-contributivo-dell-11-5.html",
+      "title": "Edilizia: confermato lo sgravio contributivo dell'11,5%",
+      "category": "Lavoro e paghe",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "acquired_at": "2026-12-24T22:02:27+00:00",
+      "first_seen_at": "2026-12-25T12:16:09.350Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
+    {
+      "id": "e54b3203136cd93718",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
+      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
+      "category": "Aprire e gestire un’attività",
+      "source": "INPS Notizie",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "acquired_at": "2026-12-24T22:02:27+00:00",
+      "first_seen_at": "2026-12-25T12:16:09.350Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/imprese-partita-iva/",
+        "/"
+      ]
+    },
     {
       "id": "a797b982beeabefa07",
       "url": "https://www.fiscooggi.it/portale/-/piano-transizione-5.0-dal-mimit-regole-operative-sull-iperammortamento",
@@ -300,8 +316,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -316,8 +331,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
+        "/argomenti/fisco-dichiarazioni/"
       ]
     },
     {
@@ -332,8 +346,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/fisco-dichiarazioni/",
-        "/"
+        "/argomenti/fisco-dichiarazioni/"
       ]
     },
     {
