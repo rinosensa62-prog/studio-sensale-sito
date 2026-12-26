@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-25T12:16:09.350Z",
-  "previous_checked_at": "2026-12-24T12:30:49.791Z",
+  "checked_at": "2026-12-26T11:42:29.852Z",
+  "previous_checked_at": "2026-12-25T12:16:09.350Z",
   "baseline": false,
   "archive_cards": 137,
   "news_count": 130,
@@ -61,56 +61,7 @@
     "2026-12-24T22:02:27+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
-  "new_since_previous": [
-    {
-      "id": "918c5f678891f3e699",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html",
-      "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
-      "category": "Famiglie e CAF",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "acquired_at": "2026-12-24T22:02:27+00:00",
-      "first_seen_at": "2026-12-25T12:16:09.350Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
-      ]
-    },
-    {
-      "id": "f078f146ee35839dbc",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.edilizia-confermato-lo-sgravio-contributivo-dell-11-5.html",
-      "title": "Edilizia: confermato lo sgravio contributivo dell'11,5%",
-      "category": "Lavoro e paghe",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "acquired_at": "2026-12-24T22:02:27+00:00",
-      "first_seen_at": "2026-12-25T12:16:09.350Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
-      ]
-    },
-    {
-      "id": "e54b3203136cd93718",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.settore-artigianato-chiarimenti-su-adesione-al-fsba-e-inquadramento.html",
-      "title": "Settore artigianato: chiarimenti su adesione al FSBA e inquadramento",
-      "category": "Aprire e gestire un’attività",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "acquired_at": "2026-12-24T22:02:27+00:00",
-      "first_seen_at": "2026-12-25T12:16:09.350Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
-      ]
-    }
-  ],
+  "new_since_previous": [],
   "items": [
     {
       "id": "918c5f678891f3e699",
