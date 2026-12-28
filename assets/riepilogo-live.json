@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-27T11:49:55.484Z",
-  "previous_checked_at": "2026-12-26T11:42:29.852Z",
+  "checked_at": "2026-12-28T14:21:24.650Z",
+  "previous_checked_at": "2026-12-27T11:49:55.484Z",
   "baseline": false,
   "archive_cards": 137,
   "news_count": 130,
@@ -58,7 +58,7 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-26T20:58:21+00:00",
+    "2026-12-27T21:29:19+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [],
