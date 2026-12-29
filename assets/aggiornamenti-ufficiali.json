@@ -1,7 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:56:02+00:00",
+  "updated_at": "2026-12-29T15:51:17+00:00",
   "items": [
+    {
+      "id": "1475a4a40a1c4d89b2",
+      "title": "Start-up e Pmi innovative, torna l'incentivo fiscale del 30%",
+      "url": "https://www.fiscooggi.it/portale/-/start-up-e-pmi-innovative-torna-l-incentivo-fiscale-del-30-",
+      "source": "FiscoOggi Normativa",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-29T13:25:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
+    },
+    {
+      "id": "6333211c9b97c6aae7",
+      "title": "Usufrutto, rendite e pensioni 2027: aggiornati tutti i coefficienti fiscali",
+      "url": "https://www.fiscooggi.it/portale/-/usufrutto-rendite-e-pensioni-2027-aggiornati-tutti-i-coefficienti-fiscali",
+      "source": "FiscoOggi Normativa",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-29T13:19:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
+    },
+    {
+      "id": "f1ef13d95134a623ff",
+      "title": "Interpello: Rilevanza ai fini IRES della titolarità di beni immobili acquisiti per successione testamentaria da un istituto scolastico (risposta n. 264)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+264_2026/cb7e86ac-5978-566b-5865-2a4f1fe5b24f",
+      "source": "Agenzia delle Entrate",
+      "category": "Successioni e tributi locali",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
+    },
+    {
+      "id": "1091ac501a8e519186",
+      "title": "Interpello:Imposta sostitutiva sui redditi delle persone fisiche titolari di redditi da pensione di fonte estera che trasferiscono la propria residenza fiscale nel Mezzogiorno – Presupposto soggettivo: prestazioni distribuite sulla base di un piano previdenziale statunitense di tipo SEP–IRA – articolo 24 ter del TUIR (risposta n. 262)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+262_2026/0fdfdef0-e126-4eaa-ea6e-abe2321f16f4",
+      "source": "Agenzia delle Entrate",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
+    },
+    {
+      "id": "3d79a7b1945af35cb2",
+      "title": "Interpello:imposta sostitutiva dell'IRPEF, prevista per le persone fisiche titolari di redditi da pensione di fonte estera: adesione ad un fondo di previdenza complementare belga – Articolo 24–ter del TUIR (risposta n. 260)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+260_2026/6f935c59-ea11-5d1b-6076-6a69067b2b73",
+      "source": "Agenzia delle Entrate",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
+    },
+    {
+      "id": "a6d642b89800957136",
+      "title": "Borse di studio universitarie e di specializzazione 2024-2025: bando",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-universitarie-e-di-specializzazione-2024-2025-bando.html",
+      "source": "INPS Notizie",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
+    },
     {
       "id": "8906695fdcb056e9de",
       "title": "Sanac: bene via libera lavoratori a cessione a Erre Trading. Urso, “salvaguardati 169 posti di lavoro, ora puntare insieme al rilancio”",
@@ -10,6 +64,15 @@
       "category": "Lavoro e paghe",
       "published_at": "2026-12-28T15:11:50+00:00",
       "added_at": "2026-12-28T17:56:02+00:00"
+    },
+    {
+      "id": "0c6baa79a15b1ca12e",
+      "title": "Assegno ordinario di invalidità: nuove funzionalità per la domanda",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-nuove-funzionalit-per-la-domanda.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "added_at": "2026-12-29T15:51:17+00:00"
     },
     {
       "id": "918c5f678891f3e699",
@@ -862,14 +925,14 @@
     "INPS Notizie",
     "INPS Circolari",
     "INPS Messaggi",
-    "INAIL Notizie",
     "INAIL Avvisi",
     "MIMIT Notizie",
-    "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
   "feeds_failed": [
-    "Ministero del Lavoro"
+    "INAIL Notizie",
+    "Ministero del Lavoro",
+    "Gazzetta Ufficiale - Serie Generale"
   ],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
