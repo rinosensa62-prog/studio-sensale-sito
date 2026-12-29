@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-28T14:21:24.650Z",
-  "previous_checked_at": "2026-12-27T11:49:55.484Z",
+  "checked_at": "2026-12-29T13:34:26.659Z",
+  "previous_checked_at": "2026-12-28T14:21:24.650Z",
   "baseline": false,
-  "archive_cards": 137,
-  "news_count": 130,
+  "archive_cards": 138,
+  "news_count": 131,
   "home_feature": {
-    "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
-    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html"
+    "title": "Sanac: bene via libera lavoratori a cessione a Erre Trading. Urso, “salvaguardati 169 posti di lavoro, ora puntare insieme al rilancio”",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/sanac-bene-via-libera-lavoratori-a-cessione-a-erre-trading-urso-salvaguardati-169-posti-di-lavoro-ora-puntare-insieme-al-rilancio"
   },
   "home_latest": {
-    "title": "Congedo parentale: le nuove regole su calcolo e pagamento",
-    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html"
+    "title": "Sanac: bene via libera lavoratori a cessione a Erre Trading. Urso, “salvaguardati 169 posti di lavoro, ora puntare insieme al rilancio”",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/sanac-bene-via-libera-lavoratori-a-cessione-a-erre-trading-urso-salvaguardati-169-posti-di-lavoro-ora-puntare-insieme-al-rilancio"
   },
   "latest_matches_feature": true,
   "sections": {
@@ -27,8 +27,8 @@
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 23,
-      "official": 18,
+      "cards": 24,
+      "official": 19,
       "specialist": 0,
       "wrong_category": []
     },
@@ -58,11 +58,44 @@
     }
   },
   "feed_updated_at": [
-    "2026-12-27T21:29:19+00:00",
+    "2026-12-28T17:56:02+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
-  "new_since_previous": [],
+  "new_since_previous": [
+    {
+      "id": "8906695fdcb056e9de",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/sanac-bene-via-libera-lavoratori-a-cessione-a-erre-trading-urso-salvaguardati-169-posti-di-lavoro-ora-puntare-insieme-al-rilancio",
+      "title": "Sanac: bene via libera lavoratori a cessione a Erre Trading. Urso, “salvaguardati 169 posti di lavoro, ora puntare insieme al rilancio”",
+      "category": "Lavoro e paghe",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-28T15:11:50+00:00",
+      "acquired_at": "2026-12-28T17:56:02+00:00",
+      "first_seen_at": "2026-12-29T13:34:26.659Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    }
+  ],
   "items": [
+    {
+      "id": "8906695fdcb056e9de",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/sanac-bene-via-libera-lavoratori-a-cessione-a-erre-trading-urso-salvaguardati-169-posti-di-lavoro-ora-puntare-insieme-al-rilancio",
+      "title": "Sanac: bene via libera lavoratori a cessione a Erre Trading. Urso, “salvaguardati 169 posti di lavoro, ora puntare insieme al rilancio”",
+      "category": "Lavoro e paghe",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-28T15:11:50+00:00",
+      "acquired_at": "2026-12-28T17:56:02+00:00",
+      "first_seen_at": "2026-12-29T13:34:26.659Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/",
+        "/"
+      ]
+    },
     {
       "id": "918c5f678891f3e699",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.congedo-parentale-le-nuove-regole-su-calcolo-e-pagamento.html",
@@ -251,8 +284,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/successioni-tributi-locali/",
-        "/"
+        "/argomenti/successioni-tributi-locali/"
       ]
     },
     {
