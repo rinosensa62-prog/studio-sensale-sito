@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T22:44:26+00:00",
+  "updated_at": "2026-12-30T15:18:16+00:00",
   "items": [
+    {
+      "id": "3a5c983dffbba418f1",
+      "title": "Cassetto fiscale, in arrivo nuovi servizi per gli utenti",
+      "url": "https://www.fiscooggi.it/portale/-/cassetto-fiscale-in-arrivo-nuovi-servizi-per-gli-utenti",
+      "source": "FiscoOggi Normativa",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-30T13:15:00+00:00",
+      "added_at": "2026-12-30T15:18:16+00:00"
+    },
+    {
+      "id": "bbcdb40f4c8cd35f92",
+      "title": "Rimborsi fiscali da record: 27 miliardi di euro nel 2026",
+      "url": "https://www.fiscooggi.it/portale/-/rimborsi-fiscali-da-record-27-miliardi-di-euro-nel-2026",
+      "source": "FiscoOggi Attualità",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-30T10:04:00+00:00",
+      "added_at": "2026-12-30T15:18:16+00:00"
+    },
+    {
+      "id": "adf2dc7efeaefc092d",
+      "title": "Transizione 5.0: oltre 28mila imprese hanno prenotato investimenti per quasi 12 miliardi",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/transizione-5-0-oltre-28mila-imprese-hanno-prenotato-investimenti-per-quasi-12-miliardi",
+      "source": "MIMIT Notizie",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-30T09:09:52+00:00",
+      "added_at": "2026-12-30T15:18:16+00:00"
+    },
+    {
+      "id": "75ce76ef0924faed3f",
+      "title": "Attuazione delle disposizioni in materia di rafforzamento del contenuto conoscitivo del cassetto fiscale, ai sensi dell’articolo 23 del decreto legislativo 8 gennaio 2024, n. 1. Disponibilità nell’area riservata della funzione di consultazione degli schemi d’atto e degli avvisi di accertamento sul reddito delle persone fisiche (modelli 730 e Unico PF), dei relativi provvedimenti di autotutela parz",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506760/AGEDC001_453494_2026_3103.pdf+Provvedimento+del+30+dicembre+2026/0239dd5f-5a0b-4243-9a26-b49748c778cd",
+      "source": "Agenzia delle Entrate",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "added_at": "2026-12-30T15:18:16+00:00"
+    },
     {
       "id": "24ce0dd28e686f25ad",
       "title": "Pensioni estere, il fondo belga beneficia dell’imposta sostitutiva",
@@ -64,6 +100,15 @@
       "category": "Bandi e finanziamenti",
       "published_at": "2026-12-29T00:00:00+00:00",
       "added_at": "2026-12-29T15:51:17+00:00"
+    },
+    {
+      "id": "048dad01b94d353835",
+      "title": "Dr Piemonte: limiti minimi di retribuzione imponibile per il calcolo dei premi assicurativi - anno 2026/2027",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-piemonte-limiti-retribuzione-2026-2027.html",
+      "source": "INAIL Avvisi",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "added_at": "2026-12-30T15:18:16+00:00"
     },
     {
       "id": "8906695fdcb056e9de",
@@ -934,13 +979,13 @@
     "INPS Notizie",
     "INPS Circolari",
     "INPS Messaggi",
+    "INAIL Notizie",
     "INAIL Avvisi",
     "MIMIT Notizie",
     "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
   "feeds_failed": [
-    "INAIL Notizie",
     "Ministero del Lavoro"
   ],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
