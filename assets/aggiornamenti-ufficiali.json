@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:18:16+00:00",
+  "updated_at": "2026-12-30T22:49:00+00:00",
   "items": [
     {
-      "id": "3a5c983dffbba418f1",
-      "title": "Cassetto fiscale, in arrivo nuovi servizi per gli utenti",
-      "url": "https://www.fiscooggi.it/portale/-/cassetto-fiscale-in-arrivo-nuovi-servizi-per-gli-utenti",
-      "source": "FiscoOggi Normativa",
-      "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-12-30T13:15:00+00:00",
-      "added_at": "2026-12-30T15:18:16+00:00"
+      "id": "d82e62899ec78535e9",
+      "title": "COMITATO AGEVOLAZIONI PER L'AMMINISTRAZIONE DEL FONDO 295/73 E DEL FONDO 394/81 - COMUNICATO",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06733/SG",
+      "source": "Gazzetta Ufficiale - Serie Generale",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-30T21:43:33+00:00",
+      "added_at": "2026-12-30T22:49:00+00:00"
     },
     {
       "id": "bbcdb40f4c8cd35f92",
@@ -17,8 +17,35 @@
       "url": "https://www.fiscooggi.it/portale/-/rimborsi-fiscali-da-record-27-miliardi-di-euro-nel-2026",
       "source": "FiscoOggi Attualità",
       "category": "Dichiarazioni e Fisco",
-      "published_at": "2026-12-30T10:04:00+00:00",
+      "published_at": "2026-12-30T18:39:00+00:00",
       "added_at": "2026-12-30T15:18:16+00:00"
+    },
+    {
+      "id": "3a5c983dffbba418f1",
+      "title": "Cassetto fiscale, in arrivo nuovi servizi per gli utenti",
+      "url": "https://www.fiscooggi.it/portale/-/cassetto-fiscale-in-arrivo-nuovi-servizi-per-gli-utenti",
+      "source": "FiscoOggi Normativa",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-30T18:30:00+00:00",
+      "added_at": "2026-12-30T15:18:16+00:00"
+    },
+    {
+      "id": "c267e661434dccb5ad",
+      "title": "Immobili ereditati da una scuola, l’Agenzia esclude l'imponibilità Ires",
+      "url": "https://www.fiscooggi.it/portale/-/immobili-ereditati-da-una-scuola-l-agenzia-esclude-l-imponibilit%C3%A0-ires",
+      "source": "FiscoOggi Normativa",
+      "category": "Successioni e tributi locali",
+      "published_at": "2026-12-30T18:10:00+00:00",
+      "added_at": "2026-12-30T22:49:00+00:00"
+    },
+    {
+      "id": "e625da45a265e8d121",
+      "title": "Pensioni estere, il 7% vale anche per i piani SEP-IRA",
+      "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-7-vale-anche-per-i-piani-sep-ira",
+      "source": "FiscoOggi Normativa",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-30T14:02:00+00:00",
+      "added_at": "2026-12-30T22:49:00+00:00"
     },
     {
       "id": "adf2dc7efeaefc092d",
