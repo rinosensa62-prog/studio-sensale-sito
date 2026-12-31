@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T16:35:27+00:00",
+  "updated_at": "2026-12-31T00:05:23+00:00",
   "publication_mode": "solo_spunti_da_verificare",
   "items": [
     {
@@ -103,12 +103,34 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "4a764e7b6298811e29",
-      "title": "Ore 14:02 - Rimborsi fiscali record nel 2026, quasi 27 miliardi a famiglie e imprese",
-      "url": "https://www.fiscal-focus.it/news,191748",
+      "id": "9ccd9a01864d71225d",
+      "title": "Ore 10.49 – Cessione di immobili locati fuori campo IVA, decisiva la continuità dell’attività economica",
+      "url": "https://www.fiscal-focus.it/news,191740",
       "source": "Fiscal Focus",
       "published_at": "2026-12-29T23:00:00+00:00",
-      "category": "Famiglie e CAF",
+      "category": "Locazioni e immobili",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-30T16:35:27+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "c2c79cbd0af0e3242c",
+      "title": "Ore 15:25 - Cassetto fiscale, in arrivo schemi d’atto e avvisi di accertamento anche per gli intermediari",
+      "url": "https://www.fiscal-focus.it/news,191770",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-31T00:05:23+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "0a6db635debcaa5711",
+      "title": "Ore 10.16 – Supersocietà di fatto, l’abuso dello schermo societario non esclude la responsabilità per l’impresa comune",
+      "url": "https://www.fiscal-focus.it/news,191739",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-30T16:35:27+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -125,17 +147,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "9ccd9a01864d71225d",
-      "title": "Ore 10.49 – Cessione di immobili locati fuori campo IVA, decisiva la continuità dell’attività economica",
-      "url": "https://www.fiscal-focus.it/news,191740",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "category": "Locazioni e immobili",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-30T16:35:27+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "671841b794529fe489",
       "title": "Ore 09.37 – Disabilità, dal 1° gennaio 2027 il progetto di vita diventa accessibile su tutto il territorio nazionale",
       "url": "https://www.fiscal-focus.it/news,191738",
@@ -147,12 +158,12 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "0a6db635debcaa5711",
-      "title": "Ore 10.16 – Supersocietà di fatto, l’abuso dello schermo societario non esclude la responsabilità per l’impresa comune",
-      "url": "https://www.fiscal-focus.it/news,191739",
+      "id": "4a764e7b6298811e29",
+      "title": "Ore 14:02 - Rimborsi fiscali record nel 2026, quasi 27 miliardi a famiglie e imprese",
+      "url": "https://www.fiscal-focus.it/news,191748",
       "source": "Fiscal Focus",
       "published_at": "2026-12-29T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-30T16:35:27+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -166,6 +177,17 @@
       "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-29T16:48:43+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "9ee317fc1a89b87fa4",
+      "title": "Pagamento pensione gennaio 2027: le date di accredito con la rivalutazione",
+      "url": "https://www.informazionefiscale.it/pagamento-pensione-gennaio-2027-cedolino-accredito-inps-data-quando",
+      "source": "Informazione Fiscale",
+      "published_at": "2026-12-29T14:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-31T00:05:23+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -224,23 +246,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "fec50e423578fcc124",
-      "title": "Usufrutto 2027 nuovi coefficienti fiscali con il tasso legale al 340",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4996-usufrutto-2027-nuovi-coefficienti-fiscali-con-il-tasso-legale-al-340.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-29T16:48:43+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "a4fbdd8470d336bb8e",
       "title": "Assemblee 2027 delle societ quotate nuove regole e verifiche prima della convocazione",
       "url": "https://www.fiscoetasse.com/approfondimenti/17596-assemblee-2027-delle-quotate-nuove-regole-e-verifiche-prima-della-convocazione.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-29T00:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-29T16:48:43+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "fec50e423578fcc124",
+      "title": "Usufrutto 2027 nuovi coefficienti fiscali con il tasso legale al 340",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4996-usufrutto-2027-nuovi-coefficienti-fiscali-con-il-tasso-legale-al-340.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-29T16:48:43+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -268,17 +290,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "edbf2f3e5594175bd9",
-      "title": "Ore 10:22 - Otto Testi Unici tributari dal 2027, cambiano i riferimenti normativi per gli studi professionali",
-      "url": "https://www.fiscal-focus.it/news,191725",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-28T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-29T23:56:34+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "2828cb3bb81eb34351",
       "title": "Ore 11:36 - Irregolarità documentali IVA, sanzioni ridotte per le violazioni commesse dal 1° settembre 2024",
       "url": "https://www.fiscal-focus.it/news,191726",
@@ -301,9 +312,9 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "7f9a3bee5337acd63a",
-      "title": "Ore 09:10 - Usufrutto e rendite, dal 2027 nuovi coefficienti per il calcolo del valore fiscale",
-      "url": "https://www.fiscal-focus.it/news,191724",
+      "id": "edbf2f3e5594175bd9",
+      "title": "Ore 10:22 - Otto Testi Unici tributari dal 2027, cambiano i riferimenti normativi per gli studi professionali",
+      "url": "https://www.fiscal-focus.it/news,191725",
       "source": "Fiscal Focus",
       "published_at": "2026-12-28T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
@@ -318,6 +329,17 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-28T23:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-29T23:56:34+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "7f9a3bee5337acd63a",
+      "title": "Ore 09:10 - Usufrutto e rendite, dal 2027 nuovi coefficienti per il calcolo del valore fiscale",
+      "url": "https://www.fiscal-focus.it/news,191724",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-28T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-29T23:56:34+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -400,17 +422,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "aaf56a9960f03d5754",
-      "title": "Interessi rate INAIL al 490 e nuove sanzioni dal 23 dicembre 2026",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4985-interessi-rate-inail-al-490-e-nuove-sanzioni-dal-23-dicembre-2026.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-28T19:27:28+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "0fcd6f82141a8070dc",
       "title": "RED 2024 videoguida INPS per i pensionati invio entro il 1 marzo",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4993-red-2024-video-guida-inps-per-i-pensionati-invio-entro-il-1-marzo.html",
@@ -422,23 +433,34 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "98424dcf05d2f6f88f",
-      "title": "Spese dentistiche allestero dal 2027 stop alla detrazione IRPEF per cure extra UE e SEE",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4980-spese-dentistiche-allestero-dal-2027-stop-alla-detrazione-irpef-per-cure-extra-ue-e-see.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-28T19:27:28+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "db2175974b772a8605",
       "title": "Dogane nuove regole per i pagamenti in contanti di privati e imprese",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4986-dogane-nuove-regole-per-i-pagamenti-in-contanti-di-privati-e-imprese.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-28T00:00:00+00:00",
       "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-28T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "aaf56a9960f03d5754",
+      "title": "Interessi rate INAIL al 490 e nuove sanzioni dal 23 dicembre 2026",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4985-interessi-rate-inail-al-490-e-nuove-sanzioni-dal-23-dicembre-2026.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-28T19:27:28+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "98424dcf05d2f6f88f",
+      "title": "Spese dentistiche allestero dal 2027 stop alla detrazione IRPEF per cure extra UE e SEE",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4980-spese-dentistiche-allestero-dal-2027-stop-alla-detrazione-irpef-per-cure-extra-ue-e-see.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-28T19:27:28+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -532,23 +554,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "db90426866ff4c6480",
-      "title": "Due anni per detrarre lIVA ma portare al 2026 le fatture arrivate nel 2027 un rischio",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17594-due-anni-per-detrarre-liva-ma-portare-al-2026-le-fatture-arrivate-nel-2027-e-un-rischio.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-23T16:00:43+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "5a8c901ebd402d0f02",
       "title": "Congedo per cure lavoratori invalidi regole retribuzione ed esclusione dal comporto",
       "url": "https://www.fiscoetasse.com/approfondimenti/17591-congedo-per-cure-lavoratori-invalidi-regole-retribuzione-ed-esclusione-dal-comporto.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-23T00:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-23T16:00:43+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "db90426866ff4c6480",
+      "title": "Due anni per detrarre lIVA ma portare al 2026 le fatture arrivate nel 2027 un rischio",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17594-due-anni-per-detrarre-liva-ma-portare-al-2026-le-fatture-arrivate-nel-2027-e-un-rischio.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-23T16:00:43+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -565,23 +587,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "304f3516341649c445",
-      "title": "Ore 11:10 - Ritenuta B2B, prelievo fino al 3% ed esonero con la certificazione tributaria",
-      "url": "https://www.fiscal-focus.it/news,191591",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-22T23:00:00+00:00",
-      "category": "Lavoro e paghe",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-23T23:31:57+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "7b2b4599812efa389e",
       "title": "Ore 09:06 - Legge di Bilancio 2027, via libera della Camera: le principali novità fiscali",
       "url": "https://www.fiscal-focus.it/news,191589",
       "source": "Fiscal Focus",
       "published_at": "2026-12-22T23:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-23T23:31:57+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "304f3516341649c445",
+      "title": "Ore 11:10 - Ritenuta B2B, prelievo fino al 3% ed esonero con la certificazione tributaria",
+      "url": "https://www.fiscal-focus.it/news,191591",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-22T23:00:00+00:00",
+      "category": "Lavoro e paghe",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-23T23:31:57+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -664,6 +686,17 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
+      "id": "5c2a414fe4327f3b20",
+      "title": "Forfettario 2027 cambiano le soglie attenzione alle nuove regole",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17589-regime-forfettario-2027-cambiano-le-soglie-attenzuione-alle-nuove-regole.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-22T16:12:45+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
       "id": "75d4d34ea7607ccebe",
       "title": "Dichiarazioni 2027 online anche le bozze IVA IRAP e Redditi societ",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4961-dichiarazioni-2027-online-anche-la-bozza-iva-irap-e-redditi-societahtml",
@@ -681,17 +714,6 @@
       "source": "Fisco e Tasse",
       "published_at": "2026-12-22T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-22T16:12:45+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "5c2a414fe4327f3b20",
-      "title": "Forfettario 2027 cambiano le soglie attenzione alle nuove regole",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17589-regime-forfettario-2027-cambiano-le-soglie-attenzuione-alle-nuove-regole.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-22T16:12:45+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -730,17 +752,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "6b6830e9a92f05912b",
-      "title": "Ore 11:10 - Crediti d’imposta 4.0, il riversamento ripristina il diritto alla compensazione",
-      "url": "https://www.fiscal-focus.it/news,191513",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-21T23:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-22T16:12:45+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "86640217d57b407c5a",
       "title": "Ore 15.18 – Contributi INPS, dal 23 dicembre aumentano gli interessi di rateazione e le sanzioni per omissione",
       "url": "https://www.fiscal-focus.it/news,191545",
@@ -769,6 +780,17 @@
       "source": "Fiscal Focus",
       "published_at": "2026-12-21T23:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-22T16:12:45+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "6b6830e9a92f05912b",
+      "title": "Ore 11:10 - Crediti d’imposta 4.0, il riversamento ripristina il diritto alla compensazione",
+      "url": "https://www.fiscal-focus.it/news,191513",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-21T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-22T16:12:45+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -851,23 +873,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "6f30bafa3260be30c5",
-      "title": "Bollo sui conti correnti delle imprese la Manovra 2027 prevede laumento a 250 euro",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4969-bollo-sui-conti-correnti-delle-imprese-la-manovra-2027-prevede-laumento-a-250-euro.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-21T18:14:50+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "4d27f22bd0c4fec71d",
       "title": "IVA sui fertilizzanti organici quando si applica il 4 e quando il 22",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4956-iva-sui-fertilizzanti-organici-quando-si-applica-il-4-e-quando-il-22.html",
       "source": "Fisco e Tasse",
       "published_at": "2026-12-21T00:00:00+00:00",
       "category": "Dichiarazioni e Fisco",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-21T18:14:50+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "6f30bafa3260be30c5",
+      "title": "Bollo sui conti correnti delle imprese la Manovra 2027 prevede laumento a 250 euro",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4969-bollo-sui-conti-correnti-delle-imprese-la-manovra-2027-prevede-laumento-a-250-euro.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-21T18:14:50+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -895,23 +917,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "970b17c0094f001d31",
-      "title": "Ore 10.33 – Finanziamenti soci, rinuncia entro il 31 dicembre con semplice PEC: non serve la delibera assembleare",
-      "url": "https://www.fiscal-focus.it/news,191483",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-20T23:00:00+00:00",
-      "category": "Bandi e finanziamenti",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-22T01:01:53+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "5058ec03e61930b695",
       "title": "Ore 14.56 – Interessi legali al 3,40% dal 2027, l’INPS chiarisce le modalità di calcolo dei debiti contributivi",
       "url": "https://www.fiscal-focus.it/news,191485",
       "source": "Fiscal Focus",
       "published_at": "2026-12-20T23:00:00+00:00",
       "category": "Lavoro e paghe",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-22T01:01:53+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "970b17c0094f001d31",
+      "title": "Ore 10.33 – Finanziamenti soci, rinuncia entro il 31 dicembre con semplice PEC: non serve la delibera assembleare",
+      "url": "https://www.fiscal-focus.it/news,191483",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "category": "Bandi e finanziamenti",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-22T01:01:53+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -950,14 +972,14 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "e6f04190d67746a86c",
-      "title": "Affitti brevi tra Fisco e vincoli urbanistici: il contenzioso tra Stato, Regioni e iniziativa privata",
-      "url": "https://www.informazionefiscale.it/affitti-brevi-vincoli-urbanistici-stato-regioni-comuni",
-      "source": "Informazione Fiscale",
-      "published_at": "2026-12-18T11:54:14+00:00",
-      "category": "Locazioni e immobili",
+      "id": "58bb6348ef41b8678b",
+      "title": "Manovra sconto Irpef giovani neoassunti del 30 ma stop sugli aumenti",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4958-manovra-sconto-irpef-giovani-neoassunti-del-30-ma-stop-sugli-aumenti.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-18T19:28:08+00:00",
+      "added_at": "2026-12-18T09:28:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -969,6 +991,17 @@
       "category": "Locazioni e immobili",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-18T09:28:06+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "8789c58d30bc3387e7",
+      "title": "Dichiarazioni 2027 online le bozze di 730 Redditi CU e 770",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4961-dichiarazioni-2027-online-le-bozze-di-730-redditi-cu-e-770.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-18T19:28:08+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -991,28 +1024,6 @@
       "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-18T19:28:08+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "8789c58d30bc3387e7",
-      "title": "Dichiarazioni 2027 online le bozze di 730 Redditi CU e 770",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4961-dichiarazioni-2027-online-le-bozze-di-730-redditi-cu-e-770.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-18T19:28:08+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
-      "id": "58bb6348ef41b8678b",
-      "title": "Manovra sconto Irpef giovani neoassunti del 30 ma stop sugli aumenti",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4958-manovra-sconto-irpef-giovani-neoassunti-del-30-ma-stop-sugli-aumenti.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-18T09:28:06+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -1049,23 +1060,23 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "9469a9c815e927f893",
-      "title": "Ore 11:36 - Agenzie di viaggio, verso il regime IVA ordinario per le operazioni B2B",
-      "url": "https://www.fiscal-focus.it/news,191438",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-17T23:00:00+00:00",
-      "category": "Dichiarazioni e Fisco",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-22T01:01:53+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "64e2e1f12f3d89465a",
       "title": "Ore 13:00 - Dichiarazioni 2027, disponibili le bozze dei modelli 730, Redditi PF, CU e 770",
       "url": "https://www.fiscal-focus.it/news,191439",
       "source": "Fiscal Focus",
       "published_at": "2026-12-17T23:00:00+00:00",
       "category": "Famiglie e CAF",
+      "status": "accesso_gratuito_verificato",
+      "added_at": "2026-12-22T01:01:53+00:00",
+      "publication_status": "in_attesa_verifica_fonte_primaria"
+    },
+    {
+      "id": "9469a9c815e927f893",
+      "title": "Ore 11:36 - Agenzie di viaggio, verso il regime IVA ordinario per le operazioni B2B",
+      "url": "https://www.fiscal-focus.it/news,191438",
+      "source": "Fiscal Focus",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "category": "Dichiarazioni e Fisco",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-22T01:01:53+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
@@ -1082,17 +1093,6 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "b5b6508c9e6ae5a90a",
-      "title": "RSA e novit sulle rette in legge di bilancio cosa pu cambiare per le famiglie",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4955-rsa-e-novita-sulle-rette-in%20legge-di-bilancio-pu%C3%B2-cambiare-per-le-famiglie.html",
-      "source": "Fisco e Tasse",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "category": "Famiglie e CAF",
-      "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-17T19:27:28+00:00",
-      "publication_status": "in_attesa_verifica_fonte_primaria"
-    },
-    {
       "id": "71018446d4ac03ce7d",
       "title": "Vacancy SIISL una sola pubblicazione per agenzia e impresa cliente",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4953-vacancy-siisl-una-sola-pubblicazione-per-agenzia-e-impresa-cliente.html",
@@ -1104,14 +1104,14 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "313f12c8981836b579",
-      "title": "Ore 14:55 - Società di fatto tra coniugi, il Fisco deve provare l’esistenza del vincolo societario",
-      "url": "https://www.fiscal-focus.it/news,191400",
-      "source": "Fiscal Focus",
-      "published_at": "2026-12-16T23:00:00+00:00",
-      "category": "Aprire e gestire un’attività",
+      "id": "b5b6508c9e6ae5a90a",
+      "title": "RSA e novit sulle rette in legge di bilancio cosa pu cambiare per le famiglie",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4955-rsa-e-novita-sulle-rette-in%20legge-di-bilancio-pu%C3%B2-cambiare-per-le-famiglie.html",
+      "source": "Fisco e Tasse",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "category": "Famiglie e CAF",
       "status": "accesso_gratuito_verificato",
-      "added_at": "2026-12-22T01:01:53+00:00",
+      "added_at": "2026-12-17T19:27:28+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
@@ -1126,20 +1126,20 @@
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "9614603314c7e8ffef",
-      "title": "Ore 10:34 - Maxi-deduzione 2027, verso il dimezzamento della maggiorazione per le assunzioni di lavoratrici madri",
-      "url": "https://www.fiscal-focus.it/news,191396",
+      "id": "313f12c8981836b579",
+      "title": "Ore 14:55 - Società di fatto tra coniugi, il Fisco deve provare l’esistenza del vincolo societario",
+      "url": "https://www.fiscal-focus.it/news,191400",
       "source": "Fiscal Focus",
       "published_at": "2026-12-16T23:00:00+00:00",
-      "category": "Lavoro e paghe",
+      "category": "Aprire e gestire un’attività",
       "status": "accesso_gratuito_verificato",
       "added_at": "2026-12-22T01:01:53+00:00",
       "publication_status": "in_attesa_verifica_fonte_primaria"
     },
     {
-      "id": "b096d56b8f3f92adbb",
-      "title": "Ore 14:10 - Assunzioni agevolate, un’unica pubblicazione sul SIISL per agenzia e impresa",
-      "url": "https://www.fiscal-focus.it/news,191399",
+      "id": "9614603314c7e8ffef",
+      "title": "Ore 10:34 - Maxi-deduzione 2027, verso il dimezzamento della maggiorazione per le assunzioni di lavoratrici madri",
+      "url": "https://www.fiscal-focus.it/news,191396",
       "source": "Fiscal Focus",
       "published_at": "2026-12-16T23:00:00+00:00",
       "category": "Lavoro e paghe",
