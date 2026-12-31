@@ -1,7 +1,43 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:49:00+00:00",
+  "updated_at": "2026-12-31T15:27:23+00:00",
   "items": [
+    {
+      "id": "a1640ddf1f20d37438",
+      "title": "Zls 2026, disponibile il software per comunicare il credito d’imposta",
+      "url": "https://www.fiscooggi.it/portale/-/zls-2026-disponibile-il-software-per-comunicare-il-credito-d-imposta",
+      "source": "FiscoOggi Attualità",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-31T14:41:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "909ebdda416fbc36b5",
+      "title": "Legge di bilancio 2027, un quadro delle misure fiscali",
+      "url": "https://www.fiscooggi.it/portale/-/legge-di-bilancio-2027-un-quadro-delle-misure-fiscali",
+      "source": "FiscoOggi Normativa",
+      "category": "Dichiarazioni e Fisco",
+      "published_at": "2026-12-31T08:17:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "86019cc0ef80bd1562",
+      "title": "DSU per il calcolo dell’ISEE: aggiornato il modello",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dsu-per-il-calcolo-dell-isee-aggiornato-il-modello.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "0530e9d6325bcfa1bc",
+      "title": "Dal 1° gennaio sulle reti RAI la campagna “SIISL, connessi al lavoro”",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.dal-1-gennaio-sulle-reti-rai-la-campagna-siisl-connessi-al-lavoro.html",
+      "source": "INPS Notizie",
+      "category": "Lavoro e paghe",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
     {
       "id": "d82e62899ec78535e9",
       "title": "COMITATO AGEVOLAZIONI PER L'AMMINISTRAZIONE DEL FONDO 295/73 E DEL FONDO 394/81 - COMUNICATO",
@@ -64,6 +100,51 @@
       "category": "Famiglie e CAF",
       "published_at": "2026-12-30T00:00:00+00:00",
       "added_at": "2026-12-30T15:18:16+00:00"
+    },
+    {
+      "id": "4633b591e6dd6c72f6",
+      "title": "Riforma della disabilità: novità per i medici certificatori",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-novit-per-i-medici-certificatori.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "2cbd1d212915795f61",
+      "title": "Screening patologie oncologiche e cardiovascolari 2026-2027: il bando",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.screening-patologie-oncologiche-e-cardiovascolari-2026-2027-il-bando.html",
+      "source": "INPS Notizie",
+      "category": "Bandi e finanziamenti",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "9b80e6d2158bd6c4e5",
+      "title": "Portale della Famiglia: personalizzazione dei contenuti",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.portale-della-famiglia-personalizzazione-dei-contenuti.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "e33a84c315c69c9d36",
+      "title": "Assegno unico e universale: calendario dei pagamenti 2027",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-calendario-dei-pagamenti-2027.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
+    },
+    {
+      "id": "58aeb8bbdd211f064d",
+      "title": "Pensioni 2027: i nuovi importi",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensioni-2027-i-nuovi-importi.html",
+      "source": "INPS Notizie",
+      "category": "Famiglie e CAF",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "added_at": "2026-12-31T15:27:23+00:00"
     },
     {
       "id": "24ce0dd28e686f25ad",
