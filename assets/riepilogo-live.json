@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-30T12:52:26.017Z",
-  "previous_checked_at": "2026-12-29T13:34:26.659Z",
+  "checked_at": "2026-12-31T13:09:23.538Z",
+  "previous_checked_at": "2026-12-30T12:52:26.017Z",
   "baseline": false,
-  "archive_cards": 146,
-  "news_count": 139,
+  "archive_cards": 153,
+  "news_count": 146,
   "home_feature": {
-    "title": "Pensioni estere, il fondo belga beneficia dell’imposta sostitutiva",
-    "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-fondo-belga-beneficia-dell-imposta-sostitutiva"
+    "title": "Rimborsi fiscali da record: 27 miliardi di euro nel 2026",
+    "url": "https://www.fiscooggi.it/portale/-/rimborsi-fiscali-da-record-27-miliardi-di-euro-nel-2026"
   },
   "home_latest": {
-    "title": "Pensioni estere, il fondo belga beneficia dell’imposta sostitutiva",
-    "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-fondo-belga-beneficia-dell-imposta-sostitutiva"
+    "title": "Rimborsi fiscali da record: 27 miliardi di euro nel 2026",
+    "url": "https://www.fiscooggi.it/portale/-/rimborsi-fiscali-da-record-27-miliardi-di-euro-nel-2026"
   },
   "latest_matches_feature": true,
   "sections": {
     "Bandi e finanziamenti": {
-      "cards": 28,
-      "official": 20,
+      "cards": 29,
+      "official": 21,
       "specialist": 0,
       "wrong_category": []
     },
@@ -27,20 +27,20 @@
       "wrong_category": []
     },
     "Lavoro e paghe": {
-      "cards": 24,
-      "official": 19,
+      "cards": 25,
+      "official": 20,
       "specialist": 0,
       "wrong_category": []
     },
     "Famiglie e CAF": {
-      "cards": 30,
-      "official": 25,
+      "cards": 32,
+      "official": 27,
       "specialist": 0,
       "wrong_category": []
     },
     "Dichiarazioni e Fisco": {
-      "cards": 21,
-      "official": 15,
+      "cards": 23,
+      "official": 17,
       "specialist": 0,
       "wrong_category": []
     },
@@ -51,74 +51,58 @@
       "wrong_category": []
     },
     "Successioni e tributi locali": {
-      "cards": 8,
-      "official": 4,
+      "cards": 9,
+      "official": 5,
       "specialist": 0,
       "wrong_category": []
     }
   },
   "feed_updated_at": [
-    "2026-12-29T22:44:26+00:00",
+    "2026-12-30T22:49:00+00:00",
     "2026-12-11T11:42:00+00:00"
   ],
   "new_since_previous": [
     {
-      "id": "24ce0dd28e686f25ad",
-      "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-fondo-belga-beneficia-dell-imposta-sostitutiva",
-      "title": "Pensioni estere, il fondo belga beneficia dell’imposta sostitutiva",
-      "category": "Famiglie e CAF",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-29T16:09:00+00:00",
-      "acquired_at": "2026-12-29T22:44:26+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
+      "id": "bbcdb40f4c8cd35f92",
+      "url": "https://www.fiscooggi.it/portale/-/rimborsi-fiscali-da-record-27-miliardi-di-euro-nel-2026",
+      "title": "Rimborsi fiscali da record: 27 miliardi di euro nel 2026",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-30T18:39:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
+        "/argomenti/fisco-dichiarazioni/",
         "/"
       ]
     },
     {
-      "id": "6333211c9b97c6aae7",
-      "url": "https://www.fiscooggi.it/portale/-/usufrutto-rendite-e-pensioni-2027-aggiornati-tutti-i-coefficienti-fiscali",
-      "title": "Usufrutto, rendite e pensioni 2027: aggiornati tutti i coefficienti fiscali",
-      "category": "Famiglie e CAF",
+      "id": "3a5c983dffbba418f1",
+      "url": "https://www.fiscooggi.it/portale/-/cassetto-fiscale-in-arrivo-nuovi-servizi-per-gli-utenti",
+      "title": "Cassetto fiscale, in arrivo nuovi servizi per gli utenti",
+      "category": "Dichiarazioni e Fisco",
       "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-29T15:45:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
+      "published_at": "2026-12-30T18:30:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
+        "/argomenti/fisco-dichiarazioni/",
         "/"
       ]
     },
     {
-      "id": "1475a4a40a1c4d89b2",
-      "url": "https://www.fiscooggi.it/portale/-/start-up-e-pmi-innovative-torna-l-incentivo-fiscale-del-30-",
-      "title": "Start-up e Pmi innovative, torna l'incentivo fiscale del 30%",
-      "category": "Bandi e finanziamenti",
-      "source": "FiscoOggi Normativa",
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
-      ]
-    },
-    {
-      "id": "f1ef13d95134a623ff",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+264_2026/cb7e86ac-5978-566b-5865-2a4f1fe5b24f",
-      "title": "Interpello: Rilevanza ai fini IRES della titolarità di beni immobili acquisiti per successione testamentaria da un istituto scolastico (risposta n. 264)",
+      "id": "c267e661434dccb5ad",
+      "url": "https://www.fiscooggi.it/portale/-/immobili-ereditati-da-una-scuola-l-agenzia-esclude-l-imponibilit%C3%A0-ires",
+      "title": "Immobili ereditati da una scuola, l’Agenzia esclude l'imponibilità Ires",
       "category": "Successioni e tributi locali",
-      "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-30T18:10:00+00:00",
+      "acquired_at": "2026-12-30T22:49:00+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -127,14 +111,14 @@
       ]
     },
     {
-      "id": "1091ac501a8e519186",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+262_2026/0fdfdef0-e126-4eaa-ea6e-abe2321f16f4",
-      "title": "Interpello:Imposta sostitutiva sui redditi delle persone fisiche titolari di redditi da pensione di fonte estera che trasferiscono la propria residenza fiscale nel Mezzogiorno – Presupposto soggettivo: prestazioni distribuite sulla base di un piano previdenziale statunitense di tipo SEP–IRA – articolo 24 ter del TUIR (risposta n. 262)",
+      "id": "e625da45a265e8d121",
+      "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-7-vale-anche-per-i-piani-sep-ira",
+      "title": "Pensioni estere, il 7% vale anche per i piani SEP-IRA",
       "category": "Famiglie e CAF",
-      "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-30T14:02:00+00:00",
+      "acquired_at": "2026-12-30T22:49:00+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -143,30 +127,14 @@
       ]
     },
     {
-      "id": "3d79a7b1945af35cb2",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+260_2026/6f935c59-ea11-5d1b-6076-6a69067b2b73",
-      "title": "Interpello:imposta sostitutiva dell'IRPEF, prevista per le persone fisiche titolari di redditi da pensione di fonte estera: adesione ad un fondo di previdenza complementare belga – Articolo 24–ter del TUIR (risposta n. 260)",
-      "category": "Famiglie e CAF",
-      "source": "Agenzia delle Entrate",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
-      "kind": "official",
-      "observed_on": [
-        "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
-      ]
-    },
-    {
-      "id": "a6d642b89800957136",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.borse-di-studio-universitarie-e-di-specializzazione-2024-2025-bando.html",
-      "title": "Borse di studio universitarie e di specializzazione 2024-2025: bando",
+      "id": "adf2dc7efeaefc092d",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/transizione-5-0-oltre-28mila-imprese-hanno-prenotato-investimenti-per-quasi-12-miliardi",
+      "title": "Transizione 5.0: oltre 28mila imprese hanno prenotato investimenti per quasi 12 miliardi",
       "category": "Bandi e finanziamenti",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-29T00:00:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-30T09:09:52+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
@@ -175,24 +143,135 @@
       ]
     },
     {
-      "id": "0c6baa79a15b1ca12e",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-nuove-funzionalit-per-la-domanda.html",
-      "title": "Assegno ordinario di invalidità: nuove funzionalità per la domanda",
+      "id": "75ce76ef0924faed3f",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506760/AGEDC001_453494_2026_3103.pdf+Provvedimento+del+30+dicembre+2026/0239dd5f-5a0b-4243-9a26-b49748c778cd",
+      "title": "Attuazione delle disposizioni in materia di rafforzamento del contenuto conoscitivo del cassetto fiscale, ai sensi dell’articolo 23 del decreto legislativo 8 gennaio 2024, n. 1. Disponibilità nell’area riservata della funzione di consultazione degli schemi d’atto e degli avvisi di accertamento sul reddito delle persone fisiche (modelli 730 e Unico PF), dei relativi provvedimenti di autotutela parz",
       "category": "Famiglie e CAF",
-      "source": "INPS Notizie",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "acquired_at": "2026-12-29T15:51:17+00:00",
-      "first_seen_at": "2026-12-30T12:52:26.017Z",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
       "kind": "official",
       "observed_on": [
         "/notizie/",
         "/argomenti/caf-famiglie/",
         "/"
+      ]
+    },
+    {
+      "id": "048dad01b94d353835",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-piemonte-limiti-retribuzione-2026-2027.html",
+      "title": "Dr Piemonte: limiti minimi di retribuzione imponibile per il calcolo dei premi assicurativi - anno 2026/2027",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Avvisi",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/"
       ]
     }
   ],
   "items": [
     {
+      "id": "bbcdb40f4c8cd35f92",
+      "url": "https://www.fiscooggi.it/portale/-/rimborsi-fiscali-da-record-27-miliardi-di-euro-nel-2026",
+      "title": "Rimborsi fiscali da record: 27 miliardi di euro nel 2026",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Attualità",
+      "published_at": "2026-12-30T18:39:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "3a5c983dffbba418f1",
+      "url": "https://www.fiscooggi.it/portale/-/cassetto-fiscale-in-arrivo-nuovi-servizi-per-gli-utenti",
+      "title": "Cassetto fiscale, in arrivo nuovi servizi per gli utenti",
+      "category": "Dichiarazioni e Fisco",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-30T18:30:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/fisco-dichiarazioni/",
+        "/"
+      ]
+    },
+    {
+      "id": "c267e661434dccb5ad",
+      "url": "https://www.fiscooggi.it/portale/-/immobili-ereditati-da-una-scuola-l-agenzia-esclude-l-imponibilit%C3%A0-ires",
+      "title": "Immobili ereditati da una scuola, l’Agenzia esclude l'imponibilità Ires",
+      "category": "Successioni e tributi locali",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-30T18:10:00+00:00",
+      "acquired_at": "2026-12-30T22:49:00+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/successioni-tributi-locali/",
+        "/"
+      ]
+    },
+    {
+      "id": "e625da45a265e8d121",
+      "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-7-vale-anche-per-i-piani-sep-ira",
+      "title": "Pensioni estere, il 7% vale anche per i piani SEP-IRA",
+      "category": "Famiglie e CAF",
+      "source": "FiscoOggi Normativa",
+      "published_at": "2026-12-30T14:02:00+00:00",
+      "acquired_at": "2026-12-30T22:49:00+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
+      "id": "adf2dc7efeaefc092d",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/transizione-5-0-oltre-28mila-imprese-hanno-prenotato-investimenti-per-quasi-12-miliardi",
+      "title": "Transizione 5.0: oltre 28mila imprese hanno prenotato investimenti per quasi 12 miliardi",
+      "category": "Bandi e finanziamenti",
+      "source": "MIMIT Notizie",
+      "published_at": "2026-12-30T09:09:52+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/bandi-finanziamenti/",
+        "/"
+      ]
+    },
+    {
+      "id": "75ce76ef0924faed3f",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506760/AGEDC001_453494_2026_3103.pdf+Provvedimento+del+30+dicembre+2026/0239dd5f-5a0b-4243-9a26-b49748c778cd",
+      "title": "Attuazione delle disposizioni in materia di rafforzamento del contenuto conoscitivo del cassetto fiscale, ai sensi dell’articolo 23 del decreto legislativo 8 gennaio 2024, n. 1. Disponibilità nell’area riservata della funzione di consultazione degli schemi d’atto e degli avvisi di accertamento sul reddito delle persone fisiche (modelli 730 e Unico PF), dei relativi provvedimenti di autotutela parz",
+      "category": "Famiglie e CAF",
+      "source": "Agenzia delle Entrate",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/caf-famiglie/",
+        "/"
+      ]
+    },
+    {
       "id": "24ce0dd28e686f25ad",
       "url": "https://www.fiscooggi.it/portale/-/pensioni-estere-il-fondo-belga-beneficia-dell-imposta-sostitutiva",
       "title": "Pensioni estere, il fondo belga beneficia dell’imposta sostitutiva",
@@ -300,8 +379,22 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/bandi-finanziamenti/",
-        "/"
+        "/argomenti/bandi-finanziamenti/"
+      ]
+    },
+    {
+      "id": "048dad01b94d353835",
+      "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avviso-piemonte-limiti-retribuzione-2026-2027.html",
+      "title": "Dr Piemonte: limiti minimi di retribuzione imponibile per il calcolo dei premi assicurativi - anno 2026/2027",
+      "category": "Lavoro e paghe",
+      "source": "INAIL Avvisi",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "acquired_at": "2026-12-30T15:18:16+00:00",
+      "first_seen_at": "2026-12-31T13:09:23.538Z",
+      "kind": "official",
+      "observed_on": [
+        "/notizie/",
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -316,8 +409,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -332,8 +424,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
@@ -348,8 +439,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/caf-famiglie/",
-        "/"
+        "/argomenti/caf-famiglie/"
       ]
     },
     {
@@ -364,8 +454,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/lavoro-paghe/",
-        "/"
+        "/argomenti/lavoro-paghe/"
       ]
     },
     {
@@ -380,8 +469,7 @@
       "kind": "official",
       "observed_on": [
         "/notizie/",
-        "/argomenti/imprese-partita-iva/",
-        "/"
+        "/argomenti/imprese-partita-iva/"
       ]
     },
     {
@@ -2292,6 +2380,14 @@
   ],
   "missing_from_archive": [
     {
+      "id": "d82e62899ec78535e9",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06733/SG",
+      "title": "COMITATO AGEVOLAZIONI PER L'AMMINISTRAZIONE DEL FONDO 295/73 E DEL FONDO 394/81 - COMUNICATO",
+      "category": "Bandi e finanziamenti",
+      "observed_in_sections": [],
+      "observed_on_home": false
+    },
+    {
       "id": "7fa7e6901fc7fc7eea",
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/SG",
       "title": "ISTITUTO NAZIONALE PER L'ASSICURAZIONE CONTRO GLI INFORTUNI SUL LAVORO - COMUNICATO",
@@ -2325,6 +2421,14 @@
     }
   ],
   "missing_from_all_pages": [
+    {
+      "id": "d82e62899ec78535e9",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06733/SG",
+      "title": "COMITATO AGEVOLAZIONI PER L'AMMINISTRAZIONE DEL FONDO 295/73 E DEL FONDO 394/81 - COMUNICATO",
+      "category": "Bandi e finanziamenti",
+      "observed_in_sections": [],
+      "observed_on_home": false
+    },
     {
       "id": "7fa7e6901fc7fc7eea",
       "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/21/26A06660/SG",
