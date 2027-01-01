@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:54:17+00:00",
+  "updated_at": "2027-01-01T22:47:39+00:00",
   "items": [
     {
       "id": "909ebdda416fbc36b5",
@@ -1105,14 +1105,14 @@
     "INPS Notizie",
     "INPS Circolari",
     "INPS Messaggi",
+    "INAIL Notizie",
+    "INAIL Avvisi",
+    "MIMIT Notizie",
     "Gazzetta Ufficiale - Serie Generale",
     "MEF Comunicati Stampa"
   ],
   "feeds_failed": [
-    "INAIL Notizie",
-    "INAIL Avvisi",
-    "Ministero del Lavoro",
-    "MIMIT Notizie"
+    "Ministero del Lavoro"
   ],
   "note": "Archivio cumulativo di titoli e link istituzionali; non costituisce un parere dello Studio."
 }
